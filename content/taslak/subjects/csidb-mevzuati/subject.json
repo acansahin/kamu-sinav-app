@@ -2,7 +2,7 @@
 	"id": "csidb-mevzuati",
 	"name": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Mevzuatı",
 	"shortName": "ÇŞİDB Mevzuatı",
-	"description": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı görevde yükselme sınavına özgü konular: 1 sayılı Cumhurbaşkanlığı Kararnamesinin Bakanlığın teşkilatını ve görevlerini düzenleyen 97-126 ncı maddeleri, 2872 sayılı Çevre Kanunu, 7552 sayılı İklim Kanunu, 3194 sayılı İmar Kanunu ve 5393 sayılı Belediye Kanunu.",
+	"description": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı görevde yükselme sınavına özgü konular: 1 sayılı Cumhurbaşkanlığı Kararnamesinin Bakanlığın teşkilatını ve görevlerini düzenleyen 97-126 ncı maddeleri, 2872 sayılı Çevre Kanunu, 7552 sayılı İklim Kanunu, 3194 sayılı İmar Kanunu ve 5393 sayılı Belediye Kanunu; Şube Müdürü (Teknik) alanından 3621 sayılı Kıyı Kanunu, 4708 sayılı Yapı Denetimi Hakkında Kanun ve 2942 sayılı Kamulaştırma Kanunu.",
 	"scope": "alan",
 	"basis": "mevzuat",
 	"order": 14,
@@ -41,6 +41,27 @@
 			"slug": "belediye-kanunu",
 			"name": "Belediye Kanunu (5393)",
 			"order": 5,
+			"estimatedMinutes": 14
+		},
+		{
+			"id": "csidb-mevzuati/kiyi-kanunu",
+			"slug": "kiyi-kanunu",
+			"name": "Kıyı Kanunu (3621)",
+			"order": 6,
+			"estimatedMinutes": 10
+		},
+		{
+			"id": "csidb-mevzuati/yapi-denetimi",
+			"slug": "yapi-denetimi",
+			"name": "Yapı Denetimi (4708)",
+			"order": 7,
+			"estimatedMinutes": 12
+		},
+		{
+			"id": "csidb-mevzuati/kamulastirma-kanunu",
+			"slug": "kamulastirma-kanunu",
+			"name": "Kamulaştırma Kanunu (2942)",
+			"order": 8,
 			"estimatedMinutes": 14
 		}
 	]
