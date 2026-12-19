@@ -2,7 +2,7 @@
 	"id": "csidb-mevzuati",
 	"name": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Mevzuatı",
 	"shortName": "ÇŞİDB Mevzuatı",
-	"description": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı görevde yükselme sınavına özgü konular: 1 sayılı Cumhurbaşkanlığı Kararnamesinin Bakanlığın teşkilatını, görevlerini ve hizmet birimlerini düzenleyen 97-126 ncı maddeleri.",
+	"description": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı görevde yükselme sınavına özgü konular: 1 sayılı Cumhurbaşkanlığı Kararnamesinin Bakanlığın teşkilatını ve görevlerini düzenleyen 97-126 ncı maddeleri, 2872 sayılı Çevre Kanunu, 7552 sayılı İklim Kanunu, 3194 sayılı İmar Kanunu ve 5393 sayılı Belediye Kanunu.",
 	"scope": "alan",
 	"basis": "mevzuat",
 	"order": 14,
@@ -14,6 +14,34 @@
 			"name": "Bakanlığın Teşkilatı ve Görevleri (1 sayılı CBK m.97-126)",
 			"order": 1,
 			"estimatedMinutes": 16
+		},
+		{
+			"id": "csidb-mevzuati/cevre-kanunu",
+			"slug": "cevre-kanunu",
+			"name": "Çevre Kanunu (2872)",
+			"order": 2,
+			"estimatedMinutes": 14
+		},
+		{
+			"id": "csidb-mevzuati/iklim-kanunu",
+			"slug": "iklim-kanunu",
+			"name": "İklim Kanunu (7552)",
+			"order": 3,
+			"estimatedMinutes": 12
+		},
+		{
+			"id": "csidb-mevzuati/imar-kanunu",
+			"slug": "imar-kanunu",
+			"name": "İmar Kanunu (3194)",
+			"order": 4,
+			"estimatedMinutes": 14
+		},
+		{
+			"id": "csidb-mevzuati/belediye-kanunu",
+			"slug": "belediye-kanunu",
+			"name": "Belediye Kanunu (5393)",
+			"order": 5,
+			"estimatedMinutes": 14
 		}
 	]
 }
