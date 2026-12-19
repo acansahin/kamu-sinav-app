@@ -2,7 +2,7 @@
 	"id": "ortak-mevzuat",
 	"name": "Ortak Kamu Mevzuatı",
 	"shortName": "Ortak Mevzuat",
-	"description": "Görevde yükselme ve unvan değişikliği sınavlarında birçok kurumda ortak sorulan mevzuat: 6698 sayılı Kişisel Verilerin Korunması Kanunu, 6245 sayılı Harcırah Kanunu, hastalık raporları ve refakat izni yönetmeliği, 6331 sayılı İş Sağlığı ve Güvenliği Kanunu, 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu, 4734 sayılı Kamu İhale Kanunu, 4735 sayılı Kamu İhale Sözleşmeleri Kanunu, 4483 sayılı Memurların Yargılanması Kanunu ve 2577 sayılı İdari Yargılama Usulü Kanunu.",
+	"description": "Görevde yükselme ve unvan değişikliği sınavlarında birçok kurumda ortak sorulan mevzuat: 6698 sayılı Kişisel Verilerin Korunması Kanunu, 6245 sayılı Harcırah Kanunu, hastalık raporları ve refakat izni yönetmeliği, 6331 sayılı İş Sağlığı ve Güvenliği Kanunu, 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu, 4734 sayılı Kamu İhale Kanunu, 4735 sayılı Kamu İhale Sözleşmeleri Kanunu, 4483 sayılı Memurların Yargılanması Kanunu, 2577 sayılı İdari Yargılama Usulü Kanunu, 2946 sayılı Kamu Konutları Kanunu ve Kamu Konutları Yönetmeliği, 7201 sayılı Tebligat Kanunu ve 2024 tarihli Taşınır Mal Yönetmeliği.",
 	"scope": "ortak",
 	"basis": "mevzuat",
 	"order": 13,
@@ -69,6 +69,27 @@
 			"slug": "kamu-ihale-sozlesmeleri",
 			"name": "Kamu İhale Sözleşmeleri (4735)",
 			"order": 9,
+			"estimatedMinutes": 12
+		},
+		{
+			"id": "ortak-mevzuat/kamu-konutlari",
+			"slug": "kamu-konutlari",
+			"name": "Kamu Konutları (2946)",
+			"order": 10,
+			"estimatedMinutes": 10
+		},
+		{
+			"id": "ortak-mevzuat/tebligat",
+			"slug": "tebligat",
+			"name": "Tebligat Kanunu (7201)",
+			"order": 11,
+			"estimatedMinutes": 12
+		},
+		{
+			"id": "ortak-mevzuat/tasinir-mal-yonetimi",
+			"slug": "tasinir-mal-yonetimi",
+			"name": "Taşınır Mal Yönetmeliği",
+			"order": 12,
 			"estimatedMinutes": 12
 		}
 	]
