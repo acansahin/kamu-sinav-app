@@ -2,7 +2,7 @@
 	"id": "ortak-mevzuat",
 	"name": "Ortak Kamu Mevzuatı",
 	"shortName": "Ortak Mevzuat",
-	"description": "Görevde yükselme ve unvan değişikliği sınavlarında birçok kurumda ortak sorulan mevzuat: 6698 sayılı Kişisel Verilerin Korunması Kanunu, 6245 sayılı Harcırah Kanunu, hastalık raporları ve refakat izni yönetmeliği, 6331 sayılı İş Sağlığı ve Güvenliği Kanunu, 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu, 4734 sayılı Kamu İhale Kanunu, 4735 sayılı Kamu İhale Sözleşmeleri Kanunu, 4483 sayılı Memurların Yargılanması Kanunu, 2577 sayılı İdari Yargılama Usulü Kanunu, 2946 sayılı Kamu Konutları Kanunu ve Kamu Konutları Yönetmeliği, 7201 sayılı Tebligat Kanunu ve 2024 tarihli Taşınır Mal Yönetmeliği.",
+	"description": "Görevde yükselme ve unvan değişikliği sınavlarında birçok kurumda ortak sorulan mevzuat: 6698 sayılı Kişisel Verilerin Korunması Kanunu, 6245 sayılı Harcırah Kanunu, hastalık raporları ve refakat izni yönetmeliği, 6331 sayılı İş Sağlığı ve Güvenliği Kanunu, 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu, 4734 sayılı Kamu İhale Kanunu, 4735 sayılı Kamu İhale Sözleşmeleri Kanunu, 4483 sayılı Memurların Yargılanması Kanunu, 2577 sayılı İdari Yargılama Usulü Kanunu, 2946 sayılı Kamu Konutları Kanunu ve Kamu Konutları Yönetmeliği, 7201 sayılı Tebligat Kanunu, 2024 tarihli Taşınır Mal Yönetmeliği, 3628 sayılı Kanun ile Mal Bildiriminde Bulunulması Hakkında Yönetmelik ve Bilgi Edinme Hakkı Kanununun Uygulanmasına İlişkin Yönetmelik.",
 	"scope": "ortak",
 	"basis": "mevzuat",
 	"order": 13,
@@ -90,6 +90,20 @@
 			"slug": "tasinir-mal-yonetimi",
 			"name": "Taşınır Mal Yönetmeliği",
 			"order": 12,
+			"estimatedMinutes": 12
+		},
+		{
+			"id": "ortak-mevzuat/mal-bildirimi",
+			"slug": "mal-bildirimi",
+			"name": "Mal Bildirimi (3628 ve Yönetmelik)",
+			"order": 13,
+			"estimatedMinutes": 12
+		},
+		{
+			"id": "ortak-mevzuat/bilgi-edinme-yonetmeligi",
+			"slug": "bilgi-edinme-yonetmeligi",
+			"name": "Bilgi Edinme Yönetmeliği",
+			"order": 14,
 			"estimatedMinutes": 12
 		}
 	]
