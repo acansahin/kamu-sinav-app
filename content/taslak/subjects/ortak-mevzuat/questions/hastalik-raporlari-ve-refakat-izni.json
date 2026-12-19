@@ -1585,5 +1585,188 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-rapor-044",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/hastalik-raporlari-ve-refakat-izni",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Yönetmeliğe göre refakat izniyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Refakat izni için yakının durumunun sağlık kurulu raporuyla belgelendirilmesi gerekir.\nII. Aynı kişi için aynı dönemde iki memur refakat izni kullanabilir.\nIII. Refakat izni süresince memurun aylık ve özlük hakları korunur.",
+		"options": [
+			"Yalnız I",
+			"I ve II",
+			"I ve III",
+			"II ve III",
+			"I, II ve III"
+		],
+		"correctIndex": 2,
+		"explanation": "Yönetmeliğin 10 uncu maddesinin birinci fıkrası sağlık kurulu raporunu şart koşar, altıncı fıkrası aylık ve özlük haklarının korunacağını söyler. Üçüncü fıkraya göre aynı kişi için aynı dönemde birden fazla memur refakat izni kullanamaz; II yanlıştır.",
+		"legalRef": {
+			"law": "Devlet Memurlarına Verilecek Hastalık Raporları ile Hastalık ve Refakat İznine İlişkin Usul ve Esaslar Hakkında Yönetmelik",
+			"lawId": "2011/2226",
+			"article": "10",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/3.5.20112226.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2011/2226 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Yönetmeliğin mevzuat.gov.tr'deki metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"hastalik-izni",
+			"refakat-izni"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-rapor-045",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/hastalik-raporlari-ve-refakat-izni",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Kanser tedavisi gören memur önce 8 ay hastalık izni kullanmış, göreve döndükten 14 ay sonra aynı hastalık nedeniyle yeniden rapor almıştır. Yönetmeliğe göre ilk 8 aylık izin, azami sürenin hesabında nasıl değerlendirilir?",
+		"options": [
+			"Yarısı dikkate alınır",
+			"Hastalık kanser olduğu için hiçbir izin süresi hesaba katılmaz",
+			"Dikkate alınır; aynı hastalığa bağlı izinler her durumda toplanır",
+			"Dikkate alınmaz; iki izin arasında bir yıldan fazla süre geçmiştir",
+			"Memur yeni izinde en çok 10 ay daha izin kullanabilir"
+		],
+		"correctIndex": 3,
+		"explanation": "Yönetmeliğin 6 ncı maddesinin birinci fıkrasına göre aynı hastalığa bağlı olarak aralıklarla kullanılan hastalık izinleri, iki izin arasında geçen sürenin bir yıldan az olması kaydıyla azami sürenin hesabında birlikte dikkate alınır. Burada 14 ay geçtiği için önceki izin hesaba katılmaz.",
+		"legalRef": {
+			"law": "Devlet Memurlarına Verilecek Hastalık Raporları ile Hastalık ve Refakat İznine İlişkin Usul ve Esaslar Hakkında Yönetmelik",
+			"lawId": "2011/2226",
+			"article": "6",
+			"clause": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/3.5.20112226.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2011/2226 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Yönetmeliğin mevzuat.gov.tr'deki metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"hastalik-izni",
+			"refakat-izni"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-rapor-046",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/hastalik-raporlari-ve-refakat-izni",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Görevi sırasında saldırıya uğrayarak ağır yaralanan memur 20 aydır tedavi görmekte ve henüz iyileşmemiştir. Yönetmeliğe göre memurun durumu nedir?",
+		"options": [
+			"On sekiz aydan sonrası için yıllık izninden düşülür",
+			"İyileşinceye kadar izinli sayılır",
+			"On iki ay sonra aylıksız izne ayrılır",
+			"Yirmi dördüncü ayın sonunda görevine son verilir",
+			"On sekiz ayı aştığı için emekliye sevk edilir"
+		],
+		"correctIndex": 1,
+		"explanation": "Yönetmeliğin 6 ncı maddesinin üçüncü fıkrasına göre görevi sırasında veya görevinden dolayı bir kazaya veya saldırıya uğrayan ya da bir meslek hastalığına tutulan memur iyileşinceye kadar izinli sayılır. Bu durumda on iki ve on sekiz aylık azami süreler uygulanmaz.",
+		"legalRef": {
+			"law": "Devlet Memurlarına Verilecek Hastalık Raporları ile Hastalık ve Refakat İznine İlişkin Usul ve Esaslar Hakkında Yönetmelik",
+			"lawId": "2011/2226",
+			"article": "6",
+			"clause": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/3.5.20112226.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2011/2226 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Yönetmeliğin mevzuat.gov.tr'deki metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"hastalik-izni",
+			"refakat-izni"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-rapor-047",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/hastalik-raporlari-ve-refakat-izni",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Yönetmeliğe göre aşağıdaki ifadelerden hangileri doğrudur?\nI. Hastalık izni yıllık izinden önce biterse memur kalan yıllık iznini kullanır.\nII. Hastalık izni ile yıllık izin aynı gün biterse memur bu tarihi takip eden gün göreve başlar.\nIII. Azami süreler kadar hastalık izni kullanan memur, göreve başlamak için iyileştiğine dair resmi sağlık kurulu raporunu ibraz eder.",
+		"options": [
+			"Yalnız I",
+			"I ve II",
+			"I ve III",
+			"II ve III",
+			"I, II ve III"
+		],
+		"correctIndex": 2,
+		"explanation": "Yönetmeliğin 8 inci maddesinin birinci fıkrası I'i, 9 uncu maddesi III'ü doğrular. 8 inci maddenin üçüncü fıkrasına göre izinlerin aynı tarihte bitmesi hâlinde memur izinlerin bittiği tarihte görevine başlar; II yanlıştır.",
+		"legalRef": {
+			"law": "Devlet Memurlarına Verilecek Hastalık Raporları ile Hastalık ve Refakat İznine İlişkin Usul ve Esaslar Hakkında Yönetmelik",
+			"lawId": "2011/2226",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/3.5.20112226.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2011/2226 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Yönetmeliğin mevzuat.gov.tr'deki metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"hastalik-izni",
+			"refakat-izni"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-rapor-048",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/hastalik-raporlari-ve-refakat-izni",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Bir memur, ağır hastalığı bulunan annesi için önce üç ay refakat izni kullanmış, bu süre aynı rapora dayanılarak üç ay daha uzatılmıştır. Annesinin aynı hastalığına bağlı tedavisi sürmektedir. Yönetmeliğe göre bu vaka için yeni refakat izni verilebilir mi?",
+		"options": [
+			"Verilebilir; anne için süre sınırı yoktur",
+			"Verilebilir; ancak yalnızca üç ay daha",
+			"Verilemez; aynı kişi ve aynı vaka için toplam süre altı ayı geçemez",
+			"Verilebilir; her yeni sağlık kurulu raporu yeni bir altı aylık süre başlatır",
+			"Verilebilir; süre on iki aya kadar uzatılabilir"
+		],
+		"correctIndex": 2,
+		"explanation": "Yönetmeliğin 10 uncu maddesinin ikinci fıkrasına göre üç aylık refakat süresi bir katına kadar uzatılabilir; dördüncü fıkrasına göre aynı kişi ve aynı vakaya dayalı refakat izninin toplam süresi altı ayı geçemez. Memur bu sınırı doldurmuştur.",
+		"legalRef": {
+			"law": "Devlet Memurlarına Verilecek Hastalık Raporları ile Hastalık ve Refakat İznine İlişkin Usul ve Esaslar Hakkında Yönetmelik",
+			"lawId": "2011/2226",
+			"article": "10",
+			"clause": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/3.5.20112226.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2011/2226 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Yönetmeliğin mevzuat.gov.tr'deki metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"hastalik-izni",
+			"refakat-izni"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
 	}
 ]

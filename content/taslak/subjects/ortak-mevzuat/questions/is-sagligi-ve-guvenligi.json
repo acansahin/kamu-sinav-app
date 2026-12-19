@@ -1881,5 +1881,151 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-isg-052",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/is-sagligi-ve-guvenligi",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "45 çalışanı bulunan ve sekiz ay sürecek sürekli bir işin yapıldığı bir işyeri için 6331 sayılı Kanun'a göre hangisi doğrudur?",
+		"options": [
+			"İş sağlığı ve güvenliği kurulu kurulması zorunludur; çalışan temsilcisi görevlendirilmez",
+			"Kurul kurulması zorunludur, çünkü iş altı aydan uzun sürmektedir",
+			"İş sağlığı ve güvenliği kurulu kurulması zorunludur; iki çalışan temsilcisi görevlendirilir",
+			"İş sağlığı ve güvenliği kurulu kurulması zorunlu değildir; bir çalışan temsilcisi görevlendirilir",
+			"Kurul kurulmaz ve çalışan temsilcisi de görevlendirilmez"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 22 nci maddesine göre kurul, elli ve daha fazla çalışanın bulunduğu ve altı aydan fazla süren sürekli işlerin yapıldığı işyerlerinde kurulur; iki şart birlikte aranır. 45 çalışanlı işyerinde kurul zorunlu değildir. 20 nci maddeye göre 2-50 çalışanlı işyerinde bir çalışan temsilcisi görevlendirilir.",
+		"legalRef": {
+			"law": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+			"lawId": "6331",
+			"article": "22",
+			"clause": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6331.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6331 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7495 ve 7538 sayılı Kanun değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"isg",
+			"is-sagligi-ve-guvenligi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-isg-053",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/is-sagligi-ve-guvenligi",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "6331 sayılı Kanun'a göre aşağıdaki ifadelerden hangileri doğrudur?\nI. Kamu kurumları iş sağlığı ve güvenliği hizmetlerini Sağlık Bakanlığına ait döner sermayeli kuruluşlardan doğrudan alabilir.\nII. İşyeri dışındaki uzman kuruluşlardan hizmet alınması işverenin sorumluluğunu ortadan kaldırır.\nIII. İşveren iş sağlığı ve güvenliği tedbirlerinin maliyetini çalışanlara yansıtamaz.",
+		"options": [
+			"Yalnız I",
+			"I ve II",
+			"I ve III",
+			"II ve III",
+			"I, II ve III"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 6 ncı maddesinin ikinci fıkrası I'i, 4 üncü maddesinin dördüncü fıkrası III'ü doğrular. 4 üncü maddenin ikinci fıkrasına göre dışarıdan hizmet alınması işverenin sorumluluklarını ortadan kaldırmaz; II yanlıştır.",
+		"legalRef": {
+			"law": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+			"lawId": "6331",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6331.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6331 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7495 ve 7538 sayılı Kanun değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"isg",
+			"is-sagligi-ve-guvenligi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-isg-054",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/is-sagligi-ve-guvenligi",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "6331 sayılı Kanun'a göre aşağıdaki ifadelerden hangileri doğrudur?\nI. Tehlike, işyerinde var olan ya da dışarıdan gelebilecek zarar veya hasar verme potansiyelidir.\nII. Risk, işyerinde var olan zarar veya hasar verme potansiyelidir.\nIII. Genç çalışan, on altı yaşını bitirmiş ancak on sekiz yaşını doldurmamış çalışandır.",
+		"options": [
+			"Yalnız I",
+			"I ve II",
+			"I ve III",
+			"II ve III",
+			"I, II ve III"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 3 üncü maddesinin (p) bendi I'i doğrular. (o) bendine göre risk, tehlikeden kaynaklanacak kayıp, yaralanma ya da başka zararlı sonucun meydana gelme ihtimalidir; zarar verme potansiyeli tehlikenin tanımıdır, II yanlıştır. (e) bendine göre genç çalışan on beş yaşını bitirmiş ancak on sekiz yaşını doldurmamış çalışandır; III de yanlıştır.",
+		"legalRef": {
+			"law": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+			"lawId": "6331",
+			"article": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6331.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6331 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7495 ve 7538 sayılı Kanun değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"isg",
+			"is-sagligi-ve-guvenligi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-isg-055",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/is-sagligi-ve-guvenligi",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Bir işyerinde asıl iş tehlikeli sınıfta yer almakta, işyerinde ayrıca az tehlikeli sınıfta sayılan büro işleri de yürütülmektedir. 6331 sayılı Kanun'a göre bu işyerinde görevlendirilecek iş güvenliği uzmanı en az hangi sınıf belgeye sahip olmalıdır?",
+		"options": [
+			"(C) sınıfı",
+			"(A) sınıfı",
+			"(B) sınıfı",
+			"Belge sınıfını işveren serbestçe belirler",
+			"Her iş için ayrı sınıf belge aranır"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 9 uncu maddesinin ikinci fıkrasına göre işyeri tehlike sınıfının tespitinde işyerinde yapılan asıl iş dikkate alınır; bu işyeri tehlikeli sınıftadır. 8 inci maddenin beşinci fıkrasına göre tehlikeli sınıftaki işyerlerinde en az (B) sınıfı belgeli iş güvenliği uzmanı görevlendirilir.",
+		"legalRef": {
+			"law": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+			"lawId": "6331",
+			"article": "9",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6331.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6331 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7495 ve 7538 sayılı Kanun değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"isg",
+			"is-sagligi-ve-guvenligi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
 	}
 ]

@@ -2324,5 +2324,260 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-065",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "uzman",
+		"stem": "1 sayılı CBK'ye göre aşağıdaki ifadelerden hangileri doğrudur?\nI. Büyükşehir belediyesi sınırları içindeki çevre düzeni planlarını büyükşehir belediyesi yapar ve onaylar.\nII. Büyükşehir belediyesi bulunmayan illerde çevre düzeni planlarını il özel idaresi onaylar.\nIII. Kıyı kenar çizgisini tespit etmek, onaylamak ve tescilini sağlamak Mekânsal Planlama Genel Müdürlüğünün görevidir.",
+		"options": [
+			"Yalnız I",
+			"I ve II",
+			"I ve III",
+			"II ve III",
+			"I, II ve III"
+		],
+		"correctIndex": 2,
+		"explanation": "102 nci maddenin üçüncü fıkrasına göre büyükşehir sınırları içinde çevre düzeni planlarını büyükşehir belediyesi, büyükşehir olmayan illerde ise Bakanlık yapar, yaptırır ve onaylar; II yanlıştır. Birinci fıkranın (i) bendine göre kıyı kenar çizgisine ilişkin görev Mekânsal Planlama Genel Müdürlüğüne aittir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "102",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-066",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "uzman",
+		"stem": "Yüksek Fen Kurulunun bir toplantısına Başkan dâhil on iki kişi katılmıştır. Oylamada altı kişi A görüşünü, altı kişi B görüşünü desteklemiş, Başkan A görüşünde yer almıştır. 1 sayılı CBK'ye göre sonuç nedir?",
+		"options": [
+			"B görüşü kabul edilir, çünkü Başkanın oyu eşitlikte sayılmaz",
+			"Oylar eşit olduğu için karar alınamaz ve konu bir sonraki toplantıya kalır",
+			"A görüşü çoğunlukta sayılır ve karar A yönünde alınır",
+			"Oylama tekrarlanır; ikinci oylamada da eşitlik olursa Bakan karar verir",
+			"Konu Danıştayın görüşüne sunulur"
+		],
+		"correctIndex": 2,
+		"explanation": "112 nci maddenin dördüncü fıkrasına göre Kurul toplantıya katılanların çoğunluğu ile karar alır; oyların eşitliği hâlinde Başkanın taraf olduğu görüş çoğunlukta sayılır. Üyeler çekimser oy kullanamaz, karşı görüşte olanlar görüşlerini yazılı olarak karara ekler.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "112",
+			"clause": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-067",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "uzman",
+		"stem": "Yüksek Fen Kurulu üyelerinden birinin kardeşinin oğlunu ilgilendiren bir konu Kurul gündemine gelmiştir. 1 sayılı CBK'ye göre bu üye ile ilgili hangisi doğrudur?",
+		"options": [
+			"Oylamaya katılır, karşı görüşünü yazılı olarak karara ekler",
+			"Toplantıya katılabilir ancak çekimser oy kullanmak zorundadır",
+			"Toplantıya ve oylamaya katılabilir, çünkü yasak yalnızca eşi ve çocukları için geçerlidir",
+			"Yalnızca Başkanın izniyle oylamaya katılabilir",
+			"Bu konudaki toplantı ve oylamaya katılamaz"
+		],
+		"correctIndex": 4,
+		"explanation": "112 nci maddenin üçüncü fıkrasına göre başkan ve üyeler, kendileri ve eşleri ile üçüncü dereceye kadar kan ve ikinci dereceye kadar kayın hısımlarını ilgilendiren kararlarla ilgili toplantı ve oylamaya katılamaz. Kardeşin oğlu üçüncü derece kan hısmıdır.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "112",
+			"clause": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-068",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "1 sayılı CBK'nin 123 üncü maddesine göre Bakanlıkça hazırlanan tip sözleşme, şartname, rayiç ve birim fiyatlara uymakla yükümlü olanlar arasında aşağıdakilerden hangisi sayılmamıştır?",
+		"options": [
+			"Özel hukuk tüzel kişisi olan inşaat şirketleri",
+			"Belediyeler",
+			"Merkezi yönetim kapsamındaki kamu idareleri",
+			"Mahalli idareler",
+			"Sosyal güvenlik kurumları"
+		],
+		"correctIndex": 0,
+		"explanation": "123 üncü maddeye göre merkezi yönetim kapsamındaki kamu idareleri, sosyal güvenlik kurumları ve mahalli idareler (belediyeler dâhil), kanunlarında aksine hüküm yoksa ve 4734 ile 4735 sayılı Kanunlara göre ihale ettikleri işler hariç, bu düzenlemelere uymakla yükümlüdür. Özel hukuk tüzel kişileri sayılmamıştır.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "123",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-069",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "uzman",
+		"stem": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığının hizmet birimleriyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Altyapı ve Kentsel Dönüşüm Hizmetleri Genel Müdürlüğü 2023'te kaldırılmıştır.\nII. Çölleşme ve Erozyonla Mücadele Genel Müdürlüğü 2021'de kurulmuştur.\nIII. Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı 2025'te yeniden düzenlenmiştir.",
+		"options": [
+			"Yalnız I",
+			"I ve II",
+			"I ve III",
+			"II ve III",
+			"I, II ve III"
+		],
+		"correctIndex": 4,
+		"explanation": "99 uncu maddenin (f) bendi ve 106 ncı madde 16/10/2023 tarihli 153 sayılı CBK ile kaldırılmış; (h) bendi ve 108/A maddesi 29/10/2021 tarihli 85 sayılı CBK ile eklenmiş; 117 nci madde ise 16/10/2025 tarihli 189 sayılı CBK ile yeniden düzenlenmiştir. Üç ifade de doğrudur.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "99",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-070",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "uzman",
+		"stem": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, orman rejimine tabi olmayan bir alanı tabiat varlığı olarak tespit etmiş, ancak bu alan için yapı yasağı önermemiştir. 1 sayılı CBK'ye göre bu alanın tescil ve ilanı nasıl yapılır?",
+		"options": [
+			"Cumhurbaşkanı kararı ile",
+			"Bakanın onayı ile",
+			"Büyükşehir belediye meclisi kararı ile",
+			"Tabiat Varlıklarını Koruma Genel Müdürünün onayı ile",
+			"Valinin onayı ile"
+		],
+		"correctIndex": 1,
+		"explanation": "109 uncu maddenin ikinci fıkrasına göre koruma alanlarının tescil ve ilanı kural olarak Bakanın onayı ile yapılır. Bakanlıkça yapı yasağı önerilen ve orman rejimine tabi olmayan koruma alanları ise Cumhurbaşkanınca tescil ve ilan edilir; bu alanda yapı yasağı önerilmediği için kural uygulanır.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "109",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-071",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "uzman",
+		"stem": "1 sayılı CBK'ye göre aşağıdaki ifadelerden hangileri doğrudur?\nI. Rehberlik ve Teftiş Başkanlığında müfettişler 375 sayılı KHK'nin ek 24 üncü maddesine göre istihdam edilir.\nII. Taşra teşkilatında Milli Emlak Denetmenleri 375 sayılı KHK'nin ek 24 üncü maddesine göre istihdam edilebilir.\nIII. Çevre ve Şehircilik Uzmanları 657 sayılı Kanunun ek 44 üncü maddesine göre istihdam edilir.",
+		"options": [
+			"Yalnız I",
+			"I ve II",
+			"I ve III",
+			"II ve III",
+			"I, II ve III"
+		],
+		"correctIndex": 1,
+		"explanation": "110 uncu maddenin ikinci fıkrası ve 125 inci maddenin ikinci fıkrası müfettişler ile Milli Emlak Denetmenleri için 375 sayılı KHK'nin ek 24 üncü maddesine atıf yapar. 125 inci maddenin birinci fıkrasına göre Çevre ve Şehircilik Uzmanları ek 41 inci maddeye, Milli Emlak Uzmanları ek 44 üncü maddeye göre istihdam edilir; III yanlıştır.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "125",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
 	}
 ]
