@@ -1,0 +1,1959 @@
+[
+	{
+		"id": "om-kvkk-001",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6698 sayılı Kanun'a göre \"kimliği belirli veya belirlenebilir gerçek kişiye ilişkin her türlü bilgi\" aşağıdakilerden hangisini ifade eder?",
+		"options": [
+			"Veri kayıt sistemi",
+			"Anonim veri",
+			"Özel nitelikli kişisel veri",
+			"Açık rıza",
+			"Kişisel veri"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 3 üncü maddesinin (d) bendi kişisel veriyi kimliği belirli veya belirlenebilir gerçek kişiye ilişkin her türlü bilgi olarak tanımlar. Özel nitelikli kişisel veri ise 6 ncı maddede sayılan dar bir veri grubudur.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "3",
+			"clause": "1-d",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-002",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6698 sayılı Kanun'a göre veri sorumlusunun verdiği yetkiye dayanarak onun adına kişisel verileri işleyen gerçek veya tüzel kişiye ne ad verilir?",
+		"options": [
+			"Veri işleyen",
+			"İlgili kişi",
+			"Veri sorumlusu temsilcisi",
+			"Veri sorumlusu",
+			"Alıcı grubu"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 3 üncü maddesinin (ğ) bendi bu kişiyi veri işleyen olarak tanımlar. Veri sorumlusu ise (ı) bendine göre işleme amaçlarını ve vasıtalarını belirleyen, veri kayıt sisteminin kurulmasından ve yönetilmesinden sorumlu olan kişidir.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "3",
+			"clause": "1-ğ",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-003",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6698 sayılı Kanun'da \"kişisel verisi işlenen gerçek kişi\" için kullanılan kavram aşağıdakilerden hangisidir?",
+		"options": [
+			"İlgili kişi",
+			"Veri işleyen",
+			"Veri kayıt sistemi",
+			"Veri sorumlusu",
+			"Başvurucu"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 3 üncü maddesinin (ç) bendine göre ilgili kişi, kişisel verisi işlenen gerçek kişidir. Kanun bu kişiyi tüzel kişileri kapsamayacak biçimde yalnızca gerçek kişi olarak tanımlar.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "3",
+			"clause": "1-ç",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-004",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6698 sayılı Kanun'daki açık rıza tanımında yer alan unsurlar aşağıdakilerin hangisinde birlikte ve doğru olarak verilmiştir?",
+		"options": [
+			"Bilgilendirilmeye dayanma, süresiz olma, geri alınamaz olma",
+			"Yazılı olma, belirli bir konuya ilişkin olma, noterce onaylanma",
+			"Genel nitelikte olma, bilgilendirilmeye dayanma, sözlü olma",
+			"Belirli bir konuya ilişkin olma, bilgilendirilmeye dayanma, özgür iradeyle açıklanma",
+			"Özgür iradeyle açıklanma, yazılı olma, ıslak imzalı olma"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 3 üncü maddesinin (a) bendi açık rızayı belirli bir konuya ilişkin, bilgilendirilmeye dayanan ve özgür iradeyle açıklanan rıza olarak tanımlar. Tanımda yazılı şekil, noter onayı veya süre şartı yoktur.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "3",
+			"clause": "1-a",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-005",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "Kişisel verilerin, başka verilerle eşleştirilerek dahi hiçbir surette kimliği belirli veya belirlenebilir bir gerçek kişiyle ilişkilendirilemeyecek hâle getirilmesi 6698 sayılı Kanun'da nasıl adlandırılır?",
+		"options": [
+			"Yok etme",
+			"Anonim hâle getirme",
+			"Şifreleme",
+			"Maskeleme",
+			"Silme"
+		],
+		"correctIndex": 1,
+		"explanation": "Bu tanım Kanun'un 3 üncü maddesinin (b) bendindeki anonim hâle getirme tanımıdır. Silme ve yok etme 7 nci maddede anonim hâle getirmeyle birlikte sayılan ayrı işlemlerdir; maskeleme ve şifreleme Kanun'da tanımlanmış kavramlar değildir.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "3",
+			"clause": "1-b",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-006",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6698 sayılı Kanun'un kapsamına göre kişisel verilerin otomatik olmayan yollarla işlenmesi hangi durumda Kanun hükümlerine tabidir?",
+		"options": [
+			"Kişisel Verileri Koruma Kurulunun izin vermesi hâlinde",
+			"İlgili kişinin açık rızasının bulunması hâlinde",
+			"Yalnızca kamu kurumlarınca işlenmesi hâlinde",
+			"Herhangi bir veri kayıt sisteminin parçası olması kaydıyla",
+			"Verilerin yurt dışına aktarılması hâlinde"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 2 nci maddesine göre Kanun, verileri tamamen veya kısmen otomatik olan ya da herhangi bir veri kayıt sisteminin parçası olmak kaydıyla otomatik olmayan yollarla işleyen gerçek ve tüzel kişiler hakkında uygulanır.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-007",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6698 sayılı Kanun'un 5 inci maddesine göre aşağıdakilerden hangisi, ilgili kişinin açık rızası aranmaksızın kişisel verilerin işlenmesine imkân veren şartlardan biri DEĞİLDİR?",
+		"options": [
+			"Kanunlarda açıkça öngörülmesi",
+			"Veri işlemenin genel olarak kamu yararına olması",
+			"Bir hakkın tesisi, kullanılması veya korunması için veri işlemenin zorunlu olması",
+			"Veri sorumlusunun hukuki yükümlülüğünü yerine getirebilmesi için zorunlu olması",
+			"İlgili kişinin kendisi tarafından alenileştirilmiş olması"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 5 inci maddesinin ikinci fıkrası altı şart sayar: kanunlarda açıkça öngörülme, fiili imkânsızlık hâlinde hayat veya beden bütünlüğünün korunması, sözleşmenin kurulması veya ifası, hukuki yükümlülük, alenileştirme, bir hakkın tesisi ve veri sorumlusunun meşru menfaati. Genel bir kamu yararı şartı sayılmamıştır.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "5",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-008",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "6698 sayılı Kanun'a göre veri sorumlusunun meşru menfaatleri için zorunlu olan veri işleme, açık rıza aranmaksızın hangi kayıtla yapılabilir?",
+		"options": [
+			"İlgili kişiye en az otuz gün önce bildirilmek kaydıyla",
+			"Yalnızca kamu kurum ve kuruluşları için ve kanunla yetki verilmek kaydıyla",
+			"İlgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla",
+			"Veri Sorumluları Siciline kayıtlı olmak kaydıyla",
+			"Kişisel Verileri Koruma Kurulunun ön izni alınmak kaydıyla"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 5 inci maddesinin ikinci fıkrasının (f) bendine göre meşru menfaat şartı, ilgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla uygulanır. Kanun bu şart için Kurul izni veya önceden bildirim öngörmez.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "5",
+			"clause": "2-f",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-009",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Bir kamu kurumu, kendisiyle kira sözleşmesi imzalayan gerçek kişi kiracının ad, soyad ve iletişim bilgilerini yalnızca sözleşmenin ifası için kaydetmektedir. 6698 sayılı Kanun'a göre bu işlemenin açık rıza aranmaksızın yapılabilmesinin dayanağı aşağıdakilerden hangisidir?",
+		"options": [
+			"Fiili imkânsızlık nedeniyle rızasını açıklayamayacak kişinin hayatının korunması için zorunlu olması",
+			"Kişisel Verileri Koruma Kurulunun yeterlilik kararı bulunması",
+			"İlgili kişinin verilerini kendisinin alenileştirmiş olması",
+			"Özel nitelikli kişisel veri işleme şartlarının gerçekleşmiş olması",
+			"Sözleşmenin kurulması veya ifasıyla doğrudan ilgili olarak taraflara ait verilerin işlenmesinin gerekli olması"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 5 inci maddesinin ikinci fıkrasının (c) bendi, bir sözleşmenin kurulması veya ifasıyla doğrudan doğruya ilgili olması kaydıyla sözleşmenin taraflarına ait verilerin işlenmesini açık rıza şartından ayrık tutar. Yeterlilik kararı yurt dışı aktarıma ilişkindir; kimlik ve iletişim bilgileri de özel nitelikli veri değildir.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "5",
+			"clause": "2-c",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-010",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6698 sayılı Kanun'a göre aşağıdakilerden hangisi özel nitelikli kişisel veri DEĞİLDİR?",
+		"options": [
+			"Ceza mahkûmiyeti",
+			"Kılık ve kıyafet",
+			"Dernek üyeliği",
+			"Biyometrik veri",
+			"Eğitim durumu"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 6 ncı maddesinin birinci fıkrası ırk, etnik köken, siyasi düşünce, felsefi inanç, din, mezhep veya diğer inançlar, kılık ve kıyafet, dernek, vakıf ya da sendika üyeliği, sağlık, cinsel hayat, ceza mahkûmiyeti ve güvenlik tedbirleri ile biyometrik ve genetik verileri sayar. Eğitim durumu bu sayıma girmez.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "6",
+			"clause": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-011",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "6698 sayılı Kanun'un 7499 sayılı Kanunla değişik 6 ncı maddesine göre aşağıdakilerden hangisi, özel nitelikli kişisel verilerin işlenebileceği hâllerden biri DEĞİLDİR?",
+		"options": [
+			"Bir hakkın tesisi, kullanılması veya korunması için zorunlu olması",
+			"İstihdam, iş sağlığı ve güvenliği ve sosyal güvenlik alanlarındaki hukuki yükümlülüklerin yerine getirilmesi için zorunlu olması",
+			"İlgili kişinin açık rızasının olması",
+			"Kanunlarda açıkça öngörülmesi",
+			"Veri sorumlusunun meşru menfaatleri için zorunlu olması"
+		],
+		"correctIndex": 4,
+		"explanation": "2024 değişikliğiyle 6 ncı maddenin üçüncü fıkrası özel nitelikli verilerin işlenmesini yasaklamış ve (a)–(g) bentlerinde sayılan hâllerde mümkün kılmıştır. Meşru menfaat yalnızca genel nitelikli veriler için 5 inci maddede yer alır; özel nitelikli veriler için sayılmamıştır.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "6",
+			"clause": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-012",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6698 sayılı Kanun'a göre özel nitelikli kişisel verilerin işlenmesinde, işleme şartlarından birinin bulunmasına ek olarak ne şarttır?",
+		"options": [
+			"Kurul tarafından belirlenen yeterli önlemlerin alınması",
+			"Verilerin yalnızca yurt içindeki sunucularda saklanması",
+			"İlgili kişinin rızasının noterce onaylanması",
+			"İlgili bakanlığın izninin alınması",
+			"Kurum Başkanının yazılı onayının alınması"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 6 ncı maddesinin dördüncü fıkrasına göre özel nitelikli kişisel verilerin işlenmesinde ayrıca Kurul tarafından belirlenen yeterli önlemlerin alınması şarttır.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "6",
+			"clause": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-013",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Bir devlet hastanesinde görevli hekim, muayene ettiği hastanın sağlık verilerini teşhis ve tedavi amacıyla hastane bilgi sistemine kaydetmektedir. 6698 sayılı Kanun'un güncel hâline göre bu işlemenin dayanağı aşağıdakilerden hangisidir?",
+		"options": [
+			"İlgili kişinin verilerini kendisinin alenileştirmiş olması",
+			"Sır saklama yükümlülüğü altındaki kişilerce tıbbi teşhis ve tedavi amacıyla gerekli olması",
+			"Bir sözleşmenin ifası için taraflara ait verilerin işlenmesinin gerekli olması",
+			"Veri sorumlusunun meşru menfaatleri için zorunlu olması",
+			"Kişisel Verileri Koruma Kurulunun yeterlilik kararı bulunması"
+		],
+		"correctIndex": 1,
+		"explanation": "Sağlık verisi özel nitelikli veridir ve 6 ncı maddenin üçüncü fıkrasındaki şartlardan birine dayanmalıdır. (e) bendi, sır saklama yükümlülüğü altındaki kişiler veya yetkili kurumlarca tıbbi teşhis, tedavi ve bakım hizmetlerinin yürütülmesi amacıyla gerekli olan işlemeyi sayar. Meşru menfaat ve sözleşme şartları yalnızca 5 inci maddede, genel nitelikli veriler için yer alır.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "6",
+			"clause": "3-e",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-014",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6698 sayılı Kanun'a göre hukuka uygun olarak işlenmiş kişisel verilerin işlenmesini gerektiren sebepler ortadan kalktığında ne yapılır?",
+		"options": [
+			"Veri işleyen tarafından on yıl saklandıktan sonra silinir",
+			"Yalnızca ilgili kişinin talebi üzerine Kurul tarafından silinir",
+			"Resen veya ilgili kişinin talebi üzerine veri sorumlusu tarafından silinir, yok edilir veya anonim hâle getirilir",
+			"Kurul kararıyla Devlet Arşivlerine devredilir",
+			"Ancak mahkeme kararıyla yok edilebilir"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 7 nci maddesinin birinci fıkrasına göre işlenmesini gerektiren sebeplerin ortadan kalkması hâlinde kişisel veriler resen veya ilgili kişinin talebi üzerine veri sorumlusu tarafından silinir, yok edilir veya anonim hâle getirilir.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "7",
+			"clause": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-015",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6698 sayılı Kanun'a göre kişisel verilerin silinmesine, yok edilmesine veya anonim hâle getirilmesine ilişkin usul ve esaslar hangi düzenleyici işlemle belirlenir?",
+		"options": [
+			"Cumhurbaşkanlığı kararnamesi",
+			"Yönetmelik",
+			"Genelge",
+			"Kurul ilke kararı",
+			"Bakanlar Kurulu kararı"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 7 nci maddesinin üçüncü fıkrası bu usul ve esasların yönetmelikle düzenleneceğini hükme bağlar.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "7",
+			"clause": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-016",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "6698 sayılı Kanun'a göre özel nitelikli kişisel veriler, 6 ncı maddenin üçüncü fıkrasındaki şartlardan birinin bulunması hâlinde açık rıza aranmaksızın yurt içinde hangi kayıtla aktarılabilir?",
+		"options": [
+			"İlgili kişiye önceden bildirim yapılmak kaydıyla",
+			"Yeterli önlemler alınmak kaydıyla",
+			"Yalnızca kamu kurum ve kuruluşlarına aktarılmak kaydıyla",
+			"Yeterlilik kararı bulunmak kaydıyla",
+			"Kişisel Verileri Koruma Kurulunun izniyle"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 8 inci maddesinin ikinci fıkrasının (b) bendine göre kişisel veriler, yeterli önlemler alınmak kaydıyla 6 ncı maddenin üçüncü fıkrasındaki şartlardan birinin bulunması hâlinde açık rıza aranmaksızın aktarılabilir. Yeterlilik kararı yurt dışı aktarıma ilişkin bir kavramdır.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "8",
+			"clause": "2-b",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-017",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6698 sayılı Kanun'a göre Kişisel Verileri Koruma Kurulunun yurt dışı aktarıma ilişkin yeterlilik kararı en geç kaç yılda bir değerlendirilir?",
+		"options": [
+			"Dört",
+			"İki",
+			"Beş",
+			"On",
+			"Üç"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 7499 sayılı Kanunla değişik 9 uncu maddesinin ikinci fıkrasına göre yeterlilik kararı Kurul tarafından verilir, Resmî Gazete'de yayımlanır ve en geç dört yılda bir değerlendirilir.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "9",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-018",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6698 sayılı Kanun'a göre yurt dışına aktarımda kullanılan standart sözleşme, imzalanmasından itibaren hangi süre içinde Kişisel Verileri Koruma Kurumuna bildirilir?",
+		"options": [
+			"On gün",
+			"On beş gün",
+			"Üç iş günü",
+			"Beş iş günü",
+			"Otuz gün"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 9 uncu maddesinin beşinci fıkrasına göre standart sözleşme, imzalanmasından itibaren beş iş günü içinde veri sorumlusu veya veri işleyen tarafından Kuruma bildirilir. Bu yükümlülüğe aykırılık 18 inci maddenin (d) bendinde idari para cezasına bağlanmıştır.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "9",
+			"clause": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-019",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "6698 sayılı Kanun'a göre yeterlilik kararının bulunmadığı durumda yurt dışına aktarım için taraflarca sağlanabilecek \"uygun güvenceler\" arasında aşağıdakilerden hangisi yer ALMAZ?",
+		"options": [
+			"Yurt dışındaki ve Türkiye'deki kamu kurumları arasında yapılan, uluslararası sözleşme niteliğinde olmayan anlaşma ve Kurulun izni",
+			"Kurul tarafından ilan edilen standart sözleşmenin varlığı",
+			"Kurul tarafından onaylanan bağlayıcı şirket kurallarının varlığı",
+			"Yeterli korumayı sağlayacak yazılı taahhütname ve Kurulun aktarıma izin vermesi",
+			"Kurulun aktarımın yapılacağı ülke hakkında verdiği yeterlilik kararı"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 9 uncu maddesinin dördüncü fıkrası uygun güvenceleri dört bentte sayar: kamu kurumları arası anlaşma ve Kurul izni, bağlayıcı şirket kuralları, standart sözleşme ve yazılı taahhütname ile Kurul izni. Yeterlilik kararı uygun güvence değil, birinci fıkradaki ayrı aktarım yoludur; uygun güvenceler zaten yeterlilik kararı yokken devreye girer.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "9",
+			"clause": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-020",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Bir bakanlık, kamu hukukuna tâbi bir faaliyeti kapsamında, hakkında yeterlilik kararı bulunmayan ve uygun güvence de sağlanamayan bir ülkeye arızi olarak kişisel veri aktarmak istemektedir. 6698 sayılı Kanun'a göre bakanlık aşağıdaki gerekçelerden hangisine dayanAMAZ?",
+		"options": [
+			"Aktarımın üstün bir kamu yararı için zorunlu olması",
+			"İlgili kişinin, muhtemel riskler hakkında bilgilendirilerek aktarıma açık rıza vermesi",
+			"Kamuya açık bir sicilden, gerekli şartlar sağlanarak ve meşru menfaati olanın talebiyle aktarım yapılması",
+			"Rızasını açıklayamayacak durumdaki kişinin hayatının korunması için aktarımın zorunlu olması",
+			"Bir hakkın tesisi, kullanılması veya korunması için aktarımın zorunlu olması"
+		],
+		"correctIndex": 1,
+		"explanation": "9 uncu maddenin altıncı fıkrası arızi aktarım hâllerini sayar; yedinci fıkraya göre bu fıkranın (a), (b) ve (c) bentleri kamu kurum ve kuruluşlarının kamu hukukuna tâbi faaliyetlerine uygulanmaz. Açık rıza (a) bendidir; diğer şıklar (ç), (d), (e) ve (f) bentleridir ve kamu kurumları da bunlara dayanabilir.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "9",
+			"clause": "7",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-021",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6698 sayılı Kanun'a göre aşağıdakilerden hangisi veri sorumlusunun aydınlatma yükümlülüğü kapsamında ilgili kişiye verilmesi gereken bilgilerden biri DEĞİLDİR?",
+		"options": [
+			"İşlenen kişisel verilerin kimlere ve hangi amaçla aktarılabileceği",
+			"Veri sorumlusunun ve varsa temsilcisinin kimliği",
+			"Kişisel veri toplamanın yöntemi ve hukuki sebebi",
+			"Verileri işleyecek personelin ad ve unvanları",
+			"Kişisel verilerin hangi amaçla işleneceği"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 10 uncu maddesi veri sorumlusunun kimliği, işleme amacı, aktarılabileceği kişiler ve aktarım amacı, toplama yöntemi ve hukuki sebebi ile 11 inci maddedeki diğer haklar konusunda bilgi verilmesini ister. İşlemi yapacak personelin kimliği sayılmamıştır.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "10",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-022",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6698 sayılı Kanun'a göre veri sorumlusu aydınlatma yükümlülüğünü hangi aşamada yerine getirir?",
+		"options": [
+			"Veriler üçüncü kişilere aktarılmadan hemen önce",
+			"Veriler elde edildikten sonraki otuz gün içinde",
+			"Yalnızca ilgili kişinin başvurusu üzerine",
+			"Kişisel verilerin elde edilmesi sırasında",
+			"Veriler silinirken veya yok edilirken"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 10 uncu maddesine göre kişisel verilerin elde edilmesi sırasında veri sorumlusu veya yetkilendirdiği kişi ilgili kişileri bilgilendirmekle yükümlüdür.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "10",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-023",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6698 sayılı Kanun'un 11 inci maddesine göre aşağıdakilerden hangisi ilgili kişinin veri sorumlusuna başvurarak kullanabileceği haklardan biri DEĞİLDİR?",
+		"options": [
+			"Kişisel verilerinin işlenmesi karşılığında ücret talep etme",
+			"Yurt içinde veya yurt dışında verilerin aktarıldığı üçüncü kişileri bilme",
+			"Eksik veya yanlış işlenmiş verilerin düzeltilmesini isteme",
+			"Kanuna aykırı işleme sebebiyle uğradığı zararın giderilmesini talep etme",
+			"Münhasıran otomatik sistemlerle yapılan analiz sonucu aleyhine çıkan sonuca itiraz etme"
+		],
+		"correctIndex": 0,
+		"explanation": "11 inci madde öğrenme, bilgi talep etme, amacı öğrenme, aktarılan üçüncü kişileri bilme, düzeltme, silme veya yok etme, bu işlemlerin üçüncü kişilere bildirilmesini isteme, otomatik analize itiraz ve zararın giderilmesini talep etme haklarını sayar. Verilerin işlenmesi karşılığında ücret isteme hakkı yoktur.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "11",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-024",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "6698 sayılı Kanun'un 11 inci maddesinin (f) bendine göre ilgili kişi, hangi işlemlerin kişisel verilerin aktarıldığı üçüncü kişilere bildirilmesini isteyebilir?",
+		"options": [
+			"Verilerin işlenme amacının",
+			"Uğranılan zararın tazmin edildiğinin",
+			"Düzeltme ile silme veya yok etme işlemlerinin",
+			"Otomatik analiz sonuçlarının",
+			"Verilerin işlenip işlenmediğine ilişkin bilginin"
+		],
+		"correctIndex": 2,
+		"explanation": "(f) bendi, (d) bendi uyarınca yapılan düzeltme ile (e) bendi uyarınca yapılan silme veya yok etme işlemlerinin, verilerin aktarıldığı üçüncü kişilere bildirilmesini isteme hakkını düzenler.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "11",
+			"clause": "1-f",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-025",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6698 sayılı Kanun'a göre veri sorumlusunun veri güvenliğine ilişkin teknik ve idari tedbirleri aşağıdaki amaçlardan hangisine yönelik DEĞİLDİR?",
+		"options": [
+			"Kişisel verilere hukuka aykırı olarak erişilmesini önlemek",
+			"Kişisel verilerin muhafazasını sağlamak",
+			"Kişisel verilerin yurt dışına aktarımını kolaylaştırmak",
+			"Kişisel verilerin hukuka aykırı olarak işlenmesini önlemek",
+			"Uygun güvenlik düzeyini temin etmek"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 12 nci maddesinin birinci fıkrasına göre veri sorumlusu; hukuka aykırı işlemeyi ve erişimi önlemek ve verilerin muhafazasını sağlamak amacıyla uygun güvenlik düzeyini temin etmeye yönelik her türlü teknik ve idari tedbiri almak zorundadır.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "12",
+			"clause": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-026",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Kişisel verilerin veri sorumlusu adına başka bir gerçek veya tüzel kişi tarafından işlenmesi hâlinde veri güvenliği tedbirlerinin alınmasından kim sorumludur?",
+		"options": [
+			"Kişisel Verileri Koruma Kurulu ile veri sorumlusu müştereken sorumludur",
+			"Veri sorumlusu, bu kişilerle birlikte müştereken sorumludur",
+			"Yalnızca verileri işleyen kişi sorumludur",
+			"Yalnızca veri sorumlusu sorumludur, işleyenin sorumluluğu yoktur",
+			"Sorumluluk sözleşmeyle tamamen veri işleyene devredilebilir"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 12 nci maddesinin ikinci fıkrasına göre veri sorumlusu, verilerin kendi adına başka bir kişi tarafından işlenmesi hâlinde birinci fıkradaki tedbirlerin alınması hususunda bu kişilerle birlikte müştereken sorumludur.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "12",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-027",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6698 sayılı Kanun'a göre veri sorumluları ile veri işleyenlerin öğrendikleri kişisel verileri Kanun'a aykırı olarak başkasına açıklamama yükümlülüğü ne zamana kadar sürer?",
+		"options": [
+			"Kurulun kararıyla sona erer",
+			"Görevden ayrılmalarından itibaren iki yıl sürer",
+			"Görevden ayrılmalarından sonra da devam eder",
+			"Görevden ayrılmalarından itibaren beş yıl sürer",
+			"Görev süreleriyle sınırlıdır"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 12 nci maddesinin dördüncü fıkrası, öğrenilen kişisel verileri açıklamama ve işleme amacı dışında kullanmama yükümlülüğünün görevden ayrılmalarından sonra da devam edeceğini düzenler.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "12",
+			"clause": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-028",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "6698 sayılı Kanun'un metnine göre işlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından elde edilmesi hâlinde veri sorumlusunun yükümlülüğü aşağıdakilerden hangisidir?",
+		"options": [
+			"Durumu yalnızca Kurula, otuz gün içinde bildirmek",
+			"Durumu yalnızca ilgilisine, on beş gün içinde bildirmek",
+			"Durumu kendi internet sitesinde ilan etmek",
+			"Durumu yalnızca Cumhuriyet başsavcılığına bildirmek",
+			"Durumu en kısa sürede ilgilisine ve Kurula bildirmek"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 12 nci maddesinin beşinci fıkrasına göre veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir. Durumu internet sitesinde ilan etme yetkisi, gerekmesi hâlinde Kurula aittir.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "12",
+			"clause": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-029",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6698 sayılı Kanun'a göre veri sorumlusu, ilgili kişinin başvurusundaki talepleri en geç kaç gün içinde sonuçlandırır?",
+		"options": [
+			"Altmış",
+			"On beş",
+			"Otuz",
+			"Doksan",
+			"On"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 13 üncü maddesinin ikinci fıkrasına göre veri sorumlusu başvurudaki talepleri, talebin niteliğine göre en kısa sürede ve en geç otuz gün içinde ücretsiz olarak sonuçlandırır.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "13",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-030",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6698 sayılı Kanun'a göre işlemin ayrıca bir maliyet gerektirmesi nedeniyle başvurucudan ücret alınmış, ancak başvurunun veri sorumlusunun hatasından kaynaklandığı anlaşılmıştır. Alınan ücretle ilgili ne yapılır?",
+		"options": [
+			"Yarısı ilgiliye iade edilir",
+			"Kişisel Verileri Koruma Kurumuna aktarılır",
+			"Hazineye gelir kaydedilir",
+			"İade edilmez, ancak sonraki başvurudan mahsup edilir",
+			"İlgiliye iade edilir"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 13 üncü maddesinin üçüncü fıkrasına göre başvurunun veri sorumlusunun hatasından kaynaklanması hâlinde alınan ücret ilgiliye iade edilir. Ücret, ikinci fıkraya göre Kurulca belirlenen tarifeye göre alınabilir.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "13",
+			"clause": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-031",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Veri sorumlusuna yaptığı başvurusu reddedilen ilgili kişi, 6698 sayılı Kanun'a göre Kurula hangi süreler içinde şikâyette bulunabilir?",
+		"options": [
+			"Cevabı öğrendiği tarihten itibaren otuz ve her hâlde başvuru tarihinden itibaren doksan gün",
+			"Cevabı öğrendiği tarihten itibaren altmış ve her hâlde başvuru tarihinden itibaren doksan gün",
+			"Cevabı öğrendiği tarihten itibaren on beş ve her hâlde başvuru tarihinden itibaren otuz gün",
+			"Cevabı öğrendiği tarihten itibaren on beş ve her hâlde başvuru tarihinden itibaren altmış gün",
+			"Cevabı öğrendiği tarihten itibaren otuz ve her hâlde başvuru tarihinden itibaren altmış gün"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 14 üncü maddesinin birinci fıkrasına göre ilgili kişi, veri sorumlusunun cevabını öğrendiği tarihten itibaren otuz ve her hâlde başvuru tarihinden itibaren altmış gün içinde Kurula şikâyette bulunabilir.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "14",
+			"clause": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-032",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Bir vatandaş, kişisel verilerinin hukuka aykırı işlendiğini düşündüğü bir kamu kurumuna hiç başvurmadan doğrudan Kişisel Verileri Koruma Kuruluna şikâyette bulunmuştur. 6698 sayılı Kanun'a göre bu şikâyet hakkında hangisi doğrudur?",
+		"options": [
+			"Veri sorumlusuna başvuru yolu tüketilmeden şikâyet yoluna başvurulamaz",
+			"Kamu kurumlarına karşı başvuru şartı aranmaz, şikâyet incelenir",
+			"Kurul şikâyeti altmış gün içinde karara bağlamak zorundadır",
+			"Şikâyet doğrudan idare mahkemesine gönderilir",
+			"Kurul, kurumu otuz gün içinde başvuruyu cevaplamaya zorlar ve şikâyeti bekletir"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 14 üncü maddesinin ikinci fıkrasına göre 13 üncü madde uyarınca başvuru yolu tüketilmeden şikâyet yoluna başvurulamaz. Kanun kamu kurumu olan veri sorumlusu için bir ayrık tutma öngörmez.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "14",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-033",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6698 sayılı Kanun'a göre veri sorumlusu, Kurulun inceleme konusuyla ilgili istediği bilgi ve belgeleri hangi süre içinde göndermek zorundadır?",
+		"options": [
+			"On beş gün",
+			"Otuz gün",
+			"Altmış gün",
+			"Yedi gün",
+			"On gün"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 15 inci maddesinin üçüncü fıkrasına göre devlet sırrı niteliğindeki bilgi ve belgeler hariç veri sorumlusu, Kurulun istediği bilgi ve belgeleri on beş gün içinde göndermek ve gerektiğinde yerinde inceleme yapılmasına imkân sağlamak zorundadır.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "15",
+			"clause": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-034",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6698 sayılı Kanun'a göre şikâyet tarihinden itibaren altmış gün içinde Kurul tarafından cevap verilmezse ne olur?",
+		"options": [
+			"Şikâyet resen incelemeye dönüşür",
+			"Talep kabul edilmiş sayılır",
+			"Süre kendiliğinden otuz gün uzar",
+			"Talep reddedilmiş sayılır",
+			"Dosya idare mahkemesine gönderilir"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 15 inci maddesinin dördüncü fıkrasına göre şikâyet tarihinden itibaren altmış gün içinde cevap verilmezse talep reddedilmiş sayılır.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "15",
+			"clause": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-035",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6698 sayılı Kanun'a göre Kurulun, tespit ettiği hukuka aykırılıkların giderilmesine ilişkin kararı veri sorumlusu tarafından tebliğden itibaren en geç ne kadar sürede yerine getirilir?",
+		"options": [
+			"On beş gün",
+			"Yedi gün",
+			"Altmış gün",
+			"Otuz gün",
+			"Doksan gün"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 15 inci maddesinin beşinci fıkrasına göre Kurul kararı tebliğden itibaren gecikmeksizin ve en geç otuz gün içinde yerine getirilir. Bu karara uymamak 18 inci maddede idari para cezasına bağlanmıştır.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "15",
+			"clause": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-036",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "6698 sayılı Kanun'a göre Kurul, veri işlenmesinin veya verinin yurt dışına aktarılmasının durdurulmasına hangi koşullarda karar verebilir?",
+		"options": [
+			"Telafisi güç veya imkânsız zararların doğması ve açıkça hukuka aykırılık olması hâlinde",
+			"Yalnızca mahkeme kararı bulunması hâlinde",
+			"Veri sorumlusunun Veri Sorumluları Siciline kayıtlı olmaması hâlinde",
+			"İhlalin yaygın olduğunun tespit edilmesi hâlinde",
+			"İlgili kişinin talep etmesi hâlinde, başkaca bir koşul aranmaksızın"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 15 inci maddesinin yedinci fıkrası, telafisi güç veya imkânsız zararların doğması ve açıkça hukuka aykırılık olması koşullarının birlikte bulunmasını arar. İhlalin yaygın olması ise altıncı fıkraya göre ilke kararı alınmasının sebebidir.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "15",
+			"clause": "7",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-037",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "6698 sayılı Kanun'a göre hangi kanunun ilgili maddesindeki şartları taşımayan ihbar veya şikâyetler Kurulca incelemeye alınmaz?",
+		"options": [
+			"7201 sayılı Tebligat Kanunu",
+			"2577 sayılı İdari Yargılama Usulü Kanunu",
+			"5271 sayılı Ceza Muhakemesi Kanunu",
+			"4982 sayılı Bilgi Edinme Hakkı Kanunu",
+			"3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 15 inci maddesinin ikinci fıkrasına göre 3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanunun 6 ncı maddesinde belirtilen şartları taşımayan ihbar veya şikâyetler incelemeye alınmaz.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "15",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-038",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6698 sayılı Kanun'a göre Veri Sorumluları Sicili kim tarafından ve nasıl tutulur?",
+		"options": [
+			"Her veri sorumlusu tarafından kendi bünyesinde",
+			"Cumhurbaşkanlığı tarafından, gizli olarak",
+			"Ticaret Bakanlığı tarafından, kamuya açık olarak",
+			"Kurul tarafından, yalnızca kamu kurumlarına açık olarak",
+			"Kurulun gözetiminde Başkanlık tarafından, kamuya açık olarak"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 16 ncı maddesinin birinci fıkrasına göre Kurulun gözetiminde, Başkanlık tarafından kamuya açık olarak Veri Sorumluları Sicili tutulur.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "16",
+			"clause": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-039",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "6698 sayılı Kanun'a göre Veri Sorumluları Siciline kayıt zorunluluğu ile ilgili aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Kayıt veri işlemeye başlamadan önce yapılır; objektif kriterlere göre istisnayı Kurul getirebilir",
+			"Kayıt isteğe bağlıdır; Kurul gerekli görürse zorunlu kılar",
+			"Kayıt veri işlemeye başlamadan önce yapılır; istisna ancak kanunla getirilebilir",
+			"Kayıt yalnızca kamu kurumları için zorunludur; istisna getirilemez",
+			"Kayıt veri işlemeye başladıktan sonra bir yıl içinde yapılır; istisnayı Başkan getirir"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 16 ncı maddesinin ikinci fıkrasına göre kişisel verileri işleyen gerçek ve tüzel kişiler veri işlemeye başlamadan önce Sicile kaydolmak zorundadır. Kurul, işlenen verinin niteliği, sayısı, işlemenin kanundan kaynaklanması gibi objektif kriterlere göre kayıt zorunluluğuna istisna getirebilir.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "16",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-040",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "6698 sayılı Kanun'un 18 inci maddesine göre aşağıdaki fiillerden hangisi idari para cezasına bağlanmış kabahatlerden biri DEĞİLDİR?",
+		"options": [
+			"Kurulun 15 inci madde uyarınca verdiği kararların yerine getirilmemesi",
+			"Veri güvenliğine ilişkin yükümlülüklerin yerine getirilmemesi",
+			"İlgili kişinin 11 inci maddedeki hakları kapsamındaki başvurusuna otuz gün içinde cevap verilmemesi",
+			"Aydınlatma yükümlülüğünün yerine getirilmemesi",
+			"Veri Sorumluları Siciline kayıt ve bildirim yükümlülüğüne aykırı hareket edilmesi"
+		],
+		"correctIndex": 2,
+		"explanation": "18 inci maddenin birinci fıkrası 10 uncu (aydınlatma), 12 nci (veri güvenliği), 15 inci (Kurul kararları), 16 ncı (Sicil) maddelere ve 9 uncu maddenin beşinci fıkrasındaki bildirime aykırılığı idari para cezasına bağlar. Başvuruya süresinde cevap verilmemesi şikâyet yolunu açar, kabahat olarak sayılmamıştır.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "18",
+			"clause": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-041",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "6698 sayılı Kanun'un 7499 sayılı Kanunla yapılan değişiklikten sonraki hâline göre Kurulca verilen idari para cezalarına karşı hangi yargı merciinde dava açılır?",
+		"options": [
+			"Asliye ceza mahkemelerinde",
+			"İdare mahkemelerinde",
+			"Sulh ceza hâkimliklerinde",
+			"Asliye hukuk mahkemelerinde",
+			"Doğrudan Danıştayda"
+		],
+		"correctIndex": 1,
+		"explanation": "7499 sayılı Kanunla 18 inci maddeye eklenen üçüncü fıkraya göre Kurulca verilen idari para cezalarına karşı idare mahkemelerinde dava açılabilir. Değişiklikten önce bu cezalara karşı sulh ceza hâkimliğine başvuruluyordu; geçici 3 üncü madde 1/6/2024 itibarıyla sulh ceza hâkimliklerinde görülmekte olan başvuruları bu hâkimliklerde bırakmıştır.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "18",
+			"clause": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-042",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6698 sayılı Kanun'a göre Kişisel Verileri Koruma Kurumunun karar organı aşağıdakilerden hangisidir?",
+		"options": [
+			"Başkanlık",
+			"Kurum Başkanı",
+			"İlişkili bakan",
+			"Kişisel Verileri Koruma Kurulu",
+			"Kurum Genel Kurulu"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 19 uncu maddesinin dördüncü fıkrasına göre Kurum, Kurul ve Başkanlıktan oluşur; Kurumun karar organı Kuruldur.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "19",
+			"clause": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-043",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Kişisel Verileri Koruma Kurulunun dokuz üyesinin seçimi 6698 sayılı Kanun'un güncel hâline göre nasıl yapılır?",
+		"options": [
+			"Tüm üyeleri Cumhurbaşkanı tarafından seçilir",
+			"Yedi üyesi Türkiye Büyük Millet Meclisi, iki üyesi Cumhurbaşkanı tarafından seçilir",
+			"Beş üyesi Türkiye Büyük Millet Meclisi, dört üyesi Cumhurbaşkanı tarafından seçilir",
+			"Dört üyesi Türkiye Büyük Millet Meclisi, beş üyesi Cumhurbaşkanı tarafından seçilir",
+			"Beş üyesi Türkiye Büyük Millet Meclisi, iki üyesi Cumhurbaşkanı, iki üyesi Bakanlar Kurulu tarafından seçilir"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 21 inci maddesinin ikinci fıkrasına göre Kurul dokuz üyeden oluşur; beş üyesi TBMM, dört üyesi Cumhurbaşkanı tarafından seçilir. 703 sayılı KHK'den önce iki üye Cumhurbaşkanı, iki üye Bakanlar Kurulu tarafından seçiliyordu.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "21",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-044",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6698 sayılı Kanun'a göre Kişisel Verileri Koruma Kurulu üyelerinin görev süresi ile ilgili hangisi doğrudur?",
+		"options": [
+			"Görev süresi dört yıldır; üye yalnızca bir kez daha seçilebilir",
+			"Görev süresi beş yıldır; yeniden seçilemez",
+			"Görev süresi yedi yıldır; yeniden seçilebilir",
+			"Görev süresi dört yıldır; süresi biten üye yeniden seçilebilir",
+			"Görev süresi altı yıldır; yeniden seçilemez"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 21 inci maddesinin sekizinci fıkrasına göre Kurul üyelerinin görev süresi dört yıldır ve süresi biten üye yeniden seçilebilir.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "21",
+			"clause": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-045",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Kişisel Verileri Koruma Kuruluna seçilen üyeler kimin huzurunda yemin ederler?",
+		"options": [
+			"Anayasa Mahkemesi Genel Kurulu",
+			"Yargıtay Birinci Başkanlık Kurulu",
+			"Cumhurbaşkanı",
+			"Danıştay Başkanlar Kurulu",
+			"Türkiye Büyük Millet Meclisi Genel Kurulu"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 21 inci maddesinin dokuzuncu fıkrasına göre seçilen üyeler Yargıtay Birinci Başkanlık Kurulu huzurunda yemin ederler; Yargıtaya yemin için yapılan başvuru acele işlerden sayılır.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "21",
+			"clause": "9",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-046",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6698 sayılı Kanun'a göre Kurul üyelerinin görevleri sebebiyle işledikleri iddia edilen suçlara ilişkin soruşturma izni kim tarafından verilir?",
+		"options": [
+			"Kurumun ilişkili olduğu bakan",
+			"Cumhurbaşkanı",
+			"Türkiye Büyük Millet Meclisi Başkanı",
+			"Kurul Başkanı",
+			"Adalet Bakanı"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 21 inci maddesinin on birinci fıkrasına göre soruşturmalar 4483 sayılı Kanuna göre yapılır ve soruşturma izni Cumhurbaşkanı tarafından verilir. Bu yetki 703 sayılı KHK ile Başbakandan Cumhurbaşkanına geçmiştir.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "21",
+			"clause": "11",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-047",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Kişisel Verileri Koruma Kurulunun toplantı ve karar yeter sayısı ile ilgili aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Başkan dâhil en az yedi üyeyle toplanır, üye tam sayısının salt çoğunluğuyla karar alır",
+			"Üye tam sayısıyla toplanır, oy çokluğuyla karar alır; çekimser oy kullanılabilir",
+			"Başkan dâhil en az beş üyeyle toplanır, toplantıya katılanların salt çoğunluğuyla karar alır",
+			"Başkan dâhil en az altı üyeyle toplanır, üye tam sayısının salt çoğunluğuyla karar alır; üyeler çekimser oy kullanamaz",
+			"Başkan dâhil en az altı üyeyle toplanır, toplantıya katılanların üçte iki çoğunluğuyla karar alır"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 23 üncü maddesinin ikinci fıkrasına göre Kurul başkan dâhil en az altı üye ile toplanır ve üye tam sayısının salt çoğunluğuyla karar alır. Kurul üyeleri çekimser oy kullanamaz.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "23",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-048",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "6698 sayılı Kanun'a göre bir Kurul üyesi, aşağıdakilerden hangisini ilgilendiren konudaki toplantı ve oylamaya katılabilir?",
+		"options": [
+			"Dördüncü derece kan hısmını",
+			"İkinci derece kayın hısmını",
+			"Evlatlığını",
+			"Aralarındaki evlilik bağı kalkmış olan eşini",
+			"Üçüncü derece kan hısmını"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 23 üncü maddesinin üçüncü fıkrasına göre Kurul üyeleri kendilerini, üçüncü dereceye kadar kan ve ikinci dereceye kadar kayın hısımlarını, evlatlıklarını ve evlilik bağı kalkmış olsa bile eşlerini ilgilendiren konulardaki toplantı ve oylamaya katılamaz. Dördüncü derece kan hısımlığı bu yasağın dışındadır.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "23",
+			"clause": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-049",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6698 sayılı Kanun'a göre Kurul kararları ve varsa karşı oy gerekçeleri karar tarihinden itibaren en geç ne kadar sürede yazılır?",
+		"options": [
+			"On beş gün",
+			"Otuz gün",
+			"On gün",
+			"Altmış gün",
+			"Yedi gün"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 23 üncü maddesinin beşinci fıkrasına göre Kurulda görüşülen işler tutanağa bağlanır; kararlar ve varsa karşı oy gerekçeleri karar tarihinden itibaren en geç on beş gün içinde yazılır.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "23",
+			"clause": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-050",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "6698 sayılı Kanun'un 28 inci maddesine göre aşağıdaki hâllerin hangisinde Kanun hükümleri hiç UYGULANMAZ?",
+		"options": [
+			"Kişisel verilerin bir kamu kurumunca disiplin soruşturması için işlenmesi",
+			"Kişisel verilerin bir belediyece vergi tahakkuku amacıyla işlenmesi",
+			"Kişisel verilerin yargı makamlarınca soruşturma, kovuşturma veya yargılama işlemlerine ilişkin olarak işlenmesi",
+			"Kişisel verilerin bir hastanece tedavi amacıyla işlenmesi",
+			"Kişisel verilerin bir kamu kurumunca personel özlük dosyası için işlenmesi"
+		],
+		"correctIndex": 2,
+		"explanation": "28 inci maddenin birinci fıkrasının (d) bendine göre kişisel verilerin soruşturma, kovuşturma, yargılama veya infaz işlemlerine ilişkin olarak yargı makamları veya infaz mercilerince işlenmesinde Kanun hiç uygulanmaz. Disiplin soruşturması ile vergi ve mali konular ise ikinci fıkradaki kısmi istisnalardır: orada yalnızca 10, 11 (zarar talebi hariç) ve 16 ncı maddeler uygulanmaz.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "28",
+			"clause": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-051",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Bir kamu kurumu, kanunun verdiği yetkiye dayanarak bir personeli hakkında disiplin soruşturması yürütmekte ve bu kapsamda kişisel veri işlemektedir. 6698 sayılı Kanun'un 28 inci maddesine göre bu durumda aşağıdakilerden hangisi UYGULANMAYA DEVAM EDER?",
+		"options": [
+			"İlgili kişinin verilerinin işlenip işlenmediğini öğrenme hakkı",
+			"İlgili kişinin, kanuna aykırı işleme nedeniyle uğradığı zararın giderilmesini talep etme hakkı",
+			"Veri Sorumluları Siciline kayıt yükümlülüğü",
+			"Veri sorumlusunun aydınlatma yükümlülüğü",
+			"İlgili kişinin verilerin aktarıldığı üçüncü kişileri bilme hakkı"
+		],
+		"correctIndex": 1,
+		"explanation": "28 inci maddenin ikinci fıkrasının (c) bendi disiplin soruşturması için gerekli veri işlemeyi kısmi istisna sayar: 10 uncu madde (aydınlatma), zararın giderilmesini talep etme hakkı hariç 11 inci madde ve 16 ncı madde (Sicil) uygulanmaz. Zararın giderilmesini isteme hakkı istisnanın dışında bırakıldığı için uygulanmaya devam eder.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "28",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-052",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6698 sayılı Kanun'a göre gerçek kişilerin tamamen kendileriyle veya aynı konutta yaşayan aile fertleriyle ilgili faaliyetler kapsamında kişisel veri işlemesi hangi koşullarla Kanun kapsamı dışında kalır?",
+		"options": [
+			"Kurula önceden bildirim yapılması",
+			"Verilerin yalnızca kâğıt ortamda tutulması",
+			"Verilerin üçüncü kişilere verilmemesi ve veri güvenliğine ilişkin yükümlülüklere uyulması",
+			"Verilerin bir yıldan fazla saklanmaması",
+			"Aile fertlerinin her birinin yazılı açık rıza vermesi"
+		],
+		"correctIndex": 2,
+		"explanation": "28 inci maddenin birinci fıkrasının (a) bendine göre bu istisna, kişisel verilerin üçüncü kişilere verilmemesi ve veri güvenliğine ilişkin yükümlülüklere uyulması kaydıyla uygulanır.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "28",
+			"clause": "1-a",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-kvkk-053",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6698 sayılı Kanun'a göre Kişisel Verileri Koruma Kurumunun merkezi neresidir?",
+		"options": [
+			"Kurul kararıyla belirlenen il",
+			"Cumhurbaşkanınca belirlenen il",
+			"Ankara",
+			"İstanbul",
+			"İzmir"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 19 uncu maddesinin üçüncü fıkrasına göre Kurumun merkezi Ankara'dadır. Kurum idari ve mali özerkliğe sahip, kamu tüzel kişiliğini haizdir ve Cumhurbaşkanının görevlendireceği bakan ile ilişkilidir.",
+		"legalRef": {
+			"law": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"lawId": "6698",
+			"article": "19",
+			"clause": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6698 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7499 değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"kvkk",
+			"kisisel-veri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	}
+]
