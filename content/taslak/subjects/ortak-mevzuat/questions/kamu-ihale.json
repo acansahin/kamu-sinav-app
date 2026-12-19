@@ -1656,5 +1656,1087 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-047",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "4734 sayılı Kanun'un 3 üncü maddesinde sayılan istisna alımlarla ilgili aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Bu alımlar için Kamu İhale Kurumundan izin alınır",
+			"Bu alımlarda yalnızca şikâyet hükümleri uygulanır",
+			"Bu alımlarda Kanun'un ceza ve ihalelerden yasaklama hükümleri uygulanır",
+			"Bu alımlara Kanun'un hiçbir hükmü uygulanmaz",
+			"Bu alımlar yalnızca açık ihale usulüyle yapılır"
+		],
+		"correctIndex": 2,
+		"explanation": "4734 sayılı Kanun'un 3 üncü maddesinde sayılan mal veya hizmet alımları ile yapım işleri, ceza ve ihalelerden yasaklama hükümleri hariç bu Kanun'a tabi değildir. Yani istisna alımlarda da yasak fiil ve yasaklama hükümleri geçerlidir.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-048",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4734 sayılı Kanun'a göre ön yeterlik için başvuruda bulunan gerçek veya tüzel kişiye ne ad verilir?",
+		"options": [
+			"Yüklenici",
+			"Aday",
+			"İstekli olabilecek",
+			"İstekli",
+			"Tedarikçi"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 4 üncü maddesine göre ön yeterlik için başvuruda bulunan kişi aday, teklif veren kişi istekli, ihale dokümanını satın alan kişi istekli olabilecek, üzerine ihale yapılıp sözleşme imzalanan istekli ise yüklenicidir.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-049",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4734 sayılı Kanun'daki tanıma göre ihale işlemleri ne zaman tamamlanmış olur?",
+		"options": [
+			"İhale komisyonu kararının alınmasıyla",
+			"İşin geçici kabulünün yapılmasıyla",
+			"İhale yetkilisinin onayını müteakip sözleşmenin imzalanmasıyla",
+			"Tekliflerin açılmasıyla",
+			"Kesin teminatın alınmasıyla"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 4 üncü maddesine göre ihale, bu Kanunda yazılı usul ve şartlarla mal veya hizmet alımı ya da yapım işinin istekliler arasından seçilecek birisi üzerine bırakıldığını gösteren ve ihale yetkilisinin onayını müteakip sözleşmenin imzalanması ile tamamlanan işlemlerdir.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-050",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "4734 sayılı Kanun'a göre çevresel etki değerlendirmesi gerektiren bir yapım işinde ÇED olumlu belgesi hangi durumda aranmaz?",
+		"options": [
+			"Yaklaşık maliyeti eşik değerin altında kalan işlerde",
+			"Yapım süresi bir yılı aşmayan işlerde",
+			"Ön ilan yapılan işlerde",
+			"Belli istekliler arasında ihale usulüyle yapılan işlerde",
+			"Doğal afetler nedeniyle acilen yapılması gereken yapım işlerinde"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 5 inci maddesine göre çevresel etki değerlendirmesi gereken işlerde ihaleye çıkılabilmesi için ÇED olumlu belgesi zorunludur. Ancak doğal afetler nedeniyle acilen yapılması gereken yapım işlerinde bu belge aranmaz.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-051",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4734 sayılı Kanun'a göre aralarında doğal bağlantı bulunmayan mal alımı, hizmet alımı ve yapım işleri hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Eşik değerin altındaysa birlikte ihale edilebilir",
+			"Birlikte ihale edilemez",
+			"İhale yetkilisinin onayıyla birlikte ihale edilebilir",
+			"Kamu İhale Kurumunun izniyle birlikte ihale edilebilir",
+			"Yalnızca pazarlık usulüyle birlikte ihale edilebilir"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 5 inci maddesine göre aralarında doğal bağlantı olmayan mal, hizmet ve yapım işleri birlikte ihale edilemez. Ayrıca eşik değerlerin altında kalmak amacıyla ihtiyaçlar kısımlara bölünemez.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-052",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "4734 sayılı Kanun'a göre iş ortaklığı ile konsorsiyum arasındaki fark bakımından aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"İş ortaklığında ortaklar işin tümünü birlikte üstlenir ve müteselsil sorumludur; konsorsiyumda her ortak ayrı uzmanlık gerektiren kısmı üstlenir",
+			"İş ortaklığında ortaklar yalnızca kendi kısmından sorumludur; konsorsiyumda sorumluluk müteselsildir",
+			"Konsorsiyumda pilot ortak, iş ortaklığında koordinatör ortak bulunur",
+			"İkisi arasında hukuki bir fark yoktur",
+			"İş ortaklığı yalnızca yapım işlerine, konsorsiyum yalnızca mal alımlarına teklif verebilir"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 14 üncü maddesine göre iş ortaklığı işin tümünü birlikte yapmak üzere oluşturulur ve ortaklar müşterek ve müteselsil sorumludur; iş ortaklığında pilot ortak bulunur. Konsorsiyumda ise ortaklar işin farklı uzmanlık gerektiren kısımlarını üstlenir ve koordinatör ortak belirlenir.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "14",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-053",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "4734 sayılı Kanun'a göre ortak girişimlerle ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. İş ortaklıkları her türlü ihaleye teklif verebilir.\nII. Konsorsiyumların teklif verip veremeyeceği ihale dokümanında idarece belirtilir.\nIII. İhale üzerinde kalan ortak girişim, sözleşme imzalanmadan önce noter tasdikli ortaklık sözleşmesini idareye vermek zorundadır.",
+		"options": [
+			"Yalnız I",
+			"I ve II",
+			"I ve III",
+			"II ve III",
+			"I, II ve III"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 14 üncü maddesine göre iş ortaklıkları her ihaleye teklif verebilir; konsorsiyumların teklif verip veremeyeceğini ise idare ihale dokümanında belirtir. İhale üzerinde kalan ortak girişim, sözleşmeden önce noter tasdikli ortaklık sözleşmesini vermek zorundadır. Üç ifade de doğrudur.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "14",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-054",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "4734 sayılı Kanun'a göre işin bir kısmının alt yüklenicilere yaptırılması hâlinde yüklenicinin sorumluluğu ne olur?",
+		"options": [
+			"Sorumluluk tamamen alt yükleniciye geçer",
+			"Sorumluluk alt yükleniciyle yarı yarıya paylaşılır",
+			"Yüklenicinin sorumluluğu ortadan kalkmaz",
+			"Sorumluluk idareye geçer",
+			"Yüklenici yalnızca idareye bildirimden sorumlu olur"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 15 inci maddesine göre alt yüklenicilerin çalıştırılması, yüklenicinin sorumluluğunu ortadan kaldırmaz.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "15",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-055",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4734 sayılı Kanun'a göre idare, ihale saatinden önce ihaleyi iptal ederse verilmiş olan teklifler hakkında ne yapılır?",
+		"options": [
+			"Teklifler bir sonraki ihalede kullanılmak üzere saklanır",
+			"Teklifler açılmaksızın isteklilere iade edilir; istekliler hak talebinde bulunamaz",
+			"İsteklilere doküman bedeli ve tazminat ödenir",
+			"Geçici teminatlar gelir kaydedilir",
+			"Teklifler açılır ve en düşük teklif sahibine bilgi verilir"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 16 ncı maddesine göre ihale saatinden önce ihalenin iptal edilmesi hâlinde, verilmiş olan teklifler açılmaksızın isteklilere iade edilir ve istekliler idareden herhangi bir hak talebinde bulunamaz.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "16",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-056",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Açık ihale usulüyle ve kırk gün ilan süresiyle yapılacak bir ihalenin ilanında 24 üncü maddeye ilişkin bir hata tespit edilmiştir. 4734 sayılı Kanun'a göre düzeltme ilanı en geç ne zaman yapılabilir?",
+		"options": [
+			"İhale tarihinden en az üç gün önce",
+			"İlk ilan tarihinden itibaren on gün içinde",
+			"Düzeltme ilanı yapılamaz, ihale iptal edilir",
+			"İlk ilan tarihinden itibaren yirmi gün içinde",
+			"İlk ilan tarihinden itibaren on beş gün içinde"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 26 ncı maddesine göre 24 ve 25 inci maddelere aykırı hatalar için düzeltme ilanı yapılabilir. Bu süre, ilan süresi yirmi beş ve kırk gün olan ihalelerde on beş gün, diğer ihalelerde on gündür.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "26",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-057",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4734 sayılı Kanun'a göre ihale dokümanında idari şartnamede mutlaka belirtilmesi gereken hususlardan biri aşağıdakilerden hangisidir?",
+		"options": [
+			"Yaklaşık maliyetin tutarı",
+			"Kesin teminatın en düşük ve en yüksek tutarı",
+			"İhaleye katılacak isteklilerin adları",
+			"İdarenin ihale saatinden önce ihaleyi iptal etmekte ve bütün teklifleri reddetmekte serbest olduğu",
+			"İhale komisyonu üyelerinin kimlikleri"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 27 nci maddesine göre ihale dokümanı idari şartname, teknik şartname ve sözleşme tasarısından oluşur. İdari şartnamede idarenin ihale saatinden önce ihaleyi iptal etmekte ve bütün teklifleri reddetmekte serbest olduğu belirtilir. Yaklaşık maliyet ise isteklilere açıklanmaz.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "27",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-058",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4734 sayılı Kanun'a göre ihale dokümanının bedeli hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Yaklaşık maliyetin binde biri olarak belirlenir",
+			"Doküman her durumda bedelsiz verilir",
+			"Kamu İhale Kurumunca her ihale için ayrı belirlenir",
+			"Dokümanın basım maliyetini aşamaz",
+			"İdare tarafından serbestçe belirlenir"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 28 inci maddesine göre ihale dokümanı idarede bedelsiz görülebilir; ihaleye katılmak isteyenlerin dokümanı satın alması zorunludur. Doküman bedeli, basım maliyetini aşmayacak şekilde belirlenir.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "28",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-059",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "4734 sayılı Kanun'a göre ihale saatinden sonra idareye ulaşan teklifler hakkında ne yapılır?",
+		"options": [
+			"Kabul edilir ancak puanı düşürülür",
+			"Bir sonraki ihaleye kadar saklanır",
+			"Kabul edilmez ve açılmaksızın iade edilir",
+			"Posta ile gönderildiyse kabul edilir",
+			"İhale komisyonunun takdirine göre değerlendirilir"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 30 uncu maddesine göre ihale saatinden sonra verilen teklifler kabul edilmez ve açılmaksızın iade edilir. Posta ile gönderilen tekliflerin de ihale saatine kadar idareye ulaşması gerekir.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "30",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-060",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "4734 sayılı Kanun'a göre ihale dokümanında belirtilen teklif geçerlilik süresi nasıl uzatılabilir?",
+		"options": [
+			"İsteklinin kabulüyle, en fazla dokümanda belirtilen süre kadar",
+			"İhale komisyonu kararıyla en fazla otuz gün",
+			"Teklif geçerlilik süresi hiçbir şekilde uzatılamaz",
+			"İdarenin tek taraflı kararıyla sınırsız olarak",
+			"Kamu İhale Kurumunun onayıyla bir yıla kadar"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 32 nci maddesine göre zorunlu hâllerde teklif geçerlilik süresi isteklinin kabulü ile en fazla ihale dokümanında belirtilen süre kadar uzatılabilir.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "32",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-061",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "4734 sayılı Kanun'a göre geçici teminat mektubunun geçerlilik süresi en az ne kadar olmalıdır?",
+		"options": [
+			"Teklif geçerlilik süresinden en az otuz gün fazla",
+			"İhale tarihinden itibaren altı ay",
+			"Teklif geçerlilik süresi kadar",
+			"Teklif geçerlilik süresinden en az on beş gün fazla",
+			"Sözleşme süresinin sonuna kadar"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 35 inci maddesine göre geçici teminat mektuplarının geçerlilik süresi, teklif geçerlilik süresinden en az otuz gün fazla olmalıdır.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "35",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-062",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "4734 sayılı Kanun'a göre ihale komisyonunun tekliflerin değerlendirilmesi sırasında isteklilerden açıklama istemesi hâlinde aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Açıklama istenebilir ancak teklif fiyatında değişiklik yapılamaz",
+			"Açıklama yalnızca ihale yetkilisince istenebilir",
+			"İstekli açıklamayla birlikte fiyatını düşürebilir",
+			"İstekli yeni bir teklif zarfı sunar",
+			"Açıklama istenmesi ihalenin iptalini gerektirir"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 37 nci maddesine göre komisyon tekliflerin incelenmesi ve karşılaştırılmasında isteklilerden yazılı açıklama isteyebilir; ancak açıklama teklif fiyatında değişiklik yapılması şeklinde olamaz. Teklifin esasını değiştirmeyecek bilgi eksiklikleri ise belirlenen sürede tamamlatılır.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "37",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-063",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4734 sayılı Kanun'a göre idarenin, ihale komisyonu kararı üzerine bütün teklifleri reddederek ihaleyi iptal etmesi hâlinde aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"İdare aynı işi bir yıl boyunca ihale edemez",
+			"İptal hâlinde geçici teminatlar gelir kaydedilir",
+			"İdare serbesttir; isteklilerden talep edenlere iptal gerekçesi bildirilir",
+			"İptal için Kamu İhale Kurumunun onayı gerekir",
+			"İdare isteklilere teklif hazırlama giderlerini ödemek zorundadır"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 39 uncu maddesine göre idareler, ihale komisyonunun kararı üzerine verilmiş olan bütün teklifleri reddederek ihaleyi iptal etmekte serbesttir. İptal nedeniyle istekliler bir hak talebinde bulunamaz; talep edenlere iptalin gerekçesi bildirilir.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "39",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-064",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "4734 sayılı Kanun'a göre sözleşmeye davet edilen yerli istekli, tebligatı izleyen kaç gün içinde kesin teminatı vererek sözleşmeyi imzalamak zorundadır?",
+		"options": [
+			"On gün",
+			"On beş gün",
+			"Yirmi iki gün",
+			"Beş gün",
+			"Yedi gün"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 42 nci maddesine göre ihale üzerinde kalan istekli, tebligatı izleyen on gün içinde kesin teminatı vererek sözleşmeyi imzalamak zorundadır. Yabancı istekliler için bu süreye on iki gün eklenir.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "42",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-065",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4734 sayılı Kanun'a göre ihale sonucunda düzenlenen sözleşmelerin noterde tescili hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Yalnızca mal alımlarında zorunludur",
+			"İhale dokümanında aksi belirtilmedikçe zorunlu değildir",
+			"Sözleşmeler hiçbir durumda notere tescil ettirilemez",
+			"Bütün sözleşmelerde zorunludur",
+			"Yaklaşık maliyeti eşik değerin üzerindeki işlerde zorunludur"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 46 ncı maddesine göre bu Kanun'a göre yapılan bütün ihaleler sözleşmeye bağlanır. İhale dokümanında aksi belirtilmedikçe sözleşmenin notere tescil ettirilmesi zorunlu değildir; dokümana aykırı sözleşme de düzenlenemez.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "46",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-066",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4734 sayılı Kanun'a göre ihale sonuçları Kamu İhale Kurumuna en geç ne kadar sürede bildirilir?",
+		"options": [
+			"Beş iş günü içinde",
+			"Üç gün içinde",
+			"Mali yıl sonuna kadar",
+			"On beş gün içinde",
+			"Otuz gün içinde"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 47 nci maddesine göre ihale sonuçları, Kamu İhale Bülteninde yayımlanmak üzere en geç on beş gün içinde Kamu İhale Kurumuna bildirilir.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "47",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-067",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4734 sayılı Kanun'a göre danışmanlık hizmet ihalelerinde oluşturulan kısa listede en az ve en fazla kaç aday bulunur?",
+		"options": [
+			"En az beş, en fazla on beş",
+			"En az üç, en fazla yedi",
+			"En az iki, en fazla beş",
+			"En az üç, en fazla on",
+			"En az dört, en fazla yirmi"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 49 uncu maddesine göre danışmanlık hizmet ihalelerinde ön yeterlik değerlendirmesi sonucunda en az üç, en fazla on adaydan oluşan kısa liste belirlenir. Davet edilebilecek aday sayısı üçten az ise 50 nci maddeye göre ihale yapılmaz.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "49",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-068",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "4734 sayılı Kanun'a göre danışmanlık hizmet ihalelerinde asgari teknik puanı alamayan isteklilerin mali teklifleri hakkında ne yapılır?",
+		"options": [
+			"Mali teklifleri açılır, puanlarına yüzde on eklenir",
+			"Mali teklifleri açılır, en düşük olan seçilir",
+			"Mali teklifleri ikinci tur değerlendirmede açılır",
+			"Mali teklifleri ihale yetkilisince ayrıca değerlendirilir",
+			"Mali teklif zarfları açılmadan iade edilir"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 52 nci maddesine göre danışmanlık ihalelerinde önce teknik teklifler değerlendirilir; teknik puanın ağırlığı mali puandan yüksek tutulur. Asgari teknik puanın altında kalanlar değerlendirme dışı bırakılır ve mali teklif zarfları açılmadan iade edilir.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "52",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-069",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4734 sayılı Kanun'a göre Kamu İhale Kurumunun itirazen şikâyet üzerine verdiği nihai kararlara karşı hangi yola başvurulabilir?",
+		"options": [
+			"Dava açılabilir ve bu davalar öncelikle görülür",
+			"Hazine ve Maliye Bakanlığına itiraz edilir",
+			"Yalnızca Sayıştaya başvurulabilir",
+			"Bu kararlar kesindir, yargı yolu kapalıdır",
+			"Kamu İhale Kuruluna yeniden itiraz edilir"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 57 nci maddesine göre Kamu İhale Kurumunun nihai kararları dava konusu edilebilir. İdari yargı mercileri bu kararlara karşı açılan davaları öncelikle görür.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "57",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-070",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "4734 sayılı Kanun'a göre yasak fiil nedeniyle hakkında kamu davası açılan istekliler ile mahkeme kararıyla verilen yasaklama bakımından aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Kamu davası açılması ihalelere katılmaya engel değildir; yasaklama kararını yalnızca idare verir",
+			"Mahkeme en fazla bir yıl yasaklama kararı verebilir",
+			"Yasaklama kararını Kamu İhale Kurulu verir",
+			"Kamu davası açılanlar yargılama sonuçlanıncaya kadar ihalelere katılamaz; mahkeme bir yıldan az olmamak üzere üç yıla kadar yasaklama kararı verir",
+			"Mahkeme kararıyla verilen yasaklama, idari yasaklamayla aynı gün başlar"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 59 uncu maddesine göre yasak fiil veya davranışta bulunanlar hakkında ayrıca suç duyurusunda bulunulur. Mahkemece bir yıldan az olmamak üzere üç yıla kadar ihalelere katılmaktan yasaklama kararı verilir ve bu süre idari yasaklamanın bitimini izleyen günden başlar. Hakkında kamu davası açılanlar yargılama sonuçlanıncaya kadar ihalelere katılamaz.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "59",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-071",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4734 sayılı Kanun'a göre ihale sürecindeki gizli bilgileri veya yaklaşık maliyeti açıklayan kişiler hakkında hangi hükümler uygulanır?",
+		"options": [
+			"Yalnızca uyarma cezası",
+			"Yalnızca 657 sayılı Kanun'un disiplin hükümleri",
+			"Herhangi bir yaptırım öngörülmemiştir",
+			"Yasaklama ve görevlilerin ceza sorumluluğuna ilişkin hükümler",
+			"Yalnızca idari para cezası"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 61 inci maddesine göre ihale işlemleri sırasında öğrenilen gizli bilgiler ve yaklaşık maliyet açıklanamaz. Aykırı davrananlar hakkında, durumlarına göre 58 inci (yasaklama) ve 60 ıncı (görevlilerin ceza sorumluluğu) madde hükümleri uygulanır.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "61",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-072",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "4734 sayılı Kanun'da hüküm bulunmayan sürelerin hesabında hangi kanun hükümleri uygulanır?",
+		"options": [
+			"Tebligat Kanunu",
+			"İdari Yargılama Usulü Kanunu",
+			"Borçlar Kanunu",
+			"Devlet Memurları Kanunu",
+			"Hukuk Muhakemeleri Kanunu"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 64 üncü maddesine göre bu Kanunda hüküm bulunmayan hâllerde sürelerin hesaplanmasında Borçlar Kanunu hükümleri uygulanır.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "64",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-073",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "4734 sayılı Kanun'a göre elektronik ortamda veya faksla yapılan bildirimlerle ilgili aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Bildirim yalnızca ilan yoluyla teyit edilir",
+			"Bu yollarla bildirim yapılamaz",
+			"Bildirim, teyit edilmeksizin her durumda geçerlidir",
+			"Teyit yedi gün içinde iadeli taahhütlü mektupla yapılır",
+			"Aynı gün teyit edilmesi gerekir; EKAP üzerinden ve güvenli elektronik imzayla yapılan bildirimlerde teyit aranmaz"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 65 inci maddesine göre bildirimler imza karşılığı elden, iadeli taahhütlü mektupla, elektronik ortamda veya faksla yapılabilir. Elektronik ortamda veya faksla yapılan bildirimlerin aynı gün teyit edilmesi gerekir; EKAP üzerinden ve güvenli elektronik imzayla yapılan bildirimlerde teyit aranmaz.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "65",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-074",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4734 sayılı Kanun'a göre eşik değerler ve parasal limitler nasıl güncellenir?",
+		"options": [
+			"Hazine ve Maliye Bakanlığınca memur maaş katsayısına göre her yıl ocak ayında",
+			"Kamu İhale Kurumunca önceki yılın üretici fiyat endeksi esas alınarak her yıl 1 Şubat'tan geçerli olmak üzere",
+			"TBMM tarafından her yıl kanunla",
+			"Sayıştayca her yıl yeniden değerleme oranına göre",
+			"Cumhurbaşkanınca her yıl bütçe kanunuyla"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 67 nci maddesine göre eşik değerler ve parasal limitler, önceki yılın Türkiye İstatistik Kurumu üretici fiyat endeksindeki değişim esas alınarak Kamu İhale Kurumunca her yıl 1 Şubat'tan geçerli olmak üzere güncellenir. Olağanüstü durumlarda Cumhurbaşkanı kararıyla da değiştirilebilir.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "67",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-075",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "4734 sayılı Kanun'a göre 21 inci maddenin (f) bendi ve 22 nci maddenin (d) bendindeki parasal limitler dahilinde yapılan alımların yıllık toplamı hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Hazine ve Maliye Bakanlığının onayıyla sınırsız artırılabilir",
+			"Kamu İhale Kurumunun uygun görüşü olmadıkça idarenin o yıl için öngörülen ödeneklerinin yüzde onunu aşamaz",
+			"İdarenin ödeneklerinin yüzde yirmisini aşamaz",
+			"Ödeneklerin yüzde beşini aşamaz ve hiçbir şekilde artırılamaz",
+			"Yıllık toplamda herhangi bir sınır yoktur"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 62 nci maddesinin (ı) bendine göre 21 inci maddenin (f) bendi ve 22 nci maddenin (d) bendindeki parasal limitler dahilinde yapılan alımların toplamı, Kurumun uygun görüşü olmadıkça idarenin o yıl için öngörülen ödeneklerinin yüzde onunu aşamaz.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "62",
+			"clause": "1-ı",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-076",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "4734 sayılı Kanun'a göre personel çalıştırılmasına dayalı hizmet alımı sayılması için yaklaşık maliyetin en az ne kadarının işçilik giderinden oluşması gerekir?",
+		"options": [
+			"Yüzde doksan",
+			"Yüzde elli",
+			"Yüzde seksen",
+			"Yüzde altmış",
+			"Yüzde yetmiş"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 62 nci maddesinin (e) bendine göre idareler personel çalıştırılmasına dayalı hizmet alımı yapamaz. Yaklaşık maliyetin en az yüzde yetmişi işçilik giderinden oluşan alımlar bu kapsamda sayılır; danışmanlık, hastane bilgi yönetim sistemi ve çağrı merkezi hizmetleri sayılmaz.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "62",
+			"clause": "1-e",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
 	}
 ]
