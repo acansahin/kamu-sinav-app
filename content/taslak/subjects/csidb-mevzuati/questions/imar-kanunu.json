@@ -1229,5 +1229,257 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-3194-035",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/imar-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "3194 sayılı Kanun'a göre imar planında umumi hizmet alanına rastlayan Hazine arazileri hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Kamulaştırılarak belediyeye geçer",
+			"Hazinede kalır, belediye kiralar",
+			"Maliye onayıyla belediyeye bedelsiz terk edilir; üzerinde bina varsa yalnızca bina bedeli ödenir",
+			"Açık artırmayla satılır",
+			"Rayiç bedelle belediyeye satılır"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 11 inci maddesine göre umumi hizmet alanlarına rastlayan Hazine ve özel idare arazileri (Vakıflar ve askerî yasak bölgeler hariç) belediye veya valiliğin teklifi ve Maliye'nin onayıyla belediyeye bedelsiz terk edilir; üzerinde bina varsa yalnızca bina bedeli ödenir. Bu yerler satılamaz ve başka amaçla kullanılamaz.",
+		"legalRef": {
+			"law": "3194 sayılı İmar Kanunu",
+			"lawId": "3194",
+			"article": "11",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3194.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3194 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3194",
+			"imar-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-3194-036",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/imar-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "3194 sayılı Kanun'a göre yapıya başlama süresiyle birlikte kaç yıl içinde bitirilmeyen yapının ruhsatı hükümsüz sayılır?",
+		"options": [
+			"Yedi yıl",
+			"Üç yıl",
+			"On yıl",
+			"İki yıl",
+			"Beş yıl"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 29 uncu maddesine göre yapıya ruhsat tarihinden itibaren iki yıl içinde başlanması gerekir; başlama süresiyle birlikte beş yıl içinde bitirilmeyen yapıların ruhsatı hükümsüz sayılır.",
+		"legalRef": {
+			"law": "3194 sayılı İmar Kanunu",
+			"lawId": "3194",
+			"article": "29",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3194.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3194 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3194",
+			"imar-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-3194-037",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/imar-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "3194 sayılı Kanun'a göre yapı kullanma izni başvurusu otuz gün içinde sonuçlandırılmazsa ne olur?",
+		"options": [
+			"Yapı mühürlenir",
+			"İzin verilmiş sayılır",
+			"Süre kendiliğinden altmış güne uzar",
+			"Başvuru reddedilmiş sayılır",
+			"Başvuru Bakanlığa gönderilir"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 30 uncu maddesine göre yapı kullanma izni başvurusu en geç otuz gün içinde sonuçlandırılır; aksi halde izin verilmiş sayılır. Kullanma izni sorumluluktan ve vergi yükümlülüğünden kurtarmaz.",
+		"legalRef": {
+			"law": "3194 sayılı İmar Kanunu",
+			"lawId": "3194",
+			"article": "30",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3194.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3194 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3194",
+			"imar-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-3194-038",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/imar-kanunu",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "3194 sayılı Kanun'a göre bahçede yapılan kapıcı dairesinin brüt alanı en fazla kaç metrekare olabilir?",
+		"options": [
+			"75",
+			"40",
+			"60",
+			"30",
+			"50"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 36 ncı maddesine göre kapıcı dairesi bahçede yapılıyorsa brüt alanı 40 m²'yi geçemez.",
+		"legalRef": {
+			"law": "3194 sayılı İmar Kanunu",
+			"lawId": "3194",
+			"article": "36",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3194.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3194 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3194",
+			"imar-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-3194-039",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/imar-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "3194 sayılı Kanun'a göre otopark yeri ayrılmamış veya tesis edilmemiş yapılar hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Otopark sonradan yapılmak şartıyla kullanma izni verilir",
+			"Otopark yeri başka amaçla kullanılabilir",
+			"Otopark şartı yalnızca büyükşehirlerde aranır",
+			"Otopark yeri ayrılmadan yapı ruhsatı, tesis edilmeden kullanma izni verilmez",
+			"Otopark şartı yalnızca kamu yapıları için aranır"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 37 nci maddesine göre otopark yeri ayrılmayan yapıya yapı izni, otopark tesis edilmeyen yapıya kullanma izni verilmez; otopark başka amaçla kullanılırsa tebliğ üzerine en geç üç ay içinde eski hâline getirilir.",
+		"legalRef": {
+			"law": "3194 sayılı İmar Kanunu",
+			"lawId": "3194",
+			"article": "37",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3194.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3194 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3194",
+			"imar-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-3194-040",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/imar-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "3194 sayılı Kanun'a göre yapı ruhsatı başvurusunda eksiklik bulunursa idare ne yapar?",
+		"options": [
+			"On beş gün içinde eksikliği yazıyla bildirir; giderildikten sonra on beş gün içinde ruhsat verir",
+			"Başvuruyu Bakanlığa gönderir",
+			"Başvuruyu kesin olarak reddeder",
+			"Eksiklik giderilmeden ruhsat verir",
+			"Altmış gün içinde eksikliği sözlü bildirir"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 22 nci maddesine göre eksiksiz başvurularda en geç otuz gün içinde ruhsat verilir. Eksik veya yanlışlık varsa on beş gün içinde yazıyla bildirilir; giderilmesinden sonra on beş gün içinde ruhsat verilir.",
+		"legalRef": {
+			"law": "3194 sayılı İmar Kanunu",
+			"lawId": "3194",
+			"article": "22",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3194.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3194 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3194",
+			"imar-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-3194-041",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/imar-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "3194 sayılı Kanun'a göre umumun sağlığını bozan enkaz ve benzeri durumlar verilen sürede giderilmezse masraf nasıl tahsil edilir?",
+		"options": [
+			"İdarece giderilir ve masraf yüzde yirmi fazlasıyla tahsil edilir",
+			"Masraf idarece karşılanır",
+			"Masraf mahkeme kararıyla belirlenir",
+			"Masraf yüzde yüz fazlasıyla tahsil edilir",
+			"Yalnızca idari para cezası verilir"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 40 ıncı maddesine göre umumun sağlığını ve emniyetini bozan enkaz ve benzerleri tebliğde verilen sürede giderilmezse idarece giderilir ve masraf yüzde yirmi fazlasıyla ilgiliden tahsil edilir.",
+		"legalRef": {
+			"law": "3194 sayılı İmar Kanunu",
+			"lawId": "3194",
+			"article": "40",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3194.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3194 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3194",
+			"imar-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
 	}
 ]
