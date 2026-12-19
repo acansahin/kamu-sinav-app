@@ -2312,5 +2312,41 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-harcirah-066",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6245 sayılı Harcırah Kanunu'nda geçen \"başka yer\" kavramı neyi ifade eder?",
+		"options": [
+			"Memuriyet mahalli dışındaki yerleri",
+			"Memurun asıl görev yerinin bulunduğu bina dışındaki yerleri",
+			"Yurt dışındaki yerleri",
+			"Memurun ikametgâhının bulunduğu il dışındaki yerleri",
+			"Belediye sınırları dışında kalan köyleri"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 3 üncü maddesinin (h) bendine göre başka yer, (g) bendinde tanımlanan memuriyet mahalli dışındaki yerleri ifade eder.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "3",
+			"clause": "h",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6245 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (2/7/2026 tarihli 7588 sayılı Kanun değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
 	}
 ]

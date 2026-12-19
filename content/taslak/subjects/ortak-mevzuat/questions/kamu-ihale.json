@@ -2738,5 +2738,114 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-077",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "4734 sayılı Kanun'a göre 4603 sayılı Kanun kapsamındaki bankaların hangi alımları bu Kanun hükümlerine göre ihale edilir?",
+		"options": [
+			"Yalnızca eşik değerin üzerindeki mal alımları",
+			"Hiçbir alımı; bu bankalar tamamen kapsam dışıdır",
+			"Yalnızca yapım ihaleleri",
+			"Bütün mal ve hizmet alımları ile yapım işleri",
+			"Yalnızca danışmanlık hizmet alımları"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 2 nci maddesinin (e) bendine göre 4603 sayılı Kanun kapsamındaki bankalar ile sermayesinin yarısından fazlasına sahip oldukları şirketlerin yapım ihaleleri Kanun kapsamındadır. Aynı maddenin ikinci fıkrası bu bankaları, (e) bendindeki yapım ihaleleri hariç, Kanun kapsamı dışında tutar.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "2",
+			"clause": "1-e",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-078",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4734 sayılı Kanun'a göre ihalelerde yasak fiil veya davranışta bulunduğu tespit edilen istekli hakkında hangi süreyle ihalelere katılmaktan yasaklama kararı verilir?",
+		"options": [
+			"Süresiz olarak",
+			"Altı aydan az olmamak üzere bir yıla kadar",
+			"Bir yıldan az olmamak üzere üç yıla kadar",
+			"Üç ay",
+			"Bir yıldan az olmamak üzere iki yıla kadar"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 58 inci maddesine göre 17 nci maddedeki fiil veya davranışlarda bulunanlar hakkında bir yıldan az olmamak üzere iki yıla kadar, üzerine ihale yapıldığı hâlde sözleşme imzalamayanlar hakkında ise altı aydan az olmamak üzere bir yıla kadar yasaklama kararı verilir. Mahkeme kararıyla 59 uncu maddeye göre ayrıca bir yıldan üç yıla kadar yasaklama uygulanır.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "58",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4734-079",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4734 sayılı Kanun'a göre ihale işlem dosyasında yer alan onay belgesi kimden alınır?",
+		"options": [
+			"İhale komisyonu başkanından",
+			"Strateji geliştirme biriminden",
+			"İhale yetkilisinden",
+			"Muhasebe yetkilisinden",
+			"Kamu İhale Kurumundan"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 7 nci maddesine göre ihale işlem dosyasında ihale yetkilisinden alınan onay belgesi ve eki yaklaşık maliyete ilişkin hesap cetveli, ihale dokümanı, ilan metinleri, teklifler ile ihale komisyonu tutanak ve kararları gibi bütün belgeler bulunur. İhale yetkilisi, Kanun'un 4 üncü maddesine göre idarenin ihale ve harcama yapma yetki ve sorumluluğuna sahip kişi veya kurullarıdır.",
+		"legalRef": {
+			"law": "4734 sayılı Kamu İhale Kanunu",
+			"lawId": "4734",
+			"article": "7",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4734.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4734 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4734",
+			"kamu-ihale"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
 	}
 ]

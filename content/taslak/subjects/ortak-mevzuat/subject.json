@@ -2,7 +2,7 @@
 	"id": "ortak-mevzuat",
 	"name": "Ortak Kamu Mevzuatı",
 	"shortName": "Ortak Mevzuat",
-	"description": "Görevde yükselme ve unvan değişikliği sınavlarında birçok kurumda ortak sorulan mevzuat: 6698 sayılı Kişisel Verilerin Korunması Kanunu, 6245 sayılı Harcırah Kanunu, hastalık raporları ve refakat izni yönetmeliği, 6331 sayılı İş Sağlığı ve Güvenliği Kanunu, 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu, 4734 sayılı Kamu İhale Kanunu, 4735 sayılı Kamu İhale Sözleşmeleri Kanunu, 4483 sayılı Memurların Yargılanması Kanunu, 2577 sayılı İdari Yargılama Usulü Kanunu, 2946 sayılı Kamu Konutları Kanunu ve Kamu Konutları Yönetmeliği, 7201 sayılı Tebligat Kanunu, 2024 tarihli Taşınır Mal Yönetmeliği, 3628 sayılı Kanun ile Mal Bildiriminde Bulunulması Hakkında Yönetmelik ve Bilgi Edinme Hakkı Kanununun Uygulanmasına İlişkin Yönetmelik.",
+	"description": "Görevde yükselme ve unvan değişikliği sınavlarında birçok kurumda ortak sorulan mevzuat: 6698 sayılı Kişisel Verilerin Korunması Kanunu, 6245 sayılı Harcırah Kanunu, hastalık raporları ve refakat izni yönetmeliği, 6331 sayılı İş Sağlığı ve Güvenliği Kanunu, 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu, 4734 sayılı Kamu İhale Kanunu, 4735 sayılı Kamu İhale Sözleşmeleri Kanunu, 4483 sayılı Memurların Yargılanması Kanunu, 2577 sayılı İdari Yargılama Usulü Kanunu, 2946 sayılı Kamu Konutları Kanunu ve Kamu Konutları Yönetmeliği, 7201 sayılı Tebligat Kanunu, 2024 tarihli Taşınır Mal Yönetmeliği, 3628 sayılı Kanun ile Mal Bildiriminde Bulunulması Hakkında Yönetmelik Bilgi Edinme Hakkı Kanununun Uygulanmasına İlişkin Yönetmelik, 3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun ve 4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu.",
 	"scope": "ortak",
 	"basis": "mevzuat",
 	"order": 13,
@@ -105,6 +105,20 @@
 			"name": "Bilgi Edinme Yönetmeliği",
 			"order": 14,
 			"estimatedMinutes": 12
+		},
+		{
+			"id": "ortak-mevzuat/dilekce-hakki",
+			"slug": "dilekce-hakki",
+			"name": "Dilekçe Hakkı (3071)",
+			"order": 15,
+			"estimatedMinutes": 6
+		},
+		{
+			"id": "ortak-mevzuat/kamu-gorevlileri-sendikalari",
+			"slug": "kamu-gorevlileri-sendikalari",
+			"name": "Kamu Görevlileri Sendikaları (4688)",
+			"order": 16,
+			"estimatedMinutes": 8
 		}
 	]
 }

@@ -1346,5 +1346,151 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-bey-038",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/bilgi-edinme-yonetmeligi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4982 sayılı Kanun'a göre Bilgi Edinme Değerlendirme Kurulunun Başkanı nasıl belirlenir?",
+		"options": [
+			"En kıdemli üye kendiliğinden başkan olur",
+			"Cumhurbaşkanınca doğrudan atanır",
+			"Danıştay Başkanı Kurula başkanlık eder",
+			"Adalet Bakanınca atanır",
+			"Kurul üyelerince kendi aralarından seçilir"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 14 üncü maddesine göre Kurulun dokuz üyesi Cumhurbaşkanınca seçilir; Kurul Başkanı ise kurul üyelerince kendi aralarından seçilir.",
+		"legalRef": {
+			"law": "4982 sayılı Bilgi Edinme Hakkı Kanunu",
+			"lawId": "4982",
+			"article": "14",
+			"clause": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4982.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4982 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan maddeler için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"bilgi-edinme",
+			"4982"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-bey-039",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/bilgi-edinme-yonetmeligi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4982 sayılı Kanun'a göre Bilgi Edinme Değerlendirme Kurulu üyelerinin görev süresi hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Beş yıldır ve yeniden seçilemez",
+			"İki yıldır ve yeniden seçilebilir",
+			"Süresizdir; üyelik yaş sınırına kadar devam eder",
+			"Dört yıldır ve süresi sona erenler yeniden seçilebilir",
+			"Üç yıldır ve yalnızca bir kez yeniden seçilebilir"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 14 üncü maddesine göre Kurul üyelerinin görev süreleri dört yıldır ve görev süresi sona erenler yeniden seçilebilir. Süresi dolmadan ayrılan üyenin yerine seçilen üye, selefinin süresini tamamlar.",
+		"legalRef": {
+			"law": "4982 sayılı Bilgi Edinme Hakkı Kanunu",
+			"lawId": "4982",
+			"article": "14",
+			"clause": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4982.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4982 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan maddeler için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"bilgi-edinme",
+			"4982"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-bey-040",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/bilgi-edinme-yonetmeligi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "4982 sayılı Bilgi Edinme Hakkı Kanunu hangi kuruluşların faaliyetlerinde uygulanır?",
+		"options": [
+			"Yalnızca mahalli idarelerin",
+			"Kamu kurumları ile bütün derneklerin",
+			"Yalnızca bakanlıkların merkez teşkilatlarının",
+			"Kamu kurum ve kuruluşları ile kamu kurumu niteliğindeki meslek kuruluşlarının",
+			"Yalnızca genel bütçeli idarelerin"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 2 nci maddesine göre Kanun, kamu kurum ve kuruluşları ile kamu kurumu niteliğindeki meslek kuruluşlarının faaliyetlerinde uygulanır; 3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun hükümleri saklıdır.",
+		"legalRef": {
+			"law": "4982 sayılı Bilgi Edinme Hakkı Kanunu",
+			"lawId": "4982",
+			"article": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4982.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4982 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan maddeler için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"bilgi-edinme",
+			"4982"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-bey-041",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/bilgi-edinme-yonetmeligi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "4982 sayılı Kanun'a göre istenen belgenin kopyasının verilmesinin mümkün olmadığı hâllerde aşağıdakilerden hangisi başvuru sahibine sağlanacak imkânlar arasında yer almaz?",
+		"options": [
+			"Belgenin aslının başvuru sahibine teslim edilmesi",
+			"Görüntü kaydı şeklindeki belgeyi izleyebilmesi",
+			"Belgeye zarar vermemek koşuluyla farklı bir şekilde elde edebilmesi",
+			"Yazılı veya basılı belgenin aslını inceleyip not alabilmesi",
+			"Ses kaydı şeklindeki belgeyi dinleyebilmesi"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 10 uncu maddesine göre kurumlar onaylı kopya verir; kopya mümkün değilse yazılı belgelerin aslını inceleme ve not alma, ses kaydını dinleme, görüntü kaydını izleme imkânı sağlanır ve belgeye zarar vermemek koşuluyla farklı bir şekilde elde etme olanağı tanınır. Belgenin aslının teslimi öngörülmemiştir.",
+		"legalRef": {
+			"law": "4982 sayılı Bilgi Edinme Hakkı Kanunu",
+			"lawId": "4982",
+			"article": "10",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4982.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4982 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan maddeler için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"bilgi-edinme",
+			"4982"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
 	}
 ]

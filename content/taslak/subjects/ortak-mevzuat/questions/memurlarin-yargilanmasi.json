@@ -934,5 +934,42 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4483-027",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/memurlarin-yargilanmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4483 sayılı Kanun'a göre bir bakanlığın merkez teşkilatında görev yapan bir memur hakkında soruşturma izni vermeye kural olarak kim yetkilidir?",
+		"options": [
+			"Ankara Valisi",
+			"Ankara Cumhuriyet Başsavcısı",
+			"O kuruluşun en üst idari amiri",
+			"Cumhurbaşkanlığı Genel Sekreteri",
+			"Danıştay İkinci Dairesi"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 3 üncü maddesinin (d) bendine göre Cumhurbaşkanına veya Cumhurbaşkanlığına bağlı, ilgili veya ilişkili kuruluşlar ile bakanlıkların merkez ve bağlı veya ilgili kuruluşlarında görev yapan diğer memur ve kamu görevlileri hakkında soruşturma izni vermeye o kuruluşun en üst idari amiri yetkilidir. Cumhurbaşkanı kararıyla atananlar için (e) bendi ayrıca düzenleme içerir.",
+		"legalRef": {
+			"law": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+			"lawId": "4483",
+			"article": "3",
+			"clause": "1-d",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4483.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4483 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7547 sayılı Kanun değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4483",
+			"memurlarin-yargilanmasi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
 	}
 ]

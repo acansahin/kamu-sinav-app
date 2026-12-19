@@ -1078,5 +1078,116 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-tmy-031",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tasinir-mal-yonetimi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Taşınır Mal Yönetmeliği'ne göre Kayıttan Düşme Teklif ve Onay Tutanağı kaç nüsha düzenlenir?",
+		"options": [
+			"Tek nüsha",
+			"En az beş nüsha",
+			"Dört nüsha",
+			"Üç nüsha",
+			"İki nüsha"
+		],
+		"correctIndex": 4,
+		"explanation": "Yönetmeliğin 10 uncu maddesinin (e) bendine göre taşınırın kayıtlardan çıkarılması için iki nüsha Kayıttan Düşme Teklif ve Onay Tutanağı düzenlenir; bir nüshası çıkış kaydına esas Varlık İşlem Fişine, bir nüshası muhasebe birimine gönderilecek Varlık İşlem Fişine eklenir.",
+		"legalRef": {
+			"law": "Taşınır Mal Yönetmeliği",
+			"lawId": "9014",
+			"article": "10",
+			"clause": "1-e",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9014.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "10/10/2024 tarihli Taşınır Mal Yönetmeliği'nin (CB Kararı 9014) mevzuat.gov.tr'deki metninden yazılan AI taslağı; mülga 2006 yönetmeliği kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"tasinir-mal",
+			"5018"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-tmy-032",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tasinir-mal-yonetimi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Taşınır Mal Yönetmeliği'ne göre Kayıttan Düşme Teklif ve Onay Tutanağı hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Harcama yetkilisinin görevlendireceği en az üç kişilik komisyonca imzalanır ve harcama yetkilisince onaylanır",
+			"Üst yönetici tarafından görevlendirilen beş kişilik komisyonca onaylanır",
+			"Taşınır kayıt yetkilisi tarafından tek başına imzalanır ve onaylanır",
+			"Muhasebe yetkilisinin onayıyla yürürlüğe girer",
+			"Her durumda komisyon kurulması zorunludur; belge bulunsa da komisyonsuz onaylanamaz"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 10 uncu maddesinin (e) bendine göre tutanak, harcama yetkilisinin görevlendireceği en az üç kişilik komisyonca imzalanır ve harcama yetkilisince onaylanır. Kaybolma, çalınma, doğal afet gibi durumları belgeleyen tutanak veya rapor varsa tutanak komisyon kurulmaksızın harcama yetkilisince onaylanır.",
+		"legalRef": {
+			"law": "Taşınır Mal Yönetmeliği",
+			"lawId": "9014",
+			"article": "10",
+			"clause": "1-e",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9014.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "10/10/2024 tarihli Taşınır Mal Yönetmeliği'nin (CB Kararı 9014) mevzuat.gov.tr'deki metninden yazılan AI taslağı; mülga 2006 yönetmeliği kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"tasinir-mal",
+			"5018"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-tmy-033",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tasinir-mal-yonetimi",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Kasko sigortası yaptırılmış bir hizmet aracı kaza sonucu hurdaya ayrılarak kayıtlardan çıkarılmıştır. Taşınır Mal Yönetmeliği'ne göre bu aracın hurdası hakkında ne yapılabilir?",
+		"options": [
+			"Hurda değeri, aracı kullanan personelden tahsil edilir",
+			"Kasko sigortası genel şartlarına göre sigorta şirketine verilebilir; rizikonun gerçekleştiği andaki gerçeğe uygun değeri sigorta şirketinden tahsil edilir",
+			"İmha edilmesi zorunludur",
+			"Başka bir kamu idaresine bedelsiz devredilmesi zorunludur",
+			"Yalnızca Makine ve Kimya Endüstrisi Anonim Şirketine verilebilir"
+		],
+		"correctIndex": 1,
+		"explanation": "Yönetmeliğin 28 inci maddesinin dokuzuncu fıkrasına göre kasko sigortası yaptırılmış taşıt, iş makinesi ve ekipmanın risk sonrası hurdaya ayrılarak kayıtlardan çıkarılması durumunda hurdası kasko sigortası genel şartlarına dayanılarak sigorta şirketine verilebilir ve rizikonun gerçekleşmesi anındaki gerçeğe uygun değeri sigorta şirketinden tahsil edilir.",
+		"legalRef": {
+			"law": "Taşınır Mal Yönetmeliği",
+			"lawId": "9014",
+			"article": "28",
+			"clause": "9",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9014.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "10/10/2024 tarihli Taşınır Mal Yönetmeliği'nin (CB Kararı 9014) mevzuat.gov.tr'deki metninden yazılan AI taslağı; mülga 2006 yönetmeliği kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"tasinir-mal",
+			"5018"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
 	}
 ]

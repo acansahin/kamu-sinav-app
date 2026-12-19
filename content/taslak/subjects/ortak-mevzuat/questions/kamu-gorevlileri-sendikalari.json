@@ -1,0 +1,436 @@
+[
+	{
+		"id": "om-4688-001",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-gorevlileri-sendikalari",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "4688 sayılı Kanun'a göre sendika kurucusu olabilmek için aranan şart nedir?",
+		"options": [
+			"Daha önce bir sendikada yönetici olarak görev yapmış olmak",
+			"Kamu görevlisi olarak çalışmak yeterlidir",
+			"Aynı hizmet kolunda en az yüz kamu görevlisinin onayını almak",
+			"En az iki yıldır kamu görevlisi olarak çalışıyor olmak",
+			"En az lise mezunu olmak"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 6 ncı maddesine göre sendika ve konfederasyonlar önceden izin almaksızın serbestçe kurulur ve sendika kurucusu olabilmek için kamu görevlisi olarak çalışmak yeterlidir. Önceki metinde yer alan iki yıllık süre şartı 6289 sayılı Kanun'la kaldırılmıştır.",
+		"legalRef": {
+			"law": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+			"lawId": "4688",
+			"article": "6",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4688.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4688 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan konu için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sendika",
+			"4688"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4688-002",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-gorevlileri-sendikalari",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4688 sayılı Kanun'a göre bir sendika ne zaman tüzel kişilik kazanır?",
+		"options": [
+			"Kuruluş ilanının Resmî Gazete'de yayımlanmasıyla",
+			"İş mahkemesinin tescil kararıyla",
+			"Tüzük ve kuruluş belgelerinin sendika merkezinin bulunacağı ilin valiliğine verilmesiyle",
+			"Çalışma ve Sosyal Güvenlik Bakanlığının onayıyla",
+			"İlk genel kurulun yapılmasıyla"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 6 ncı maddesine göre kurucular tüzük ve belgeleri sendika merkezinin bulunacağı ilin valiliğine verir; bu belgelerin valiliğe verilmesiyle sendika tüzel kişilik kazanır. Valilik belgelerin örneğini on beş iş günü içinde Çalışma ve Sosyal Güvenlik Bakanlığına gönderir.",
+		"legalRef": {
+			"law": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+			"lawId": "4688",
+			"article": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4688.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4688 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan konu için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sendika",
+			"4688"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4688-003",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-gorevlileri-sendikalari",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4688 sayılı Kanun'a göre kamu görevlileri sendikalarının kuruluş esası bakımından aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Sendikalar işyeri esasına göre kurulur",
+			"Sendikalar yalnızca bölge düzeyinde faaliyet göstermek üzere kurulabilir",
+			"Sendikalar meslek esasına göre il düzeyinde kurulur",
+			"Her hizmet kolunda yalnızca bir sendika kurulabilir",
+			"Sendikalar hizmet kolu esasına göre Türkiye çapında kurulur; meslek veya işyeri esasına göre sendika kurulamaz"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 4 üncü maddesine göre sendikalar hizmet kolu esasına göre Türkiye çapında faaliyette bulunmak amacıyla kurulur. Bir hizmet kolunda birden fazla sendika kurulabilir; meslek veya işyeri esasına göre sendika kurulamaz.",
+		"legalRef": {
+			"law": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+			"lawId": "4688",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4688.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4688 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan konu için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sendika",
+			"4688"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4688-004",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-gorevlileri-sendikalari",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "4688 sayılı Kanun'a göre aşağıdakilerden hangisi sendikaların zorunlu organlarından biri değildir?",
+		"options": [
+			"Denetleme kurulu",
+			"Danışma kurulu",
+			"Disiplin kurulu",
+			"Yönetim kurulu",
+			"Genel kurul"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 8 inci maddesine göre sendika şubesi, sendika ve konfederasyonların zorunlu organları genel kurul, yönetim kurulu, denetleme kurulu ve disiplin kuruludur. Bunların dışında organ kurulabilir, ancak danışma kurulu zorunlu organlardan değildir.",
+		"legalRef": {
+			"law": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+			"lawId": "4688",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4688.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4688 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan konu için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sendika",
+			"4688"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4688-005",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-gorevlileri-sendikalari",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4688 sayılı Kanun'a göre bir kamu görevlisinin sendika üyelik başvurusu hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Başvuru kamu işvereninin onayıyla kesinleşir",
+			"Üyelik, formun kurum personel birimine verilmesiyle kazanılır",
+			"Üyelik formu tek nüsha olarak doldurulur",
+			"Başvuru on beş gün içinde kabul edilmezse reddedilmiş sayılır",
+			"Başvuru sendika tarafından otuz gün içinde reddedilmezse üyelik istemi kabul edilmiş sayılır"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 14 üncü maddesine göre üyelik, kamu görevlisinin üç nüsha doldurup imzaladığı üye formuyla sendikaya başvurması ve başvurunun yetkili organca kabulüyle kazanılır. Başvuru otuz gün içinde reddedilmezse kabul edilmiş sayılır.",
+		"legalRef": {
+			"law": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+			"lawId": "4688",
+			"article": "14",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4688.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4688 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan konu için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sendika",
+			"4688"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4688-006",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-gorevlileri-sendikalari",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Bir kamu görevlisi aynı hizmet kolundaki iki ayrı sendikaya farklı tarihlerde üye olmuştur. 4688 sayılı Kanun'a göre hangi sonuç doğar?",
+		"options": [
+			"İki üyelik de geçerlidir",
+			"İlk üyelik geçersiz olur, sonraki üyelik geçerli sayılır",
+			"Birden çok sendikaya üye olunamayacağından sonraki üyelik geçersizdir",
+			"Her iki üyelik de kendiliğinden sona erer",
+			"Kamu görevlisi otuz gün içinde birini seçmezse disiplin cezası verilir"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 14 üncü maddesine göre birden çok sendikaya üye olunamaz; birden çok sendikaya üyelik hâlinde sonraki üyelikler geçersizdir. Aynı tarihli birden fazla üyelik bildirimleri ise dikkate alınmaz.",
+		"legalRef": {
+			"law": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+			"lawId": "4688",
+			"article": "14",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4688.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4688 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan konu için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sendika",
+			"4688"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4688-007",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-gorevlileri-sendikalari",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "4688 sayılı Kanun'a göre aşağıdakilerden hangisi sendikaya üye olamaz?",
+		"options": [
+			"Emniyet hizmetleri sınıfı personeli",
+			"Bir bakanlığın taşra teşkilatında çalışan şef",
+			"Kamu hastanesinde çalışan hemşire",
+			"Devlet okulunda görev yapan öğretmen",
+			"Belediyede çalışan memur"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 15 inci maddesinde sendikaya üye olamayacak ve sendika kuramayacak olanlar sayılmıştır; emniyet hizmetleri sınıfı personeli bunlar arasındadır.",
+		"legalRef": {
+			"law": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+			"lawId": "4688",
+			"article": "15",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4688.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4688 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan konu için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sendika",
+			"4688"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4688-008",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-gorevlileri-sendikalari",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "4688 sayılı Kanun'un 15 inci maddesine göre aşağıdakilerden hangisi sendikaya üye olamayacaklar arasında sayılmamıştır?",
+		"options": [
+			"Mülki idare amirleri",
+			"Bu Kanun kapsamındaki kurumların merkezi denetim elemanları",
+			"Millî İstihbarat Teşkilatı mensupları",
+			"Bir bakanlığın taşra teşkilatında çalışan şube müdürü",
+			"Ceza infaz kurumlarında çalışan kamu görevlileri"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 15 inci maddesinde mülki idare amirleri, Silahlı Kuvvetler mensupları, MİT mensupları, merkezi denetim elemanları, emniyet hizmetleri sınıfı ve ceza infaz kurumlarında çalışan kamu görevlileri gibi gruplar sayılmıştır. Taşrada çalışan şube müdürü bu sayım arasında yer almaz.",
+		"legalRef": {
+			"law": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+			"lawId": "4688",
+			"article": "15",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4688.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4688 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan konu için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sendika",
+			"4688"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4688-009",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-gorevlileri-sendikalari",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4688 sayılı Kanun'a göre sendika üyeliğinden çekilme ne zaman geçerli olur?",
+		"options": [
+			"Sendika genel kurulunun onayıyla",
+			"Kamu işverenine başvurma tarihinden başlayarak otuz gün sonra",
+			"Çekilme bildiriminin sendikaya ulaştığı gün",
+			"Kamu işverenine başvurma tarihinden başlayarak on beş gün sonra",
+			"Bir sonraki ayın başından itibaren"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 16 ncı maddesine göre çekilme, üç nüsha çekilme bildiriminin kuruma verilmesiyle gerçekleşir ve kamu işverenine başvurma tarihinden başlayarak otuz gün sonra geçerli olur. Bu sürede başka sendikaya üye olunursa yeni üyelik sürenin bitiminde kazanılır.",
+		"legalRef": {
+			"law": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+			"lawId": "4688",
+			"article": "16",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4688.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4688 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan konu için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sendika",
+			"4688"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4688-010",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-gorevlileri-sendikalari",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "4688 sayılı Kanun'a göre bir üyenin sendikadan çıkarılması hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Çıkarma kararını sendika yönetim kurulu alır ve karar kesindir",
+			"Üye otuz gün içinde Çalışma ve Sosyal Güvenlik Bakanlığına itiraz eder",
+			"Çıkarma kararı kamu işvereninin onayıyla kesinleşir",
+			"Çıkarma kararını sendika merkez genel kurulu alır; üye bildirimden itibaren on beş gün içinde iş mahkemesine itiraz edebilir",
+			"Mahkeme itirazı altı ay içinde karara bağlar ve üyelik bu sürede askıya alınır"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 16 ncı maddesine göre çıkarma kararı sendika merkez genel kurulunca alınır ve yazıyla bildirilir. Üye bildirimden itibaren on beş gün içinde iş mahkemesine itiraz edebilir; mahkeme iki ay içinde kesin karar verir ve üyelik karar kesinleşinceye kadar sürer.",
+		"legalRef": {
+			"law": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+			"lawId": "4688",
+			"article": "16",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4688.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4688 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan konu için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sendika",
+			"4688"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4688-011",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-gorevlileri-sendikalari",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "4688 sayılı Kanun'a göre emekliye ayrılan bir kamu görevlisinin sendika yönetim kurulundaki görevi hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Seçildiği dönemin sonuna kadar devam eder",
+			"Genel kurulun onayıyla bir yıl daha devam eder",
+			"Yalnızca konfederasyon organlarındaki görevi sona erer",
+			"Emeklilik tarihinde kendiliğinden sona erer",
+			"Emeklilikten itibaren otuz gün sonra sona erer"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 16 ncı maddesine göre kamu görevinden ayrılanların üyelikleri ve organlardaki görevleri sona erer; ancak emekliye ayrılanların sendika şubesi, sendika veya konfederasyon organlarındaki görevleri seçildikleri dönemin sonuna kadar devam eder.",
+		"legalRef": {
+			"law": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+			"lawId": "4688",
+			"article": "16",
+			"clause": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4688.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4688 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan konu için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sendika",
+			"4688"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4688-012",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-gorevlileri-sendikalari",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4688 sayılı Kanun'a göre bir sendika aynı anda kaç konfederasyona üye olabilir?",
+		"options": [
+			"Yalnızca bir konfederasyona",
+			"Sınırsız sayıda konfederasyona",
+			"Hizmet kolundaki bütün konfederasyonlara",
+			"Hiçbir konfederasyona üye olamaz",
+			"En çok iki konfederasyona"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 17 nci maddesine göre sendikalar ancak bir konfederasyona üye olabilir; birden çok konfederasyona üye olunması hâlinde sonraki üyelikler geçersizdir.",
+		"legalRef": {
+			"law": "4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu",
+			"lawId": "4688",
+			"article": "17",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4688.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4688 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan konu için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sendika",
+			"4688"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	}
+]
