@@ -1,0 +1,1095 @@
+[
+	{
+		"id": "csb-5543-001",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "5543 sayılı İskân Kanunu'na göre Türk soyundan ve Türk kültürüne bağlı olup Devlet eliyle iskân edilmelerini istememek şartıyla yurda kabul edilenlere ne ad verilir?",
+		"options": [
+			"Toplu göçmen",
+			"Serbest göçmen",
+			"İskânlı göçmen",
+			"Münferit göçmen",
+			"Göçebe"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 3 üncü maddesine göre serbest göçmen, Devlet eliyle iskân edilmeyi istememek şartıyla yurda kabul edilen göçmendir. İskânlı göçmen ise özel kanunlarla getirilip taşınmaz mal verilerek iskân edilendir.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-002",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "5543 sayılı Kanun'a göre iki ülke arasında yapılan anlaşmaya göre yurda yerleşmek amacıyla toplu olarak gelen ailelere ne ad verilir?",
+		"options": [
+			"Münferit göçmen",
+			"Serbest göçmen",
+			"Toplu göçmen",
+			"Göçebe",
+			"İskânlı aile"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 3 üncü maddesine göre toplu göçmen, iki ülke arasındaki anlaşmaya göre yurda yerleşmek amacıyla toplu olarak gelen ailelerdir; münferit göçmen ise bir aile olarak gelenlerdir.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-003",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "5543 sayılı Kanun'a göre göçmen olarak kabul edilecekler bakımından Türk soyundan olmanın ve Türk kültürüne bağlılığın tayin ve tespiti nasıl yapılır?",
+		"options": [
+			"Cumhurbaşkanı kararı ile",
+			"Valilik kararıyla",
+			"Dışişleri Bakanlığının kararıyla",
+			"Mahalli İskân Komisyonu kararıyla",
+			"İçişleri Bakanlığının oluruyla"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 7 nci maddesine göre bu tayin ve tespit Cumhurbaşkanı kararı ile yapılır.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "7",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-004",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "5543 sayılı Kanun'a göre bu Kanun hükümlerine göre verilen taşınmaz malların temlikine kimler yetkilidir?",
+		"options": [
+			"Vali ve kaymakamlar",
+			"Tapu müdürleri",
+			"Defterdarlar",
+			"Belediye başkanları",
+			"Merkezi İskân Komisyonu"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 19 uncu maddesine göre temlike vali ve kaymakamlar yetkilidir; dağıtım defter veya kararlarının vali veya kaymakamlarca onanması temliktir.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "19",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-005",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "5543 sayılı Kanun'a göre göçmenlere verilen Göçmen Belgesi kaç yıl için geçerlidir?",
+		"options": [
+			"Süresiz",
+			"Bir yıl",
+			"Beş yıl",
+			"Üç yıl",
+			"İki yıl"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 8 inci maddesine göre Göçmen Belgesi iki yıl için geçerlidir ve geçici kimlik belgesi olarak kullanılır.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "8",
+			"clause": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-006",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "5543 sayılı Kanun'a göre göçmenlerin askerlikle ilgili muafiyetleri hangi kanundaki esaslara göre yürütülür?",
+		"options": [
+			"5682 sayılı Pasaport Kanunu",
+			"6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu",
+			"5901 sayılı Türk Vatandaşlığı Kanunu",
+			"1111 sayılı Askerlik Kanunu",
+			"5543 sayılı Kanunun kendi hükümleri"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 37 nci maddesine göre göçmenlerin askerlik muafiyetleri ve bunlardan yararlanma usulleri 1111 sayılı Askerlik Kanunu'ndaki esaslara göre yürütülür.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "37",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-007",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "5543 sayılı Kanun'a göre yurda kabul edilen iskânlı göçmenlerden Türkiye'ye geldikleri tarihten itibaren hangi süre içinde iskânını istemeyenler iskân edilemez?",
+		"options": [
+			"Bir yıl",
+			"İki yıl",
+			"Altı ay",
+			"Üç yıl",
+			"Beş yıl"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 10 uncu maddesine göre geldikleri tarihten itibaren iki yıl içinde iskânını istemeyen göçmenler iskân edilemez ve yapılmakta olan karşılıksız yardımlar kesilir.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "10",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-008",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "5543 sayılı Kanun'a göre göçebelerden iskân duyurusu tarihinin bitiminden sonra hangi süre içinde müracaat etmeyen aileler iskân edilemez?",
+		"options": [
+			"Altmış gün",
+			"Doksan gün",
+			"Bir yıl",
+			"Yüz seksen gün",
+			"Otuz gün"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 11 inci maddesine göre göçebelerden iskân duyurusunun bitiminden sonra yüz seksen gün içinde müracaat etmeyen aileler iskân edilemez.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "11",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-009",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "5543 sayılı Kanun'a göre yerleri kamulaştırılan ve Devlet eliyle iskânını isteyen ailelerden iskân duyurusu tarihinin bitiminden sonra hangi süre içinde müracaat etmeyenler iskân edilmez?",
+		"options": [
+			"Bir yıl",
+			"Altmış gün",
+			"Doksan gün",
+			"Otuz gün",
+			"Yüz seksen gün"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 12 nci maddesinin dördüncü fıkrasına göre duyurunun bitiminden sonra doksan gün içinde müracaat etmeyenler iskân edilmez. Göçebeler için bu süre yüz seksen gündür.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "12",
+			"clause": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-010",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "5543 sayılı Kanun'a göre hak sahibi bir aile gösterilen yerde iskân edilmeyi kabul etmezse ne olur?",
+		"options": [
+			"Aileye başka bir yer gösterilir",
+			"Hak sahipliği Merkezi İskân Komisyonuna devredilir",
+			"Aile bir yıl sonra yeniden başvurabilir",
+			"Hak sahipliği Mahalli İskân Komisyonunca iptal edilir ve aile ikinci bir iskân talebinde bulunamaz",
+			"Aileye nakdi tazminat ödenir"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 14 üncü maddesine göre gösterilen yerde iskânı kabul etmeyen ailelerin hak sahipliği Mahalli İskân Komisyonunca iptal edilir ve bu aileler ikinci bir iskân talebinde bulunamaz.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "14",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-011",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "5543 sayılı Kanun'a göre iskân edilecekleri tespite ve taşınmaz mal tahsisine hangi komisyon yetkilidir?",
+		"options": [
+			"Belediye başkanı başkanlığındaki imar komisyonu",
+			"Köy ihtiyar heyeti",
+			"İl genel meclisinin seçtiği komisyon",
+			"Bakan başkanlığındaki Merkezi İskân Komisyonu",
+			"Mahallin en büyük mülki amiri veya görevlendireceği kişinin başkanlığındaki Mahalli İskân Komisyonu"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 18 inci maddesine göre iskân edilecekleri tespite ve taşınmaz tahsisine mahallin en büyük mülki amirinin veya görevlendireceği kişinin başkanlığındaki Mahalli İskân Komisyonu yetkilidir.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "18",
+			"clause": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-012",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "5543 sayılı Kanun'a göre iskân yoluyla verilen taşınmaz mallar kimin adına tapuya tescil ettirilir?",
+		"options": [
+			"Yalnızca aile reisi adına",
+			"Temlik tarihinde yaşayan aile fertleri adına eşit hisselerle",
+			"Hazine adına, aile lehine şerh verilerek",
+			"Aile fertleri adına yaşlarıyla orantılı hisselerle",
+			"Önce Hazine adına, borç ödenince aile reisi adına"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 19 uncu maddesine göre verilen taşınmazlar temlik tarihinde yaşayan aile fertleri adına eşit hisselerle temlik ve tescil ettirilir.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "19",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-013",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "5543 sayılı Kanun'a göre iskân amacıyla sağlanan veya hak sahiplerine verilecek yapı, arsa ve araziler fuzuli işgal edilirse nasıl boşaltılır?",
+		"options": [
+			"Hak sahibinin açacağı tahliye davası sonucunda",
+			"Belediye zabıtasınca encümen kararıyla",
+			"O yerin en büyük mülki amirinin yazılı emriyle kolluk kuvvetlerince",
+			"Sulh hukuk mahkemesi kararıyla icra dairesince",
+			"Mahalli İskân Komisyonu kararıyla tapu müdürlüğünce"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 22 nci maddesine göre bu taşınmazlar kimin işgalinde olursa olsun o yerin en büyük mülki amirinin yazılı emriyle kolluk kuvvetlerince boşaltılıp teslim edilir.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "22",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-014",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "5543 sayılı Kanun'a göre aşağıdakilerden hangisi faizsiz olarak tahsil olunur?",
+		"options": [
+			"Taşınmaz mallara ait borçlandırma bedelleri",
+			"İşletme ve donatım kredileri",
+			"Aileye verilen işletme binası kredileri",
+			"Fiziksel yerleşim amacıyla yapılan taksitli arsa satışları",
+			"Aileye verilen konut kredileri"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 27 nci maddesine göre taşınmaz mallara ait borçlandırma bedelleri faizsiz tahsil olunur; işletme ve donatım kredileri, taksitli arsa satışları ile konut ve işletme binası kredileri faize tabidir.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "27",
+			"clause": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-015",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "5543 sayılı Kanun'a göre köy tüzel kişiliğine ait arsa ve arazilerin bu Kanun kapsamında kullanılması hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Kaymakam oluruyla kullanılabilir, satış bedeli Hazineye gelir kaydedilir",
+			"Köy ihtiyar heyetince karar verilirse kullanılabilir ve satıştan elde edilen para köy bütçesine gelir kaydedilir",
+			"Bu araziler iskân amacıyla kullanılamaz",
+			"Kıymet takdiri vergi dairesince yapılır",
+			"Köy derneği kararıyla bedelsiz olarak devredilir"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 39 uncu maddesine göre köy tüzel kişiliğine ait arsa ve araziler köy ihtiyar heyeti kararıyla kullanılabilir; kıymet takdiri ihtiyar heyetince yapılır ve satış parası köy bütçesine gelir kaydedilir.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "39",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-016",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "5543 sayılı Kanun'a göre aşağıdakilerden hangisi iskânda başlı başına bir aile olarak iskân edilmez?",
+		"options": [
+			"Çocuksuz kadın dul",
+			"Bekâr kardeşi olmayan anasız ve babasız çocuk",
+			"Ana ve babası ile birlikte yaşayan evlenmemiş çocuk",
+			"Evli çocuk",
+			"Evli torun"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 17 nci maddesine göre evlenmemiş çocuklar ana ve babayla birlikte bir aile sayılır; evli çocuklar, evli torunlar, çocuksuz dullar ve tek kalan anasız babasız çocuklar ise başlı başına aile olarak iskân edilir.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "17",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-017",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "5543 sayılı Kanun'a göre kamulaştırma sahasında taşınmaz malı olmayan bir ailenin iskân edilebilmesi için, iskân planlama etütlerinin başladığı takvim yılı başlangıcından en az ne kadar önce o sahada yerleşmiş olması gerekir?",
+		"options": [
+			"Bir yıl",
+			"Beş yıl",
+			"Üç yıl",
+			"On yıl",
+			"İki yıl"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 12 nci maddesinin birinci fıkrasının (b) bendine göre etütlerin başladığı takvim yılı başından en az üç yıl önce kamulaştırma sahasında yerleşmiş olan taşınmazsız aileler de talep ederlerse iskân edilir.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "12",
+			"clause": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-018",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "5543 sayılı Kanun'a göre kamulaştırmadan etkilenen ve Devlet eliyle başka yerde iskânını istemeyen bir ailenin kendi köy hudutları içinde iskân edilebilmesi için aşağıdakilerden hangisi aranmaz?",
+		"options": [
+			"İlgili valiliğin teklifi",
+			"Bakanlıkça yer gösterilmesi",
+			"Ailenin yazılı başvurusu",
+			"İçişleri Bakanlığının olumlu görüşü",
+			"Köy ihtiyar heyetinin onayı"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 12 nci maddesinin üçüncü fıkrasına göre bu iskân için yazılı başvuru, ilgili valiliğin teklifi ve İçişleri Bakanlığının olumlu görüşü gerekir; yer Bakanlıkça köy hudutları içinde gösterilir. Köy ihtiyar heyeti onayı sayılmamıştır.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "12",
+			"clause": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-019",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "5543 sayılı Kanun'a göre iskân yoluyla verilen taşınmazın tapu kaydındaki takyit belirtmesi hangi durumda kaldırılır?",
+		"options": [
+			"Borcun yarısı ödendiğinde",
+			"Mahalli İskân Komisyonu karar verdiğinde",
+			"Temlik tarihinden itibaren on yıl geçtiğinde, borç durumuna bakılmaksızın",
+			"Temlik tarihinden itibaren beşinci yılın sonunda başlamak üzere borçlandırma bedelinin tamamı ödendiğinde",
+			"Temlik tarihinden itibaren üç yıl geçtiğinde"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 7143 sayılı Kanunla değişik 21 inci maddesine göre temlik tarihinden itibaren beşinci yılın sonunda başlamak üzere borçlandırma bedelinin tamamını ödeyenlerin tapu kaydındaki belirtme kaldırılır.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "21",
+			"clause": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-020",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "5543 sayılı Kanun'a göre hak sahibine verilen taşınmazın takyit süresi içinde geçerli bir özür olmaksızın kullanılmadığı tespit edilirse hangi işlem yapılır?",
+		"options": [
+			"Hak sahipliği Mahalli İskân Komisyonunca iptal edilir, tapu kaydının iptali ve Hazine adına tescil mahkemeden istenir",
+			"Hak sahibine bir yıl ek süre verilir",
+			"Taşınmaz belediyeye devredilir",
+			"Hak sahibine idari para cezası verilir",
+			"Taşınmaz doğrudan valilik kararıyla Hazine adına tescil edilir"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 21 inci maddesinin ikinci fıkrasına göre geçerli özür olmaksızın kullanılmama, bağış veya satış tespit edilirse hak sahipliği Mahalli İskân Komisyonunca iptal edilir ve tapu iptali ile Hazine adına tescil mahkemeden istenir.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "21",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-021",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "5543 sayılı Kanun'a göre temlik edilmiş bir taşınmazın kendisine ait olduğunu iddia eden kişi, temlik tarihinden itibaren bir yıl geçtikten sonra nasıl dava açabilir?",
+		"options": [
+			"El koyma tarihindeki rayiç bedel üzerinden",
+			"Taşınmazın aynen iadesi için tapu iptal davası olarak",
+			"Temlik tarihindeki vergi değeri üzerinden",
+			"Bir yıl geçtikten sonra dava açılamaz",
+			"Dava tarihindeki rayiç bedel üzerinden"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 20 nci maddesine göre temlik tarihinden itibaren bir yıl geçtikten sonra, malın kendisine ait olduğunu iddia edenler el koyma tarihindeki rayiç bedel üzerinden dava açabilir.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "20",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-022",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "5543 sayılı Kanun'un 10, 11 ve 12 nci maddeleri kapsamındaki hak sahiplerinden sözleşme aşamasında borcunu peşin ödemek isteyenlere borçlandırma bedeli üzerinden yüzde kaç indirim yapılır?",
+		"options": [
+			"Yüzde otuz",
+			"Yüzde yirmi beş",
+			"Yüzde elli",
+			"Yüzde yetmiş beş",
+			"Yüzde altmış beş"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 7410 sayılı Kanunla eklenen 27 nci madde hükmüne göre bu ailelerden sözleşme aşamasında peşin ödeyenlere borçlandırma bedeli üzerinden yüzde altmış beş indirim yapılır.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "27",
+			"clause": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-023",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "5543 sayılı Kanun'a göre borçlandırma suretiyle yapılan iskân yardımlarının tamamı için verilecek taşınmazlarda nasıl bir teminat tesis edilir?",
+		"options": [
+			"Belediye lehine ikinci derece ipotek",
+			"Teminat aranmaz",
+			"Hazine lehine birinci derece ve birinci sırada ipotek",
+			"Bakanlık lehine şufa hakkı şerhi",
+			"Hak sahibi lehine intifa hakkı"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 27 nci maddesinin altıncı fıkrasına göre verilecek taşınmazlarda Hazine lehine birinci derecede ve birinci sırada ipotek tesis edilir.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "27",
+			"clause": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-024",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "5543 sayılı Kanun'a göre Bakan, proje ve inşaat hizmetleri için gelecek yıllara sari taahhüde girişirken hangi sınırla bağlıdır?",
+		"options": [
+			"On yıla kadar, ödenek sınırı olmaksızın",
+			"Her yıl ödenecek miktar yılı ödeneğinin yüzde yirmisini geçmemek şartıyla üç yıla kadar",
+			"İki yıla kadar, Cumhurbaşkanı onayıyla",
+			"Her yıl ödenecek miktar yılı ödeneğinin yüzde ellisini geçmemek şartıyla beş yıla kadar",
+			"Süre sınırı olmaksızın yılı ödeneğinin yarısına kadar"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 31 inci maddesine göre her yıl ödenecek miktarı yılı ödenek tutarının yüzde ellisini geçmemek şartıyla beş yıla kadar sari taahhüde Bakan yetkilidir.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "31",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-025",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "5543 sayılı Kanun'a göre köy nakli ve dağınık yerleşimlerin toplulaştırılması hizmetlerinin yapılabilmesi için hangi şart aranır?",
+		"options": [
+			"Köy ihtiyar heyetinin oy birliğiyle kararı",
+			"Köy seçmen listesinde kayıtlı olanların yarıdan bir fazlasının en büyük mülki amirliğe yazılı müracaatı",
+			"İl genel meclisinin kararı",
+			"Muhtarın tek başına talebi",
+			"Köy halkının üçte ikisinin noter onaylı muvafakati"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 16 ncı maddesinin ikinci fıkrasına göre (a) ve (b) bentlerindeki nakil ve toplulaştırma hizmetleri için köy seçmen listesindekilerin yarıdan bir fazlasının en büyük mülki amirliğe yazılı müracaatı esastır.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "16",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-026",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "uzman",
+		"stem": "5543 sayılı Kanun'a göre aşağıdakilerden hangileri göçmen olarak kabul edilmez?\nI. Türk soyundan ve Türk kültürüne bağlı olmayan yabancılar\nII. Türk soyundan olup sınır dışı edilenler\nIII. Güvenlik bakımından Türkiye'ye gelmeleri uygun görülmeyenler",
+		"options": [
+			"Yalnız I",
+			"I ve II",
+			"I ve III",
+			"II ve III",
+			"I, II ve III"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 4 üncü maddesi üç grubu da sayar: Türk soyundan ve kültüründen olmayan yabancılar, sınır dışı edilenler ve güvenlik bakımından gelmeleri uygun görülmeyenler göçmen olarak kabul edilmez.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-027",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "uzman",
+		"stem": "5543 sayılı Kanun'a göre iskân yoluyla temlik edilen taşınmazlarla ilgili olarak aşağıdakilerden hangileri doğrudur?\nI. Temlik dolayısıyla veraset ve intikal vergisi ile ferağ harcı alınmaz.\nII. İskân hizmetlerine ilişkin tapu ve kadastro işlemlerinden döner sermaye hizmet bedeli alınmaz.\nIII. Bu Kanuna göre yapılacak yapılar bina inşaat harcından müstesnadır.",
+		"options": [
+			"Yalnız I",
+			"I ve II",
+			"I ve III",
+			"II ve III",
+			"I, II ve III"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 36 ncı maddesi üç muafiyeti de düzenler: veraset ve intikal vergisi ile ferağ harcı alınmaz, döner sermaye hizmet bedeli alınmaz ve 7221 sayılı Kanunla eklenen fıkraya göre yapılar bina inşaat harcı ile imar harçlarından müstesnadır.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "36",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-028",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "uzman",
+		"stem": "5543 sayılı Kanun'a göre askeri yasak bölgeler ve güvenlik bölgeleri sınırları içindeki arsa ve araziler hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Öncelikle bu alanlar seçilir",
+			"Kural olarak iskân için seçilmez; zorunlu hâllerde ilgili kurumların uygun görüşüyle kullanılabilir",
+			"Mahalli İskân Komisyonu kararıyla serbestçe kullanılabilir",
+			"Yalnızca göçebelerin iskânında kullanılabilir",
+			"Hiçbir koşulda kullanılamaz"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 40 ıncı maddesine göre bu alanlar iskân için seçilmez; ancak zorunlu hâllerde ilgili kurumların uygun görüşü doğrultusunda kullanılabilir.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "40",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-029",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "uzman",
+		"stem": "5543 sayılı Kanun'un ek 2 nci maddesine göre Devlet Su İşleri Genel Müdürlüğünün yaptığı baraj ve baraj mücavir alanı kamulaştırmaları nedeniyle yerini terk etmek zorunda kalanların iskânında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Bu aileler iskân hakkından yararlanamaz",
+			"İskânı yalnızca İçişleri Bakanlığı yürütür",
+			"İskân yetkisi ilgili büyükşehir belediyesine aittir",
+			"Usul ve esaslar DSİ yönetim kurulu kararıyla belirlenir",
+			"Kanunun verdiği hak, görev ve yetkiler DSİ tarafından kullanılır; usul ve esaslar Cumhurbaşkanı kararıyla belirlenir"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un ek 2 nci maddesine göre bu iskânlarda Kanunla verilen her türlü hak, görev ve yetki DSİ tarafından gerçekleştirilir ve usul ve esaslar Cumhurbaşkanı kararıyla belirlenir.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "Ek 2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-030",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "uzman",
+		"stem": "5543 sayılı Kanun'un 38 inci maddesinde sayılan arazilerden hangisi, iskân hizmetlerinde kullanılmadan önce Hazine ve Maliye Bakanlığınca bu amaçla tahsis edilmesini gerektirmez?",
+		"options": [
+			"Köy tüzel kişiliğine ait arazi ve arsalar",
+			"Kamu hizmetine tahsis edilmemiş Hazine özel mülkü araziler",
+			"Tahsis amacı değiştirilip Hazine adına tescil edilen orta malı araziler",
+			"Devletçe ıslah suretiyle elde edilen araziler",
+			"Devletin hüküm ve tasarrufu altındaki araziler"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 38 inci maddesinin ikinci fıkrasına göre (a), (b), (c) ve (d) bentlerindeki araziler Maliye Bakanlığınca tahsis edildikten sonra kullanılır; köy tüzel kişiliğine ait araziler (f) bendindedir ve işlemleri sonuçlandıktan sonra kullanılır.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "38",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	}
+]

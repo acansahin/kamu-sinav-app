@@ -1,0 +1,124 @@
+{
+	"id": "ortak-mevzuat",
+	"name": "Ortak Kamu Mevzuatı",
+	"shortName": "Ortak Mevzuat",
+	"description": "Görevde yükselme ve unvan değişikliği sınavlarında birçok kurumda ortak sorulan mevzuat: 6698 sayılı Kişisel Verilerin Korunması Kanunu, 6245 sayılı Harcırah Kanunu, hastalık raporları ve refakat izni yönetmeliği, 6331 sayılı İş Sağlığı ve Güvenliği Kanunu, 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu, 4734 sayılı Kamu İhale Kanunu, 4735 sayılı Kamu İhale Sözleşmeleri Kanunu, 4483 sayılı Memurların Yargılanması Kanunu, 2577 sayılı İdari Yargılama Usulü Kanunu, 2946 sayılı Kamu Konutları Kanunu ve Kamu Konutları Yönetmeliği, 7201 sayılı Tebligat Kanunu, 2024 tarihli Taşınır Mal Yönetmeliği, 3628 sayılı Kanun ile Mal Bildiriminde Bulunulması Hakkında Yönetmelik Bilgi Edinme Hakkı Kanununun Uygulanmasına İlişkin Yönetmelik, 3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun ve 4688 sayılı Kamu Görevlileri Sendikaları ve Toplu Sözleşme Kanunu.",
+	"scope": "ortak",
+	"basis": "mevzuat",
+	"order": 13,
+	"icon": "BookMarked",
+	"topics": [
+		{
+			"id": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+			"slug": "kisisel-verilerin-korunmasi",
+			"name": "Kişisel Verilerin Korunması (6698)",
+			"order": 1,
+			"estimatedMinutes": 14
+		},
+		{
+			"id": "ortak-mevzuat/harcirah",
+			"slug": "harcirah",
+			"name": "Harcırah Kanunu (6245)",
+			"order": 2,
+			"estimatedMinutes": 14
+		},
+		{
+			"id": "ortak-mevzuat/hastalik-raporlari-ve-refakat-izni",
+			"slug": "hastalik-raporlari-ve-refakat-izni",
+			"name": "Hastalık Raporları ve Refakat İzni",
+			"order": 3,
+			"estimatedMinutes": 10
+		},
+		{
+			"id": "ortak-mevzuat/is-sagligi-ve-guvenligi",
+			"slug": "is-sagligi-ve-guvenligi",
+			"name": "İş Sağlığı ve Güvenliği (6331)",
+			"order": 4,
+			"estimatedMinutes": 12
+		},
+		{
+			"id": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+			"slug": "kamu-mali-yonetimi-ve-kontrol",
+			"name": "Kamu Malî Yönetimi ve Kontrol (5018)",
+			"order": 5,
+			"estimatedMinutes": 15
+		},
+		{
+			"id": "ortak-mevzuat/kamu-ihale",
+			"slug": "kamu-ihale",
+			"name": "Kamu İhale Kanunu (4734)",
+			"order": 6,
+			"estimatedMinutes": 15
+		},
+		{
+			"id": "ortak-mevzuat/memurlarin-yargilanmasi",
+			"slug": "memurlarin-yargilanmasi",
+			"name": "Memurların Yargılanması (4483)",
+			"order": 7,
+			"estimatedMinutes": 10
+		},
+		{
+			"id": "ortak-mevzuat/idari-yargilama-usulu",
+			"slug": "idari-yargilama-usulu",
+			"name": "İdari Yargılama Usulü (2577)",
+			"order": 8,
+			"estimatedMinutes": 15
+		},
+		{
+			"id": "ortak-mevzuat/kamu-ihale-sozlesmeleri",
+			"slug": "kamu-ihale-sozlesmeleri",
+			"name": "Kamu İhale Sözleşmeleri (4735)",
+			"order": 9,
+			"estimatedMinutes": 12
+		},
+		{
+			"id": "ortak-mevzuat/kamu-konutlari",
+			"slug": "kamu-konutlari",
+			"name": "Kamu Konutları (2946)",
+			"order": 10,
+			"estimatedMinutes": 10
+		},
+		{
+			"id": "ortak-mevzuat/tebligat",
+			"slug": "tebligat",
+			"name": "Tebligat Kanunu (7201)",
+			"order": 11,
+			"estimatedMinutes": 12
+		},
+		{
+			"id": "ortak-mevzuat/tasinir-mal-yonetimi",
+			"slug": "tasinir-mal-yonetimi",
+			"name": "Taşınır Mal Yönetmeliği",
+			"order": 12,
+			"estimatedMinutes": 12
+		},
+		{
+			"id": "ortak-mevzuat/mal-bildirimi",
+			"slug": "mal-bildirimi",
+			"name": "Mal Bildirimi (3628 ve Yönetmelik)",
+			"order": 13,
+			"estimatedMinutes": 12
+		},
+		{
+			"id": "ortak-mevzuat/bilgi-edinme-yonetmeligi",
+			"slug": "bilgi-edinme-yonetmeligi",
+			"name": "Bilgi Edinme Yönetmeliği",
+			"order": 14,
+			"estimatedMinutes": 12
+		},
+		{
+			"id": "ortak-mevzuat/dilekce-hakki",
+			"slug": "dilekce-hakki",
+			"name": "Dilekçe Hakkı (3071)",
+			"order": 15,
+			"estimatedMinutes": 6
+		},
+		{
+			"id": "ortak-mevzuat/kamu-gorevlileri-sendikalari",
+			"slug": "kamu-gorevlileri-sendikalari",
+			"name": "Kamu Görevlileri Sendikaları (4688)",
+			"order": 16,
+			"estimatedMinutes": 8
+		}
+	]
+}
