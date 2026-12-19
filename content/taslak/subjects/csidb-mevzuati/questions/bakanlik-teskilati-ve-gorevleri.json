@@ -2579,5 +2579,1149 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-072",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "1 sayılı CBK'ye göre mekânsal strateji planlarını hazırlamak ve mahalli idarelerin plan kararlarının bu stratejilere uygunluğunu denetlemek hangi bakanlığın görevidir?",
+		"options": [
+			"Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+			"Tarım ve Orman Bakanlığı",
+			"İçişleri Bakanlığı",
+			"Ulaştırma ve Altyapı Bakanlığı",
+			"Sanayi ve Teknoloji Bakanlığı"
+		],
+		"correctIndex": 0,
+		"explanation": "1 sayılı CBK'nin 97 nci maddesinin birinci fıkrasının (d) bendine göre mekânsal strateji planlarını ilgili kurumlarla işbirliği içinde hazırlamak ve mahalli idarelerin plan kararlarının bu stratejilere uygunluğunu denetlemek Çevre, Şehircilik ve İklim Değişikliği Bakanlığının görevidir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "97",
+			"clause": "1-d",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-073",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "1 sayılı CBK'ye göre Hazinenin özel mülkiyetindeki taşınmazlar ile Devletin hüküm ve tasarrufu altındaki yerlerin edinim, yönetim ve elden çıkarılmasına ilişkin işlemleri yürütmek hangi bakanlığın görevidir?",
+		"options": [
+			"Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+			"İçişleri Bakanlığı",
+			"Tarım ve Orman Bakanlığı",
+			"Kültür ve Turizm Bakanlığı",
+			"Hazine ve Maliye Bakanlığı"
+		],
+		"correctIndex": 0,
+		"explanation": "1 sayılı CBK'nin 97 nci maddesinin birinci fıkrasının (ö) bendine göre kamu mallarına ilişkin politikaları tespit etmek ve Hazine taşınmazları ile Devletin hüküm ve tasarrufu altındaki yerlerin edinim, yönetim ve elden çıkarılması işlemlerini yürütmek Bakanlığın görevidir. Bakanlık içinde bu işleri Milli Emlak Genel Müdürlüğü yürütür.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "97",
+			"clause": "1-ö",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-074",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "1 sayılı CBK'ye göre Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, çölleşme ve erozyonla mücadele kapsamında orman sınırları dışında hangi çalışmayı yapabilir?",
+		"options": [
+			"Ağaçlandırma kurumlarıyla koordinasyon sağlayarak özel ağaçlandırma dahil her tür çalışmayı yapmak ve fidanlık kurmak",
+			"Orman ürünlerinin satışını yapmak",
+			"Orman işletme müdürlükleri kurmak",
+			"Orman sınırları içindeki alanları orman rejimi dışına çıkarmak",
+			"Orman kadastrosu yaparak orman sınırlarını belirlemek"
+		],
+		"correctIndex": 0,
+		"explanation": "97 nci maddenin birinci fıkrasının (s) bendine göre Bakanlık, ağaçlandırma ve ormanla ilgili görevleri yürüten kurumlarla koordinasyon sağlayarak gerekli hallerde orman sınırları dışında özel ağaçlandırma dahil her tür çalışmayı yapabilir, fidanlık kurabilir ve bu alanda yatırım yapacakları destekleyebilir. Bu görev 108/A maddesiyle Çölleşme ve Erozyonla Mücadele Genel Müdürlüğüne verilmiştir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "97",
+			"clause": "1-s",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-075",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "1 sayılı CBK'ye göre mahalli idareler personelinin hizmet içi eğitimini planlamak ve uygulanmasını takip etmek hangi birimin görevidir?",
+		"options": [
+			"Yerel Yönetimler Genel Müdürlüğü",
+			"Mesleki Hizmetler Genel Müdürlüğü",
+			"Strateji Geliştirme Başkanlığı",
+			"Personel Genel Müdürlüğü",
+			"Eğitim ve Yayın Dairesi Başkanlığı"
+		],
+		"correctIndex": 0,
+		"explanation": "1 sayılı CBK'nin 100 üncü maddesinin (ç) bendine göre mahalli idareler personelinin hizmet içi eğitimini planlamak ve uygulanmasını takip etmek Yerel Yönetimler Genel Müdürlüğünün görevidir. Personel Genel Müdürlüğü ise Bakanlığın kendi personelinin eğitim planını hazırlar.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "100",
+			"clause": "1-ç",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-076",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "1 sayılı CBK'ye göre mahalli idare yatırım ve hizmetlerinin kalkınma planları ve yıllık programlara uygun şekilde yapılmasını gözetmek hangi birimin görevidir?",
+		"options": [
+			"Rehberlik ve Teftiş Başkanlığı",
+			"Yerel Yönetimler Genel Müdürlüğü",
+			"Yapı İşleri Genel Müdürlüğü",
+			"Mekânsal Planlama Genel Müdürlüğü",
+			"Strateji Geliştirme Başkanlığı"
+		],
+		"correctIndex": 1,
+		"explanation": "1 sayılı CBK'nin 100 üncü maddesinin (b) bendine göre mahalli idare yatırım ve hizmetlerinin kalkınma planları ile yıllık programlara uygun şekilde yapılmasını gözetmek Yerel Yönetimler Genel Müdürlüğünün görevidir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "100",
+			"clause": "1-b",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-077",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "1 sayılı CBK'ye göre genel bütçe kapsamındaki kamu idarelerinin kamulaştırdığı yerlerin Hazine adına tescilini sağlamak hangi birimin görevidir?",
+		"options": [
+			"Milli Emlak Genel Müdürlüğü",
+			"Mekânsal Planlama Genel Müdürlüğü",
+			"Yapı İşleri Genel Müdürlüğü",
+			"Coğrafi Bilgi Sistemleri Genel Müdürlüğü",
+			"Hukuk Hizmetleri Genel Müdürlüğü"
+		],
+		"correctIndex": 0,
+		"explanation": "1 sayılı CBK'nin 101 inci maddesinin (f) bendine göre genel bütçe kapsamındaki kamu idarelerinin kamulaştırdığı yerlerin Hazine adına tescilini sağlamak Milli Emlak Genel Müdürlüğünün görevidir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "101",
+			"clause": "1-f",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-078",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "1 sayılı CBK'ye göre Hazine taşınmazının tahsis amacının ortadan kalkması veya amaç dışı kullanılması hâlinde tahsisin kaldırılması hangi birimin görevidir?",
+		"options": [
+			"Yerel Yönetimler Genel Müdürlüğü",
+			"Taşınmazın tahsis edildiği kamu idaresi",
+			"Milli Emlak Genel Müdürlüğü",
+			"Strateji Geliştirme Başkanlığı",
+			"Tapu ve Kadastro Genel Müdürlüğü"
+		],
+		"correctIndex": 2,
+		"explanation": "1 sayılı CBK'nin 101 inci maddesinin (ç) bendine göre kamu hizmeti için gerekli taşınmazları kamu idarelerine tahsis etmek, tahsis amacı ortadan kalktığında veya amaç dışı kullanıldığında tahsisi kaldırmak ve tahsisi kaldırılan taşınmazlardaki yapıları tasfiye etmek Milli Emlak Genel Müdürlüğünün görevidir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "101",
+			"clause": "1-ç",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-079",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "uzman",
+		"stem": "1 sayılı CBK'ye göre Milli Emlak Genel Müdürlüğünün teftiş ve denetim görevi bakımından aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Denetim görevi yalnızca Rehberlik ve Teftiş Başkanlığı müfettişlerince yürütülür",
+			"Denetmenleri aracılığıyla denetim yapar ve büyük il merkezlerinde bölge düzeyinde denetim grupları kurabilir",
+			"Denetim, Sayıştay denetçileri tarafından yapılır",
+			"Her ilde bir milli emlak teftiş kurulu kurulur",
+			"Denetim yalnızca il defterdarlıkları eliyle yürütülür"
+		],
+		"correctIndex": 1,
+		"explanation": "1 sayılı CBK'nin 101 inci maddesinin (l) bendine göre Milli Emlak Genel Müdürlüğü, görev alanına giren konularda denetmenleri aracılığıyla teftiş, denetim, inceleme ve soruşturma yapar; bu amaçla uygun görülen büyük il merkezlerinde bölge düzeyinde denetim grupları kurabilir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "101",
+			"clause": "1-l",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-080",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "1 sayılı CBK'ye göre risk yönetimi ve sakınım planlarının yapılmasına ilişkin kuralları belirlemek ve plana esas jeolojik ve jeoteknik etütleri onaylamak hangi birimin görevidir?",
+		"options": [
+			"Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı",
+			"Yapı İşleri Genel Müdürlüğü",
+			"Çevre Yönetimi Genel Müdürlüğü",
+			"Mekânsal Planlama Genel Müdürlüğü",
+			"Yüksek Fen Kurulu Başkanlığı"
+		],
+		"correctIndex": 3,
+		"explanation": "1 sayılı CBK'nin 102 nci maddesinin (d) bendine göre risk yönetimi ve sakınım planlarının yapılmasına ve onaylanmasına ilişkin kuralları belirlemek, plana esas jeolojik ve jeoteknik etütleri yapmak, yaptırmak ve onaylamak Mekânsal Planlama Genel Müdürlüğünün görevidir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "102",
+			"clause": "1-d",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-081",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "İl çevre düzeni planını ilgili idare Bakanlıkça verilen süre içinde yapmamıştır. 1 sayılı CBK'ye göre bu durumda ne olur?",
+		"options": [
+			"Plan yapılıncaya kadar ildeki tüm imar uygulamaları durdurulur",
+			"Mekânsal Planlama Genel Müdürlüğü planı yapar, yaptırır ve resen onaylar",
+			"İl genel meclisi üyeleri hakkında disiplin soruşturması açılır",
+			"Plan yapma yetkisi valiliğe geçer",
+			"Yüksek Fen Kurulu ilgili idareye ek süre verir"
+		],
+		"correctIndex": 1,
+		"explanation": "1 sayılı CBK'nin 102 nci maddesinin (ı) bendine göre ilgili idarelerce Bakanlıkça verilen süre içinde yapılmayan il çevre düzeni planlarını Mekânsal Planlama Genel Müdürlüğü yapar, yaptırır ve resen onaylar.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "102",
+			"clause": "1-ı",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-082",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "1 sayılı CBK'ye göre bir imar planının çevre düzeni planına aykırı olduğu tespit edilirse ne yapılır?",
+		"options": [
+			"Bakanlık planı derhal iptal eder ve yeniden yapar",
+			"Plan kendiliğinden yürürlükten kalkar",
+			"İlgili idare aykırılıkları Bakanlıkça verilen süre içinde giderir",
+			"Plan bir sonraki plan revizyonuna kadar uygulanır",
+			"Aykırılık Danıştaya bildirilir"
+		],
+		"correctIndex": 2,
+		"explanation": "1 sayılı CBK'nin 102 nci maddesinin ikinci fıkrasına göre çevre düzeni planlarının mekânsal strateji planlarına, imar planlarının ise mekânsal strateji planlarına veya çevre düzeni planlarına aykırılığı tespit edilirse ilgili idareler Bakanlıkça verilen süre içinde aykırılıkları giderir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "102",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-083",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "1 sayılı CBK'ye göre ulusal çevre stratejisi ve eylem planlarının hazırlanmasına ilişkin çalışmaları yürütmek ve koordinasyonu sağlamak hangi birimin görevidir?",
+		"options": [
+			"Çevre Yönetimi Genel Müdürlüğü",
+			"Strateji Geliştirme Başkanlığı",
+			"Mekânsal Planlama Genel Müdürlüğü",
+			"Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü",
+			"Çevresel Etki Değerlendirmesi, İzin ve Denetim Genel Müdürlüğü"
+		],
+		"correctIndex": 0,
+		"explanation": "1 sayılı CBK'nin 103 üncü maddesinin (l) bendine göre ulusal çevre stratejisi ve eylem planlarının hazırlanmasına ilişkin çalışmaları yürütmek ve koordinasyonu sağlamak Çevre Yönetimi Genel Müdürlüğünün görevidir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "103",
+			"clause": "1-l",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-084",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "1 sayılı CBK'ye göre 383 sayılı Özel Çevre Koruma Kurumu Başkanlığı Kurulmasına Dair KHK ile verilen görevleri yapmak hangi birimin görevleri arasında sayılmıştır?",
+		"options": [
+			"Mekânsal Planlama Genel Müdürlüğü",
+			"Tabiat Varlıklarını Koruma Genel Müdürlüğü",
+			"Milli Emlak Genel Müdürlüğü",
+			"Çevre Yönetimi Genel Müdürlüğü",
+			"Çölleşme ve Erozyonla Mücadele Genel Müdürlüğü"
+		],
+		"correctIndex": 3,
+		"explanation": "1 sayılı CBK'nin 103 üncü maddesinin (p) bendinde 383 sayılı KHK ile verilen görevleri yapmak Çevre Yönetimi Genel Müdürlüğünün görevleri arasında sayılmıştır. Özel çevre koruma bölgelerinin tespit, tescil ve ilanına dair usul ve esaslar ise 109 uncu maddeye göre Tabiat Varlıklarını Koruma Genel Müdürlüğünce belirlenir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "103",
+			"clause": "1-p",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-085",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "uzman",
+		"stem": "1 sayılı CBK'ye göre motorlu kara taşıtlarının egzoz emisyonlarıyla ilgili görevlerin birimler arasındaki dağılımı bakımından aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Egzoz emisyonu konusu Bakanlığın görevleri arasında değildir",
+			"Standartları da denetimi de Çevre Yönetimi Genel Müdürlüğü yürütür",
+			"Standartları Çevre Yönetimi Genel Müdürlüğü belirler; uygunluğu belgelemek ve denetlemek Çevresel Etki Değerlendirmesi, İzin ve Denetim Genel Müdürlüğünün görevidir",
+			"Standartları Çevresel Etki Değerlendirmesi, İzin ve Denetim Genel Müdürlüğü belirler, denetimi Çevre Yönetimi Genel Müdürlüğü yapar",
+			"Standartları Yüksek Fen Kurulu, denetimi Rehberlik ve Teftiş Başkanlığı yürütür"
+		],
+		"correctIndex": 2,
+		"explanation": "1 sayılı CBK'nin 103 üncü maddesinin (g) bendine göre egzoz emisyonlarının kontrolüne ilişkin usul, esas ve standartları Çevre Yönetimi Genel Müdürlüğü belirler. 104 üncü maddenin (e) bendine göre emisyonların bu standartlara uygunluğunu belgelemek, izlemek ve denetlemek Çevresel Etki Değerlendirmesi, İzin ve Denetim Genel Müdürlüğünün görevidir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "104",
+			"clause": "1-e",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-086",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "1 sayılı CBK'ye göre çevre envanterini ve çevre durum raporlarını hazırlamak ile Avrupa Çevre Ajansı ile ilişkileri yürütmek hangi birimin görevidir?",
+		"options": [
+			"Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü",
+			"Eğitim ve Yayın Dairesi Başkanlığı",
+			"Çevresel Etki Değerlendirmesi, İzin ve Denetim Genel Müdürlüğü",
+			"Çevre Yönetimi Genel Müdürlüğü",
+			"Strateji Geliştirme Başkanlığı"
+		],
+		"correctIndex": 2,
+		"explanation": "1 sayılı CBK'nin 104 üncü maddesinin (h) bendine göre çevre envanterini ve çevre durum raporlarını hazırlamak ve Avrupa Çevre Ajansı ile ilişkileri yürütmek Çevresel Etki Değerlendirmesi, İzin ve Denetim Genel Müdürlüğünün görevidir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "104",
+			"clause": "1-h",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-087",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "1 sayılı CBK'ye göre çevreyle ilgili ölçüm ve analiz yapacak laboratuvarların akreditasyon işlemlerini yapmak hangi birimin görevidir?",
+		"options": [
+			"Coğrafi Bilgi Sistemleri Genel Müdürlüğü",
+			"Mesleki Hizmetler Genel Müdürlüğü",
+			"Yüksek Fen Kurulu Başkanlığı",
+			"Çevresel Etki Değerlendirmesi, İzin ve Denetim Genel Müdürlüğü",
+			"Çevre Yönetimi Genel Müdürlüğü"
+		],
+		"correctIndex": 3,
+		"explanation": "1 sayılı CBK'nin 104 üncü maddesinin (f) bendine göre alıcı ortamları izlemek, çevreyle ilgili ölçüm ve analiz yapacak laboratuvarlar kurmak ve bunların akreditasyon işlemlerini yapmak Çevresel Etki Değerlendirmesi, İzin ve Denetim Genel Müdürlüğünün görevidir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "104",
+			"clause": "1-f",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-088",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "1 sayılı CBK'ye göre yapı ruhsatı ve yapı kullanma izinlerinin ulusal adres veri tabanına dayalı olarak düzenlenmesine ilişkin usul ve standartları belirlemek hangi birimin görevidir?",
+		"options": [
+			"Coğrafi Bilgi Sistemleri Genel Müdürlüğü",
+			"Yapı İşleri Genel Müdürlüğü",
+			"Yerel Yönetimler Genel Müdürlüğü",
+			"Mesleki Hizmetler Genel Müdürlüğü",
+			"Mekânsal Planlama Genel Müdürlüğü"
+		],
+		"correctIndex": 3,
+		"explanation": "1 sayılı CBK'nin 107 nci maddesinin (ç) bendine göre planlı ve plansız alanlardaki projelendirme ve yapılaşmaya, yapı ruhsatı ve yapı kullanma izinlerinin ulusal adres veri tabanına dayalı olarak düzenlenmesine ilişkin usul, esas ve standartları belirlemek Mesleki Hizmetler Genel Müdürlüğünün görevidir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "107",
+			"clause": "1-ç",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-089",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "1 sayılı CBK'ye göre planlama, projelendirme, yapım ve kamulaştırma işlemlerinde görev alacak bilirkişilerin nitelik ve mesleki yeterliklerine ilişkin usul ve esasları belirlemek hangi birimin görevidir?",
+		"options": [
+			"Personel Genel Müdürlüğü",
+			"Yüksek Fen Kurulu Başkanlığı",
+			"Milli Emlak Genel Müdürlüğü",
+			"Hukuk Hizmetleri Genel Müdürlüğü",
+			"Mesleki Hizmetler Genel Müdürlüğü"
+		],
+		"correctIndex": 4,
+		"explanation": "1 sayılı CBK'nin 107 nci maddesinin (d) bendine göre planlama, projelendirme, yapım ve kamulaştırma işlerinde görev alacak bilirkişilerin niteliklerine ve mesleki yeterliklerine ilişkin usul ve esasları belirlemek Mesleki Hizmetler Genel Müdürlüğünün görevidir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "107",
+			"clause": "1-d",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-090",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "1 sayılı CBK'ye göre konut politikalarının belirlenmesine yönelik çalışmalarda bulunmak ve uygulamanın sonuçlarını takip etmek hangi birimin görevidir?",
+		"options": [
+			"Yapı İşleri Genel Müdürlüğü",
+			"Milli Emlak Genel Müdürlüğü",
+			"Mesleki Hizmetler Genel Müdürlüğü",
+			"Yerel Yönetimler Genel Müdürlüğü",
+			"Strateji Geliştirme Başkanlığı"
+		],
+		"correctIndex": 2,
+		"explanation": "1 sayılı CBK'nin 107 nci maddesinin (j) bendine göre konut politikalarının belirlenmesine yönelik çalışmalarda bulunmak, belirlenen politika ve stratejilere göre uygulamayı temin etmek ve sonuçlarını takip etmek Mesleki Hizmetler Genel Müdürlüğünün görevidir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "107",
+			"clause": "1-j",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-091",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "1 sayılı CBK'ye göre uluslararası veri paylaşım ağlarına katılmak hangi birimin görevidir?",
+		"options": [
+			"Basın ve Halkla İlişkiler Müşavirliği",
+			"Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü",
+			"Çevresel Etki Değerlendirmesi, İzin ve Denetim Genel Müdürlüğü",
+			"Eğitim ve Yayın Dairesi Başkanlığı",
+			"Coğrafi Bilgi Sistemleri Genel Müdürlüğü"
+		],
+		"correctIndex": 4,
+		"explanation": "1 sayılı CBK'nin 108 inci maddesinin (ğ) bendine göre uluslararası veri paylaşım ağlarına katılmak Coğrafi Bilgi Sistemleri Genel Müdürlüğünün görevidir. Bu Genel Müdürlük ayrıca coğrafi bilgi sistemleri konusunda uluslararası çalışmalarda ülkeyi temsil eder.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "108",
+			"clause": "1-ğ",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-092",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "1 sayılı CBK'ye göre çölleşme ve erozyonla mücadele ile iklim ve çevre amaçlı kullanıma uygun uydu gönderimi veya uydu verilerinin teminine ilişkin işleri yürütmek hangi birimin görevidir?",
+		"options": [
+			"Tabiat Varlıklarını Koruma Genel Müdürlüğü",
+			"Coğrafi Bilgi Sistemleri Genel Müdürlüğü",
+			"Mekânsal Planlama Genel Müdürlüğü",
+			"Çölleşme ve Erozyonla Mücadele Genel Müdürlüğü",
+			"Çevre Yönetimi Genel Müdürlüğü"
+		],
+		"correctIndex": 3,
+		"explanation": "1 sayılı CBK'nin 108/A maddesinin (e) bendine göre çölleşme ve erozyonla mücadele ile iklim ve çevre amaçlı kullanıma uygun uydu gönderimi veya uydu verilerinin teminine ilişkin iş ve işlemleri Çölleşme ve Erozyonla Mücadele Genel Müdürlüğü yürütür.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "108/A",
+			"clause": "1-e",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-093",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "uzman",
+		"stem": "Bir alanda tabiat varlığı, arkeolojik sit ve tabiatı koruma alanı statüleri çakışmaktadır. 1 sayılı CBK'ye göre bu alanın koruma ve kullanma esaslarının belirlenmesi ve hangi idarelerce yönetileceği konusunda aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Konu her durumda Cumhurbaşkanınca karara bağlanır",
+			"Karar yetkisi alanın bulunduğu belediyeye aittir",
+			"Yüksek Fen Kurulu uyuşmazlık kararıyla yönetici idareyi belirler",
+			"Tabiat Varlıklarını Koruma Genel Müdürlüğü ilgili bakanlıkların görüşünü alarak koruma ve kullanma esaslarını belirler ve yönetecek idarelere karar verir",
+			"Alan Kültür ve Turizm Bakanlığınca tek başına yönetilir"
+		],
+		"correctIndex": 3,
+		"explanation": "1 sayılı CBK'nin 109 uncu maddesinin (ç) bendine göre tabiat varlıkları, doğal, tarihi, arkeolojik ve kentsel sitler ile koruma statüsü bulunan diğer alanların çakıştığı yerlerde koruma ve kullanma esaslarını ilgili bakanlıkların görüşünü alarak belirlemek ve bu alanların hangi idarelerce yönetileceğine karar vermek Tabiat Varlıklarını Koruma Genel Müdürlüğünün görevidir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "109",
+			"clause": "1-ç",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-094",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "1 sayılı CBK'ye göre uygulama imar planı kararıyla yapı yasağı getirilen özel mülkiyetteki alanlarda arazi ve arsa düzenlemesi, trampa veya kamulaştırma işlemlerini kim gerçekleştirir?",
+		"options": [
+			"Yalnızca il özel idaresi",
+			"Yalnızca ilgili belediye",
+			"Taşınmaz maliklerinin oluşturduğu kooperatif",
+			"Tapu ve Kadastro Genel Müdürlüğü",
+			"Bu alanların yönetim ve işletmesini üstlenen kuruluşlar veya Bakanlık"
+		],
+		"correctIndex": 4,
+		"explanation": "1 sayılı CBK'nin 109 uncu maddesinin ikinci fıkrasına göre uygulama imar planı kararıyla yapı yasağı getirilen özel mülkiyete konu alanlara ilişkin arazi ve arsa düzenlemesi, trampa veya kamulaştırma işlemleri, bu alanların yönetim ve işletmesini üstlenen kuruluşlarca veya Bakanlıkça gerçekleştirilir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "109",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-095",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "1 sayılı CBK'ye göre yapı işleri ihalelerinde kullanılan iş bitirme belgelerinin yıllara ait değerlendirme katsayılarını ve yapı yaklaşık birim maliyetlerini tespit edip yayımlamak hangi birimin görevidir?",
+		"options": [
+			"Yüksek Fen Kurulu Başkanlığı",
+			"Strateji Geliştirme Başkanlığı",
+			"Kamu İhale Kurumu",
+			"Yapı İşleri Genel Müdürlüğü",
+			"Mesleki Hizmetler Genel Müdürlüğü"
+		],
+		"correctIndex": 0,
+		"explanation": "1 sayılı CBK'nin 112 nci maddesinin (e) bendine göre müteahhitlik karneleri ve iş bitirme belgelerinin yıllara ait değerlendirme katsayılarını, mimarlık ve mühendislik hizmet bedellerinin hesabında kullanılacak yapı yaklaşık birim maliyetlerini ve fiyat artış oranlarını tespit edip yayımlamak Yüksek Fen Kurulu Başkanlığının görevidir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "112",
+			"clause": "1-e",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-096",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "1 sayılı CBK'ye göre çevre ve imar mevzuatının yürütülmesinden doğan anlaşmazlıkları Yüksek Fen Kurulu Başkanlığı hangi durumda inceleyip karara bağlar?",
+		"options": [
+			"Kendiliğinden, hiçbir talep olmaksızın",
+			"İlgili idarelerin talebi üzerine",
+			"Danıştayın havalesi üzerine",
+			"Vatandaşın şikâyeti üzerine",
+			"Yalnızca Cumhurbaşkanının talimatı üzerine"
+		],
+		"correctIndex": 1,
+		"explanation": "1 sayılı CBK'nin 112 nci maddesinin (b) bendine göre Yüksek Fen Kurulu Başkanlığı, çevre ve imar mevzuatının yürütülmesinden doğan anlaşmazlıkları ilgili idarelerin talebine istinaden inceleyip karara bağlar. Kamu kurumları arasındaki teknik plan ve yapım anlaşmazlıklarında ise taraf idarelerin birlikte talep etmesi gerekir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "112",
+			"clause": "1-b",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-097",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "uzman",
+		"stem": "1 sayılı CBK'ye göre Yüksek Fen Kurulunun karar alma usulüyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Üyeler çekimser oy kullanamaz.\nII. Karşı görüşte olanlar görüşlerini yazılı olarak karara ekler.\nIII. Oyların eşitliği hâlinde oylama bir sonraki toplantıda tekrarlanır.",
+		"options": [
+			"Yalnız I",
+			"I ve II",
+			"I ve III",
+			"II ve III",
+			"I, II ve III"
+		],
+		"correctIndex": 1,
+		"explanation": "1 sayılı CBK'nin 112 nci maddesinin dördüncü fıkrasına göre Kurulda üyeler çekimser oy kullanamaz ve karşı görüşte olanlar görüşlerini yazılı olarak karara ekler. Oyların eşitliği hâlinde oylama tekrarlanmaz; Başkanın taraf olduğu görüş çoğunlukta sayılır. Bu nedenle I ve II doğrudur.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "112",
+			"clause": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-098",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "1 sayılı CBK'ye göre afet ve acil durumlarda Bakanlığı Afet ve Acil Durum Yönetimi Başkanlığının Afet ve Acil Durum Yönetim Merkezinde temsil etmek hangi birimin görevidir?",
+		"options": [
+			"Destek Hizmetleri Dairesi Başkanlığı",
+			"Özel Kalem Müdürlüğü",
+			"Yapı İşleri Genel Müdürlüğü",
+			"Basın ve Halkla İlişkiler Müşavirliği",
+			"Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığı"
+		],
+		"correctIndex": 4,
+		"explanation": "16/10/2025 tarihli 189 sayılı CBK ile yeniden düzenlenen 117 nci maddenin (c) bendine göre afet ve acil durumlara ilişkin olarak Bakanlığı AFAD Afet ve Acil Durum Yönetim Merkezinde temsil etmek Acil Durumlar ve Savunma Planlaması Dairesi Başkanlığının görevidir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "117",
+			"clause": "1-c",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-099",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "1 sayılı CBK'ye göre Çevre, Şehircilik ve İklim Değişikliği Bakanlığı görev alanına giren konularda çalışmalarda bulunmak üzere aşağıdakilerden hangisini oluşturabilir?",
+		"options": [
+			"Yargı yetkisine sahip uyuşmazlık komisyonları",
+			"Kendi bütçesi olan bağımsız kurullar",
+			"İl düzeyinde seçimle oluşan meclisler",
+			"Kanun teklifi verebilecek danışma kurulları",
+			"Diğer bakanlıklar, meslek odaları, sivil toplum ve özel sektör temsilcilerinin katıldığı çalışma grupları"
+		],
+		"correctIndex": 4,
+		"explanation": "1 sayılı CBK'nin 121 inci maddesine göre Bakanlık, görev alanına giren konularda diğer bakanlıklar, kamu kurum ve kuruluşları, meslek odaları, sivil toplum kuruluşları, özel sektör temsilcileri ve uzmanların katılımıyla çalışma grupları oluşturabilir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "121",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-100",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "1 sayılı CBK'ye göre Çevre, Şehircilik ve İklim Değişikliği Bakanlığının taşra teşkilatı kurma yetkisi hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Bakanlığın taşra teşkilatı yoktur, işler valilikçe yürütülür",
+			"Taşra teşkilatı yalnızca büyükşehirlerde kurulabilir",
+			"Taşra teşkilatı kurulması Sayıştayın onayına bağlıdır",
+			"Taşra teşkilatı ancak kanunla kurulabilir",
+			"Bakanlık taşra teşkilatı kurmaya yetkilidir"
+		],
+		"correctIndex": 4,
+		"explanation": "1 sayılı CBK'nin 120 nci maddesine göre Bakanlık taşra teşkilatı kurmaya, 120/A maddesine göre de yurtdışı teşkilatı kurmaya yetkilidir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "120",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-101",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "1 sayılı CBK'ye göre Bakanlık döner sermaye işletmelerinin görevleri, gelirleri, işleyişi ve denetimi hangi düzenlemeyle belirlenir?",
+		"options": [
+			"Bakanlık genelgesiyle",
+			"Yönetmelikle",
+			"Sayıştay kararıyla",
+			"Kanunla",
+			"Cumhurbaşkanı kararıyla"
+		],
+		"correctIndex": 1,
+		"explanation": "1 sayılı CBK'nin 122 nci maddesine göre Bakanlık döner sermaye kurmaya yetkilidir ve döner sermaye miktarı Cumhurbaşkanlığınca belirlenir. İşletmelerin görevleri, gelirleri, işleyişi ve denetimi ile diğer hususlar ise yönetmelikle düzenlenir.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "122",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-teskilat-102",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "1 sayılı CBK'nin geçici 1 inci maddesine göre mevzuatta Çevre ve Şehircilik Bakanlığına yapılan atıflar nasıl değerlendirilir?",
+		"options": [
+			"İçişleri Bakanlığına yapılmış sayılır",
+			"Çevre, Şehircilik ve İklim Değişikliği Bakanlığına yapılmış sayılır",
+			"Her biri için ayrı Cumhurbaşkanı kararı gerekir",
+			"Hazine ve Maliye Bakanlığına yapılmış sayılır",
+			"Yürürlükten kalkmış sayılır"
+		],
+		"correctIndex": 1,
+		"explanation": "1 sayılı CBK'nin 2021'de eklenen geçici 1 inci maddesine göre mevzuatta Çevre ve Şehircilik Bakanlığına yapılan atıflar Çevre, Şehircilik ve İklim Değişikliği Bakanlığına, Bakana yapılan atıflar ise yeni Bakana yapılmış sayılır.",
+		"legalRef": {
+			"law": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi",
+			"lawId": "CBK-1",
+			"article": "Geçici 1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/19.5.1.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "1 sayılı CBK'nin mevzuat.gov.tr'deki güncel metninin 97-126 ncı maddelerinden (16/10/2025 tarihli 189 sayılı CBK değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"csidb",
+			"teskilat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
 	}
 ]
