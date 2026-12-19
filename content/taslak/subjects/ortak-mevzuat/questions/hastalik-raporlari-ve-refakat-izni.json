@@ -1363,5 +1363,227 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-rapor-038",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/hastalik-raporlari-ve-refakat-izni",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "Yönetmeliğe göre kanser hastalığı bulunan memura, aylık ve özlük hakları korunarak en çok ne kadar hastalık izni verilebilir?",
+		"options": [
+			"On sekiz aya kadar",
+			"Yirmi dört aya kadar",
+			"On iki aya kadar",
+			"Altı aya kadar",
+			"Otuz altı aya kadar"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 6 ncı maddesinin birinci fıkrasına göre kanser, verem ve akıl hastalığı gibi uzun süreli tedavi gerektiren hastalıklarda on sekiz aya kadar, diğer hastalık hâllerinde on iki aya kadar hastalık izni verilir.",
+		"legalRef": {
+			"law": "Devlet Memurlarına Verilecek Hastalık Raporları ile Hastalık ve Refakat İznine İlişkin Usul ve Esaslar Hakkında Yönetmelik",
+			"lawId": "2011/2226",
+			"article": "6",
+			"clause": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/3.5.20112226.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2011/2226 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Yönetmeliğin mevzuat.gov.tr'deki metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"hastalik-izni",
+			"refakat-izni"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-rapor-039",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/hastalik-raporlari-ve-refakat-izni",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "Yönetmeliğe göre bakıma muhtaç aynı kişi için aynı dönemde kaç memur refakat izni kullanabilir?",
+		"options": [
+			"Kişinin tüm memur yakınları",
+			"Sağlık kurulunun belirleyeceği sayıda memur",
+			"Yalnızca bir memur",
+			"En çok üç memur",
+			"En çok iki memur"
+		],
+		"correctIndex": 2,
+		"explanation": "Yönetmeliğin 10 uncu maddesinin üçüncü fıkrasına göre aynı kişiyle ilgili olarak aynı dönemde birden fazla memur refakat izni kullanamaz.",
+		"legalRef": {
+			"law": "Devlet Memurlarına Verilecek Hastalık Raporları ile Hastalık ve Refakat İznine İlişkin Usul ve Esaslar Hakkında Yönetmelik",
+			"lawId": "2011/2226",
+			"article": "10",
+			"clause": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/3.5.20112226.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2011/2226 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Yönetmeliğin mevzuat.gov.tr'deki metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"hastalik-izni",
+			"refakat-izni"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-rapor-040",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/hastalik-raporlari-ve-refakat-izni",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "Yönetmeliğe göre memur aşağıdakilerden hangisi için refakat izni alabilir?",
+		"options": [
+			"Amcası",
+			"Arkadaşı",
+			"Eşinin dayısı",
+			"Komşusu",
+			"Bakmakla yükümlü olduğu çocuğu"
+		],
+		"correctIndex": 4,
+		"explanation": "Yönetmeliğin 10 uncu maddesinin birinci fıkrasına göre refakat izni; bakmakla yükümlü olunan ana, baba, eş ve çocuklar ile bakmakla yükümlü olunmasa da refakat edilmediğinde hayatı tehlikeye girecek ana, baba, eş, çocuklar ve kardeşler için verilir.",
+		"legalRef": {
+			"law": "Devlet Memurlarına Verilecek Hastalık Raporları ile Hastalık ve Refakat İznine İlişkin Usul ve Esaslar Hakkında Yönetmelik",
+			"lawId": "2011/2226",
+			"article": "10",
+			"clause": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/3.5.20112226.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2011/2226 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Yönetmeliğin mevzuat.gov.tr'deki metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"hastalik-izni",
+			"refakat-izni"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-rapor-041",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/hastalik-raporlari-ve-refakat-izni",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "Yönetmeliğe göre bir takvim yılında tek hekim raporlarının toplamı kırk günü geçecekse, bu süreyi aşan raporu kim verir?",
+		"options": [
+			"Sağlık kurulu",
+			"Aile hekimi",
+			"Memurun disiplin amiri",
+			"Kurum tabibi",
+			"İl sağlık müdürü"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 6 ncı maddesinin altıncı fıkrasına göre bir takvim yılında tek hekim raporlarının toplamı kırk günü geçemez; bu süreyi geçen raporlar sağlık kurulunca verilir. Aile hekimi ve kurum tabibi raporları da tek hekim raporu sayılır.",
+		"legalRef": {
+			"law": "Devlet Memurlarına Verilecek Hastalık Raporları ile Hastalık ve Refakat İznine İlişkin Usul ve Esaslar Hakkında Yönetmelik",
+			"lawId": "2011/2226",
+			"article": "6",
+			"clause": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/3.5.20112226.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2011/2226 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Yönetmeliğin mevzuat.gov.tr'deki metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"hastalik-izni",
+			"refakat-izni"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-rapor-042",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/hastalik-raporlari-ve-refakat-izni",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "Yönetmeliğe göre memur aldığı hastalık raporunun aslını veya bir örneğini kime ulaştırır?",
+		"options": [
+			"Kurumun strateji geliştirme birimine",
+			"Disiplin amirine",
+			"İl sağlık müdürlüğüne",
+			"Kurumun hukuk birimine",
+			"Sosyal Güvenlik Kurumuna"
+		],
+		"correctIndex": 1,
+		"explanation": "Yönetmeliğin 7 nci maddesinin üçüncü fıkrasına göre hastalık raporunun aslı veya bir örneği, en geç raporun düzenlendiği günü takip eden günün mesai saati bitimine kadar elektronik ortamda veya uygun yollarla disiplin amirine ulaştırılır.",
+		"legalRef": {
+			"law": "Devlet Memurlarına Verilecek Hastalık Raporları ile Hastalık ve Refakat İznine İlişkin Usul ve Esaslar Hakkında Yönetmelik",
+			"lawId": "2011/2226",
+			"article": "7",
+			"clause": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/3.5.20112226.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2011/2226 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Yönetmeliğin mevzuat.gov.tr'deki metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"hastalik-izni",
+			"refakat-izni"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-rapor-043",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/hastalik-raporlari-ve-refakat-izni",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Ağır hastalığı bulunan eşi için üç aylık refakat izni kullanan memurun eşinin tedavisi sürmektedir. Yönetmeliğe göre bu izin uzatılabilir mi?",
+		"options": [
+			"Uzatılamaz; refakat izni en çok üç aydır",
+			"Ancak aylıksız izin olarak uzatılabilir",
+			"Süresiz olarak uzatılabilir",
+			"Gerekli görülürse aynı koşullarla bir katına kadar, yani üç ay daha uzatılabilir",
+			"Yalnızca bir ay daha uzatılabilir"
+		],
+		"correctIndex": 3,
+		"explanation": "Yönetmeliğin 10 uncu maddesinin ikinci fıkrasına göre raporda üç ayı geçmeyecek şekilde refakat süresi gösterilir ve gerekli görülmesi hâlinde bu süre aynı koşullarla bir katına kadar uzatılır. Dördüncü fıkraya göre aynı kişi ve vaka için toplam süre altı ayı geçemez.",
+		"legalRef": {
+			"law": "Devlet Memurlarına Verilecek Hastalık Raporları ile Hastalık ve Refakat İznine İlişkin Usul ve Esaslar Hakkında Yönetmelik",
+			"lawId": "2011/2226",
+			"article": "10",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/3.5.20112226.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2011/2226 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Yönetmeliğin mevzuat.gov.tr'deki metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"hastalik-izni",
+			"refakat-izni"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
 	}
 ]

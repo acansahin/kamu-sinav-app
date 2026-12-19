@@ -1513,5 +1513,373 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-isg-042",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/is-sagligi-ve-guvenligi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6331 sayılı Kanun'a göre işyerinde veya işin yürütümü nedeniyle meydana gelen, ölüme sebebiyet veren veya vücut bütünlüğünü ruhen ya da bedenen engelli hâle getiren olaya ne ad verilir?",
+		"options": [
+			"Meslek hastalığı",
+			"Ramak kala olay",
+			"Tehlike",
+			"İş kazası",
+			"Risk"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 3 üncü maddesindeki tanıma göre bu olay iş kazasıdır. Meslek hastalığı mesleki risklere maruziyet sonucu ortaya çıkan hastalık, tehlike zarar verme potansiyeli, risk ise zararın meydana gelme ihtimalidir.",
+		"legalRef": {
+			"law": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+			"lawId": "6331",
+			"article": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6331.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6331 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7495 ve 7538 sayılı Kanun değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"isg",
+			"is-sagligi-ve-guvenligi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-isg-043",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/is-sagligi-ve-guvenligi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6331 sayılı Kanun'a göre çalışan istihdam eden gerçek veya tüzel kişi yahut tüzel kişiliği olmayan kurum ve kuruluşlar nasıl adlandırılır?",
+		"options": [
+			"İşveren",
+			"İşyeri hekimi",
+			"İşveren vekili",
+			"Destek elemanı",
+			"Çalışan temsilcisi"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 3 üncü maddesine göre çalışan istihdam eden gerçek veya tüzel kişi yahut tüzel kişiliği olmayan kurum ve kuruluşlar işverendir. İşveren vekilleri ise ikinci fıkraya göre Kanunun uygulanmasında işveren sayılır.",
+		"legalRef": {
+			"law": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+			"lawId": "6331",
+			"article": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6331.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6331 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7495 ve 7538 sayılı Kanun değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"isg",
+			"is-sagligi-ve-guvenligi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-isg-044",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/is-sagligi-ve-guvenligi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "Bir belediyenin hizmet binasında memur olarak çalışan kişi, 6331 sayılı Kanun bakımından nasıl değerlendirilir?",
+		"options": [
+			"Yalnızca sendika üyesiyse çalışan sayılır",
+			"Özel kanunundaki statüsüne bakılmaksızın Kanun kapsamında çalışan sayılır",
+			"Memur olduğu için Kanun kapsamı dışındadır",
+			"Yalnızca çok tehlikeli işlerde çalışıyorsa çalışan sayılır",
+			"Yalnızca sözleşmeli personel ise çalışan sayılır"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 2 nci maddesine göre Kanun kamu ve özel sektöre ait bütün işlere ve işyerlerine uygulanır; 3 üncü maddenin (b) bendine göre çalışan, kendi özel kanunlarındaki statülerine bakılmaksızın kamu veya özel işyerlerinde istihdam edilen gerçek kişidir.",
+		"legalRef": {
+			"law": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+			"lawId": "6331",
+			"article": "3",
+			"clause": "1-b",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6331.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6331 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7495 ve 7538 sayılı Kanun değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"isg",
+			"is-sagligi-ve-guvenligi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-isg-045",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/is-sagligi-ve-guvenligi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6331 sayılı Kanun'a göre çalışanlara verilen iş sağlığı ve güvenliği eğitimlerinin maliyeti kime aittir?",
+		"options": [
+			"Çalışanın ücretinden kesilir",
+			"İşverene aittir; çalışanlara yansıtılamaz",
+			"Çalışan ile işveren arasında yarı yarıya paylaşılır",
+			"Eğitimi alan çalışan öder",
+			"Sosyal Güvenlik Kurumunca karşılanır"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 17 nci maddesinin yedinci fıkrasına göre eğitimlerin maliyeti çalışanlara yansıtılamaz ve eğitimlerde geçen süre çalışma süresinden sayılır.",
+		"legalRef": {
+			"law": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+			"lawId": "6331",
+			"article": "17",
+			"clause": "7",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6331.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6331 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7495 ve 7538 sayılı Kanun değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"isg",
+			"is-sagligi-ve-guvenligi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-isg-046",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/is-sagligi-ve-guvenligi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "Ciddi ve yakın tehlikenin önlenemez olduğu bir durumla karşılaşan çalışan, 6331 sayılı Kanun'a göre ne yapabilir?",
+		"options": [
+			"İş müfettişinin gelmesini beklemek zorundadır",
+			"Önce kurulun toplanıp karar vermesini beklemek zorundadır",
+			"Kurula veya işverene başvurmak zorunda olmaksızın işyerini veya tehlikeli bölgeyi terk ederek güvenli bir yere gidebilir",
+			"Yalnızca işverenin yazılı izniyle işyerini terk edebilir",
+			"İşyerini terk ederse ücretinden kesinti yapılır"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 13 üncü maddesinin üçüncü fıkrasına göre çalışanlar ciddi ve yakın tehlikenin önlenemez olduğu durumlarda birinci fıkradaki başvuru usulüne uymak zorunda olmaksızın işyerini veya tehlikeli bölgeyi terk ederek belirlenen güvenli yere gider; bu nedenle hakları kısıtlanamaz.",
+		"legalRef": {
+			"law": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+			"lawId": "6331",
+			"article": "13",
+			"clause": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6331.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6331 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7495 ve 7538 sayılı Kanun değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"isg",
+			"is-sagligi-ve-guvenligi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-isg-047",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/is-sagligi-ve-guvenligi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6331 sayılı Kanun'a göre az tehlikeli sınıfta yer alan bir işyerinde görevlendirilecek iş güvenliği uzmanı en az hangi sınıf belgeye sahip olmalıdır?",
+		"options": [
+			"Belge şartı aranmaz",
+			"(A) sınıfı",
+			"(C) sınıfı",
+			"(D) sınıfı",
+			"(B) sınıfı"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 8 inci maddesinin beşinci fıkrasına göre çok tehlikeli sınıftaki işyerlerinde (A), tehlikeli sınıftakilerde en az (B), az tehlikeli sınıftakilerde en az (C) sınıfı belgeye sahip iş güvenliği uzmanı görevlendirilir.",
+		"legalRef": {
+			"law": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+			"lawId": "6331",
+			"article": "8",
+			"clause": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6331.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6331 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7495 ve 7538 sayılı Kanun değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"isg",
+			"is-sagligi-ve-guvenligi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-isg-048",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/is-sagligi-ve-guvenligi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6331 sayılı Kanun'a göre 30 çalışanı bulunan bir işyerinde kaç çalışan temsilcisi görevlendirilir?",
+		"options": [
+			"İki",
+			"Çalışan temsilcisi görevlendirilmez",
+			"Üç",
+			"Dört",
+			"Bir"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 20 nci maddesinin birinci fıkrasına göre iki ile elli arasında çalışanı bulunan işyerlerinde bir, elli bir ile yüz arasında iki, yüz bir ile beş yüz arasında üç çalışan temsilcisi görevlendirilir.",
+		"legalRef": {
+			"law": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+			"lawId": "6331",
+			"article": "20",
+			"clause": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6331.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6331 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7495 ve 7538 sayılı Kanun değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"isg",
+			"is-sagligi-ve-guvenligi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-isg-049",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/is-sagligi-ve-guvenligi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6331 sayılı Kanun'a göre işveren, iş sağlığı ve güvenliği hizmetleri için kural olarak hangi kişileri görevlendirir?",
+		"options": [
+			"İş güvenliği uzmanı ve işyeri hekimi",
+			"Avukat ve mali müşavir",
+			"Destek elemanı ve iş müfettişi",
+			"İş müfettişi ve işyeri hekimi",
+			"Çalışan temsilcisi ve sendika temsilcisi"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 6 ncı maddesinin birinci fıkrasının (a) bendine göre işveren çalışanları arasından iş güvenliği uzmanı, işyeri hekimi ve on ve daha fazla çalışanı olan çok tehlikeli sınıftaki işyerlerinde diğer sağlık personeli görevlendirir; gerekli niteliğe sahip personel yoksa bu hizmeti dışarıdan alabilir.",
+		"legalRef": {
+			"law": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+			"lawId": "6331",
+			"article": "6",
+			"clause": "1-a",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6331.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6331 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7495 ve 7538 sayılı Kanun değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"isg",
+			"is-sagligi-ve-guvenligi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-isg-050",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/is-sagligi-ve-guvenligi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6331 sayılı Kanun'a göre çalışanların iş sağlığı ve güvenliği alanındaki yükümlülükleri, işverenin sorumluluklarını nasıl etkiler?",
+		"options": [
+			"İşverenin sorumluluğunu yarı yarıya azaltır",
+			"İşverenin sorumluluğunu tamamen ortadan kaldırır",
+			"İşverenin sorumluluğunu çalışan temsilcisine devreder",
+			"Yalnızca kamu işyerlerinde işverenin sorumluluğunu kaldırır",
+			"İşverenin sorumluluklarını etkilemez"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 4 üncü maddesinin üçüncü fıkrasına göre çalışanların iş sağlığı ve güvenliği alanındaki yükümlülükleri işverenin sorumluluklarını etkilemez. İkinci fıkraya göre dışarıdan hizmet alınması da işverenin sorumluluğunu ortadan kaldırmaz.",
+		"legalRef": {
+			"law": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+			"lawId": "6331",
+			"article": "4",
+			"clause": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6331.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6331 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7495 ve 7538 sayılı Kanun değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"isg",
+			"is-sagligi-ve-guvenligi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-isg-051",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/is-sagligi-ve-guvenligi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6331 sayılı Kanun'a göre iş kazası geçiren veya meslek hastalığına yakalanan çalışana işe başlamadan önce ne yapılır?",
+		"options": [
+			"Sosyal Güvenlik Kurumunun onayı alınır",
+			"Çalışan temsilcisi seçilmesi gerekir",
+			"Başka bir işyerine nakledilmesi zorunludur",
+			"Kazanın veya meslek hastalığının sebepleri, korunma yolları ve güvenli çalışma yöntemleri ile ilgili ilave eğitim verilir",
+			"Yalnızca yeni bir sağlık raporu alınır, eğitim verilmez"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 17 nci maddesinin dördüncü fıkrasına göre iş kazası geçiren veya meslek hastalığına yakalanan çalışana, işe başlamadan önce kazanın veya meslek hastalığının sebepleri, korunma yolları ve güvenli çalışma yöntemleri ile ilgili ilave eğitim verilir.",
+		"legalRef": {
+			"law": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+			"lawId": "6331",
+			"article": "17",
+			"clause": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6331.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "6331 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7495 ve 7538 sayılı Kanun değişiklikleri işlenmiş) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"isg",
+			"is-sagligi-ve-guvenligi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
 	}
 ]
