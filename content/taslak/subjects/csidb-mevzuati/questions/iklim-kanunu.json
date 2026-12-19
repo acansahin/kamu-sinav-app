@@ -970,5 +970,293 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-7552-028",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iklim-kanunu",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "7552 sayılı İklim Kanunu'na göre Türkiye Yeşil Taksonomisini kim kurar ve yürütür?",
+		"options": [
+			"İklim Değişikliği Başkanlığı",
+			"Sermaye Piyasası Kurulu",
+			"Hazine ve Maliye Bakanlığı",
+			"Türkiye İstatistik Kurumu",
+			"Ticaret Bakanlığı"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 8 inci maddesine göre Türkiye Yeşil Taksonomisi İklim Değişikliği Başkanlığınca kurulur ve yürütülür. Sınırda Karbon Düzenleme Mekanizmasının esaslarını ise Ticaret Bakanlığı belirler.",
+		"legalRef": {
+			"law": "7552 sayılı İklim Kanunu",
+			"lawId": "7552",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7552.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7552 sayılı İklim Kanunu'nun mevzuat.gov.tr'deki güncel metninden (RG 9/7/2025) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7552",
+			"iklim-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-7552-029",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iklim-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "7552 sayılı Kanun'a göre iklim değişikliği konularının eğitim müfredatına ve yeşil iş gücü planlamasına yansıtılmasında hangi kurumlar görevlidir?",
+		"options": [
+			"Çalışma ve Sosyal Güvenlik Bakanlığı ile TOBB",
+			"Kültür ve Turizm Bakanlığı ile belediyeler",
+			"Millî Eğitim Bakanlığı ve Yükseköğretim Kurulu",
+			"Sanayi ve Teknoloji Bakanlığı ile TÜBİTAK",
+			"İçişleri Bakanlığı ile valilikler"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 8 inci maddesine göre iklim değişikliğinin eğitim müfredatına dâhil edilmesi ve yeşil iş gücünün geliştirilmesine yönelik çalışmalar ilgili bakanlıklarla koordineli olarak Millî Eğitim Bakanlığı ve Yükseköğretim Kurulunca yapılır.",
+		"legalRef": {
+			"law": "7552 sayılı İklim Kanunu",
+			"lawId": "7552",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7552.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7552 sayılı İklim Kanunu'nun mevzuat.gov.tr'deki güncel metninden (RG 9/7/2025) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7552",
+			"iklim-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-7552-030",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iklim-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "7552 sayılı Kanun'un azaltım faaliyetlerine ilişkin hükümlerine göre kurumların hangi sistemi kurma ve uygulama yükümlülüğü vardır?",
+		"options": [
+			"Erken uyarı sistemi",
+			"Yeşil taksonomi sistemi",
+			"Sıfır atık yönetim sistemi",
+			"Ulusal coğrafi bilgi sistemi",
+			"Emisyon ticaret sistemi"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 5 inci maddesine göre kurum ve kuruluşlar azaltım önlemlerini almakla ve sıfır atık sisteminin kurulması, uygulanması ve izlenmesiyle yükümlüdür.",
+		"legalRef": {
+			"law": "7552 sayılı İklim Kanunu",
+			"lawId": "7552",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7552.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7552 sayılı İklim Kanunu'nun mevzuat.gov.tr'deki güncel metninden (RG 9/7/2025) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7552",
+			"iklim-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-7552-031",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iklim-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "7552 sayılı Kanun'a göre Ulusal Katkı Beyanı kimin koordinasyonunda hazırlanır ve nereye sunulur?",
+		"options": [
+			"Karbon Piyasası Kurulunca hazırlanıp Resmî Gazete'de yayımlanır",
+			"Cumhurbaşkanlığınca hazırlanıp Avrupa Komisyonuna sunulur",
+			"Dışişleri Bakanlığınca hazırlanıp TBMM'ye sunulur",
+			"Valiliklerce hazırlanıp Bakanlığa sunulur",
+			"İklim Değişikliği Başkanlığı koordinasyonunda hazırlanıp BM İklim Değişikliği Çerçeve Sözleşmesi Sekretaryasına sunulur"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 2 nci maddesindeki tanıma göre Ulusal Katkı Beyanı, İklim Değişikliği Başkanlığı koordinasyonunda hazırlanarak Birleşmiş Milletler İklim Değişikliği Çerçeve Sözleşmesi Sekretaryasına sunulan beyandır.",
+		"legalRef": {
+			"law": "7552 sayılı İklim Kanunu",
+			"lawId": "7552",
+			"article": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7552.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7552 sayılı İklim Kanunu'nun mevzuat.gov.tr'deki güncel metninden (RG 9/7/2025) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7552",
+			"iklim-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-7552-032",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iklim-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "7552 sayılı Kanun'daki karbon kredisi tanımına göre aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Devletin işletmelere ücretsiz verdiği emisyon hakkıdır",
+			"Yalnızca yurt dışında üretilebilir",
+			"Teminat sözleşmesine konu edilen menkul kıymettir",
+			"Azaltım veya giderim faaliyetlerinin bağımsız kuruluşlarca geçerli kılınıp doğrulanması ve belgelendirilmesiyle elde edilen, bir ton karbondioksit eşdeğeri cinsinden ifade edilen kredidir",
+			"Bir kilogram karbondioksit eşdeğerini ifade eder"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 2 nci maddesine göre karbon kredisi, sera gazı emisyonlarının azaltım veya giderim faaliyetlerinin bağımsız kuruluşlarca geçerli kılınması, doğrulanması ve standart kuruluşunca belgelendirilmesi sonucu elde edilen ve bir ton karbondioksit eşdeğeri cinsinden ifade edilen kredidir. Belirli süre için bir ton karbondioksit eşdeğeri emisyon hakkı ise tahsisattır.",
+		"legalRef": {
+			"law": "7552 sayılı İklim Kanunu",
+			"lawId": "7552",
+			"article": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7552.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7552 sayılı İklim Kanunu'nun mevzuat.gov.tr'deki güncel metninden (RG 9/7/2025) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7552",
+			"iklim-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-7552-033",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iklim-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "7552 sayılı Kanun'a göre verilen idari para cezalarının ne kadarı genel bütçenin (B) işaretli cetveline özel gelir olarak kaydedilir?",
+		"options": [
+			"Yüzde onu",
+			"Yüzde ellisi",
+			"Tamamı",
+			"Yüzde sekseni",
+			"Yüzde yirmi beşi"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 12 nci maddesine göre bu Kanun uyarınca verilen idari para cezalarının yüzde ellisi, piyasa işletmecisinin ETS gelirlerinin yüzde ellisi ile birlikte özel gelir olarak kaydedilir ve Başkanlık bütçesine özel ödenek olarak aktarılır.",
+		"legalRef": {
+			"law": "7552 sayılı İklim Kanunu",
+			"lawId": "7552",
+			"article": "12",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7552.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7552 sayılı İklim Kanunu'nun mevzuat.gov.tr'deki güncel metninden (RG 9/7/2025) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7552",
+			"iklim-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-7552-034",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iklim-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "7552 sayılı Kanun'a göre florlu sera gazlarını mevzuata aykırı olarak kullanan, ticaretini yapan veya piyasaya arz edenler hakkında idari para cezasının yanında hangi yaptırım uygulanır?",
+		"options": [
+			"Faaliyet süresiz kapatılır",
+			"Üç ila altı ay süreyle Hidroflorokarbon Kontrol Belgesi verilmez",
+			"Emisyon izni kalıcı olarak iptal edilir",
+			"Sorumlular hakkında hapis cezası verilir",
+			"İşletme ETS kapsamından çıkarılır"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 14 üncü maddesine göre florlu sera gazlarını mevzuata aykırı olarak kullanan, ticaretini yapan ve piyasaya arz edenlere idari para cezasının yanında üç ila altı ay süreyle Hidroflorokarbon Kontrol Belgesi verilmez.",
+		"legalRef": {
+			"law": "7552 sayılı İklim Kanunu",
+			"lawId": "7552",
+			"article": "14",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7552.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7552 sayılı İklim Kanunu'nun mevzuat.gov.tr'deki güncel metninden (RG 9/7/2025) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7552",
+			"iklim-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-7552-035",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iklim-kanunu",
+		"scope": "alan",
+		"difficulty": "uzman",
+		"stem": "7552 sayılı Kanun'a göre tahsisatlarla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+		"options": [
+			"Tahsisatlara ilişkin işlemler 2886 sayılı Devlet İhale Kanunu'na tabi değildir",
+			"Tahsisatlar 2886 sayılı Kanun'a göre ihale edilir",
+			"Ulusal tahsisat planları gizli tutulur",
+			"İşletmenin konkordato ilan etmesi teslim yükümlülüğünü kaldırır",
+			"Ücretsiz tahsisat yalnızca kura ile dağıtılır"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 9 uncu maddesine göre tahsisat işlemleri 2886 sayılı Kanun'a tabi değildir; ücretsiz tahsisat tarihsel emisyon veya kıyaslama değerlerine göre yapılır, ulusal tahsisat planları Resmî Gazete'de yayımlanır. Tasfiye veya konkordato tahsisat teslim yükümlülüğüne engel değildir.",
+		"legalRef": {
+			"law": "7552 sayılı İklim Kanunu",
+			"lawId": "7552",
+			"article": "9",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7552.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7552 sayılı İklim Kanunu'nun mevzuat.gov.tr'deki güncel metninden (RG 9/7/2025) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7552",
+			"iklim-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
 	}
 ]

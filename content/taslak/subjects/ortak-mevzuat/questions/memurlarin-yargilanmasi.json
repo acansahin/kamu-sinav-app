@@ -971,5 +971,295 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4483-028",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/memurlarin-yargilanmasi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "4483 sayılı Kanun'a göre TBMM'de görevli memurlar hakkında soruşturma izni vermeye kim yetkilidir?",
+		"options": [
+			"TBMM Başkanı",
+			"Cumhurbaşkanlığı Genel Sekreteri",
+			"TBMM Genel Sekreteri",
+			"Ankara Valisi",
+			"Adalet Bakanı"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 3 üncü maddesinin (f) bendine göre TBMM'de görevli memurlar hakkında TBMM Genel Sekreteri, Genel Sekreter ve yardımcıları hakkında ise TBMM Başkanı soruşturma izni vermeye yetkilidir.",
+		"legalRef": {
+			"law": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+			"lawId": "4483",
+			"article": "3",
+			"clause": "f",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4483.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4483 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7547 sayılı Kanun değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4483",
+			"memurlarin-yargilanmasi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4483-029",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/memurlarin-yargilanmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4483 sayılı Kanun'a göre Cumhurbaşkanlığı Genel Sekreteri hakkında soruşturma izni vermeye kim yetkilidir?",
+		"options": [
+			"TBMM Başkanı",
+			"Cumhurbaşkanı",
+			"Yargıtay Cumhuriyet Başsavcısı",
+			"Adalet Bakanı",
+			"İçişleri Bakanı"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 3 üncü maddesinin (g) bendine göre Cumhurbaşkanlığında görevli memurlar hakkında Cumhurbaşkanlığı Genel Sekreteri, Genel Sekreter hakkında ise Cumhurbaşkanı izin vermeye yetkilidir.",
+		"legalRef": {
+			"law": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+			"lawId": "4483",
+			"article": "3",
+			"clause": "g",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4483.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4483 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7547 sayılı Kanun değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4483",
+			"memurlarin-yargilanmasi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4483-030",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/memurlarin-yargilanmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4483 sayılı Kanun'a göre ihbar veya şikâyette bulunan kişinin kimliği hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Ön inceleme raporunun ekinde yayımlanır",
+			"Yalnızca ihbar asılsız çıkarsa açıklanır",
+			"Resmî Gazete'de ilan edilir",
+			"Gizli tutulur",
+			"Hakkında inceleme yapılan memura bildirilir"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 4 üncü maddesine göre ihbar veya şikâyette bulunanların kimlikleri gizli tutulur.",
+		"legalRef": {
+			"law": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+			"lawId": "4483",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4483.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4483 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7547 sayılı Kanun değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4483",
+			"memurlarin-yargilanmasi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4483-031",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/memurlarin-yargilanmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Memur olmayan bir kişi, bir memurla birlikte o memurun görevi sebebiyle işlediği bir suça iştirak etmiştir. 4483 sayılı Kanun'a göre bu kişi nerede yargılanır?",
+		"options": [
+			"Yargıtay ceza dairesinde",
+			"Her durumda ayrı bir mahkemede",
+			"Memurla birlikte, memurun yargılandığı mahkemede",
+			"Yalnızca askerî mahkemede",
+			"Danıştayda"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 10 uncu maddesine göre memurlarla birlikte suç işleyen memur olmayan kişiler ile astlarla birlikte suç işleyen üstler aynı mahkemede yargılanır.",
+		"legalRef": {
+			"law": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+			"lawId": "4483",
+			"article": "10",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4483.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4483 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7547 sayılı Kanun değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4483",
+			"memurlarin-yargilanmasi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4483-032",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/memurlarin-yargilanmasi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "4483 sayılı Kanun'a göre kaymakamlar hakkındaki hazırlık soruşturmasını kim yapar?",
+		"options": [
+			"İlçe Cumhuriyet savcısı",
+			"İl Cumhuriyet başsavcısı veya başsavcıvekili",
+			"Yargıtay Cumhuriyet Başsavcısı",
+			"Vali",
+			"İçişleri Bakanlığı mülkiye müfettişi"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 12 nci maddesine göre hazırlık soruşturması genel hükümlere göre Cumhuriyet başsavcılığınca yapılır. Valiler, Cumhurbaşkanlığı ve TBMM Genel Sekreterleri ile bakan yardımcıları hakkında Yargıtay Cumhuriyet Başsavcısı veya Başsavcıvekili, kaymakamlar hakkında ise il Cumhuriyet başsavcısı veya başsavcıvekili soruşturma yapar.",
+		"legalRef": {
+			"law": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+			"lawId": "4483",
+			"article": "12",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4483.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4483 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7547 sayılı Kanun değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4483",
+			"memurlarin-yargilanmasi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4483-033",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/memurlarin-yargilanmasi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "4483 sayılı Kanun'a göre valilerin görevleri sebebiyle işledikleri suçlardan yargılanmasında görevli mahkeme hangisidir?",
+		"options": [
+			"Yargıtayın ilgili ceza dairesi",
+			"Danıştay İkinci Dairesi",
+			"Ankara asliye ceza mahkemesi",
+			"İl ağır ceza mahkemesi",
+			"Bölge adliye mahkemesi"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 13 üncü maddesine göre valiler, Cumhurbaşkanlığı ve TBMM Genel Sekreterleri ile bakan yardımcıları Yargıtayın ilgili ceza dairesinde, kaymakamlar ise il ağır ceza mahkemesinde yargılanır.",
+		"legalRef": {
+			"law": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+			"lawId": "4483",
+			"article": "13",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4483.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4483 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7547 sayılı Kanun değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4483",
+			"memurlarin-yargilanmasi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4483-034",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/memurlarin-yargilanmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4483 sayılı Kanun'a göre bir memuru mağdur etmek amacıyla uydurma suç isnadında bulunulduğu anlaşılırsa ne olur?",
+		"options": [
+			"Hiçbir işlem yapılmaz",
+			"Şikâyetçiye idari para cezası verilir",
+			"Dosya Danıştaya gönderilir",
+			"Yalnızca memurun şikâyeti üzerine disiplin işlemi yapılır",
+			"Cumhuriyet başsavcılığınca re'sen soruşturma yapılır"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 15 inci maddesine göre memuru mağdur etmek amacıyla ve uydurma suç isnadı hallerinde Cumhuriyet başsavcılığınca re'sen soruşturma yapılır; memurun tazminat davası açma hakkı saklıdır.",
+		"legalRef": {
+			"law": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+			"lawId": "4483",
+			"article": "15",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4483.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4483 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7547 sayılı Kanun değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4483",
+			"memurlarin-yargilanmasi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-4483-035",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/memurlarin-yargilanmasi",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "4483 sayılı Kanun'a göre soruşturma izni vermeye yetkili merciler hakkında aşağıdaki ifadelerden hangisi doğrudur?",
+		"options": [
+			"Yetkili mercilerin yokluğunda bu yetkiyi vekilleri bizzat kullanır",
+			"Vali yetkisini il müdürüne devredebilir",
+			"Yetkili merci bu yetkiyi astlarına devredebilir",
+			"Yetki her durumda Adalet Bakanlığına aittir",
+			"Yetkili merci, memurun soruşturma sırasındaki görev yerine göre belirlenir"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 3 üncü maddesine göre izin vermeye yetkili mercilerin yokluğunda bu yetkiyi vekilleri bizzat kullanır. Yetkili merci suç tarihindeki görev esas alınarak belirlenir.",
+		"legalRef": {
+			"law": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+			"lawId": "4483",
+			"article": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4483.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4483 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7547 sayılı Kanun değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4483",
+			"memurlarin-yargilanmasi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
 	}
 ]

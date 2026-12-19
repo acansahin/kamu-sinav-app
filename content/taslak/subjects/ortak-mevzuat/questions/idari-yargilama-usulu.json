@@ -1225,5 +1225,365 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-2577-035",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/idari-yargilama-usulu",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "2577 sayılı Kanun'a göre dava dilekçesi ve eklerinin örnekleri kaç adet verilir?",
+		"options": [
+			"Karşı taraf sayısının iki katı",
+			"Karşı taraf sayısı kadar",
+			"Mahkeme heyetindeki hâkim sayısı kadar",
+			"Yalnızca bir adet",
+			"Karşı taraf sayısından bir fazla"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 3 üncü maddesine göre dilekçeler ve ekli kâğıtların örnekleri karşı taraf sayısından bir fazla olarak verilir.",
+		"legalRef": {
+			"law": "2577 sayılı İdari Yargılama Usulü Kanunu",
+			"lawId": "2577",
+			"article": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2577.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2577 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7331 ve 7589 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2577",
+			"idari-yargilama"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-2577-036",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/idari-yargilama-usulu",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Yurt dışında bulunan bir kişi, 2577 sayılı Kanun'a göre idari dava dilekçesini nereye verebilir?",
+		"options": [
+			"Bulunduğu ülkenin mahkemelerine",
+			"Bulunduğu ülkedeki herhangi bir Türk şirketine",
+			"Dışişleri Bakanlığına e-posta ile",
+			"Türk konsolosluklarına",
+			"Yalnızca Danıştaya bizzat"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 4 üncü maddesine göre dava dilekçeleri Danıştay ve mahkeme başkanlıklarına, idare veya vergi mahkemesi bulunmayan yerlerde asliye hukuk hâkimliklerine, yurt dışında ise Türk konsolosluklarına verilebilir.",
+		"legalRef": {
+			"law": "2577 sayılı İdari Yargılama Usulü Kanunu",
+			"lawId": "2577",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2577.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2577 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7331 ve 7589 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2577",
+			"idari-yargilama"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-2577-037",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/idari-yargilama-usulu",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "2577 sayılı Kanun'a göre birden fazla kişinin tek dilekçeyle müşterek dava açabilmesi için hangi şartlar aranır?",
+		"options": [
+			"Davalı idarenin rıza göstermesi",
+			"Hak veya menfaatlerde iştirak bulunması ve davaya yol açan maddi olay veya hukuki sebebin aynı olması",
+			"Davacıların aynı ilde oturması",
+			"Davacıların aynı kurumda çalışması",
+			"Dava konusu tutarın aynı olması"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 5 inci maddesine göre hak veya menfaatlerinde iştirak bulunan birden fazla kişi, davaya yol açan maddi olay veya hukuki sebebin aynı olması halinde müşterek dilekçeyle dava açabilir.",
+		"legalRef": {
+			"law": "2577 sayılı İdari Yargılama Usulü Kanunu",
+			"lawId": "2577",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2577.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2577 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7331 ve 7589 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2577",
+			"idari-yargilama"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-2577-038",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/idari-yargilama-usulu",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Adli yargıda görev yönünden reddedilen bir uyuşmazlık için 2577 sayılı Kanun'a göre idari yargıda dava ne zamana kadar açılabilir?",
+		"options": [
+			"Herhangi bir süreye bağlı olmaksızın",
+			"Görevsizlik kararının verilmesinden itibaren altmış gün içinde",
+			"Görevsizlik kararının kesinleşmesini izleyen günden itibaren otuz gün içinde",
+			"Kararın tebliğinden itibaren on beş gün içinde",
+			"İşlem tarihinden itibaren bir yıl içinde"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 9 uncu maddesine göre adli yargıda görev yönünden reddedilen davalar, kararın kesinleşmesini izleyen günden itibaren otuz gün içinde görevli mahkemede açılabilir; görevsiz yere başvuru tarihi dava açma tarihi sayılır. İdari dava açma süresi dolmamışsa o süre içinde de açılabilir.",
+		"legalRef": {
+			"law": "2577 sayılı İdari Yargılama Usulü Kanunu",
+			"lawId": "2577",
+			"article": "9",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2577.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2577 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7331 ve 7589 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2577",
+			"idari-yargilama"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-2577-039",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/idari-yargilama-usulu",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "2577 sayılı Kanun'a göre Danıştayda yapılan duruşmalarla ilgili aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Taraflara yalnızca bir defa söz verilir",
+			"Duruşmalar her zaman gizli yapılır",
+			"Duruşmada savcının bulunması şarttır",
+			"Taraflar gelmezse dava düşer",
+			"Duruşmaya yalnızca avukatlar katılabilir"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 18 inci maddesine göre duruşmalar açık yapılır, genel ahlak veya kamu güvenliği gerektirirse gizli yapılabilir; taraflara ikişer defa söz verilir, taraflar gelmezse inceleme evrak üzerinde yapılır. Danıştaydaki duruşmalarda savcının bulunması şarttır.",
+		"legalRef": {
+			"law": "2577 sayılı İdari Yargılama Usulü Kanunu",
+			"lawId": "2577",
+			"article": "18",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2577.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2577 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7331 ve 7589 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2577",
+			"idari-yargilama"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-2577-040",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/idari-yargilama-usulu",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "2577 sayılı Kanun'a göre Devletin güvenliği veya yüksek menfaatleri gerekçesiyle mahkemeye bilgi verilmemesi halinde aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Verilmeyen bilgi ve belgeye dayanan savunmaya göre karar verilemez",
+			"Dava süresiz olarak bekletilir",
+			"Mahkeme bilgi verilmediği için davayı reddeder",
+			"Bilgi vermeyen bakan hakkında soruşturma açılır",
+			"Davacı aynı bilgiyi kendisi sunmak zorundadır"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 20 nci maddesine göre Devletin güvenliği veya yüksek menfaatleri söz konusu olduğunda Cumhurbaşkanı, Cumhurbaşkanı yardımcısı veya ilgili bakan gerekçe göstererek bilgi vermeyebilir. Ancak verilmeyen bu bilgi ve belgelere dayanan savunmaya göre karar verilemez.",
+		"legalRef": {
+			"law": "2577 sayılı İdari Yargılama Usulü Kanunu",
+			"lawId": "2577",
+			"article": "20",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2577.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2577 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7331 ve 7589 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2577",
+			"idari-yargilama"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-2577-041",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/idari-yargilama-usulu",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "2577 sayılı Kanun'a göre MEB ve ÖSYM'nin merkezi sınavlarına ilişkin uyuşmazlıklarda dava açma süresi ne kadardır?",
+		"options": [
+			"On beş gün",
+			"On gün",
+			"Beş gün",
+			"Altmış gün",
+			"Otuz gün"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 20/B maddesine göre Millî Eğitim Bakanlığı ve ÖSYM tarafından yapılan merkezi sınavlara ilişkin uyuşmazlıklarda dava açma süresi on gündür; savunma süresi üç gün, karar süresi on beş gün, temyiz süresi beş gündür.",
+		"legalRef": {
+			"law": "2577 sayılı İdari Yargılama Usulü Kanunu",
+			"lawId": "2577",
+			"article": "20/B",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2577.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2577 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7331 ve 7589 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2577",
+			"idari-yargilama"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-2577-042",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/idari-yargilama-usulu",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "2577 sayılı Kanun'a göre davacının bildirdiği adrese tebligat yapılamaması halinde aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Davalı idareye davacının adresini bulma görevi verilir",
+			"Tebligat ilanen yapılarak yargılamaya devam edilir",
+			"Dava hemen reddedilir",
+			"Dosya işlemden kaldırılır, bir yıl içinde yeni adresle yenilenmezse dava açılmamış sayılır",
+			"Dosya Danıştaya gönderilir"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 26 ncı maddesine göre davacının adresine tebligat yapılamazsa dosya işlemden kaldırılır ve varsa yürütmenin durdurulması kararı kendiliğinden hükümsüz kalır. Dava bir yıl içinde yeni adres bildirilerek yenilenmezse açılmamış sayılır.",
+		"legalRef": {
+			"law": "2577 sayılı İdari Yargılama Usulü Kanunu",
+			"lawId": "2577",
+			"article": "26",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2577.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2577 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7331 ve 7589 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2577",
+			"idari-yargilama"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-2577-043",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/idari-yargilama-usulu",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "2577 sayılı Kanun'a göre bir idare mahkemesi kararına karşı istinaf veya temyiz yoluna başvurulması kararın yerine getirilmesini etkiler mi?",
+		"options": [
+			"Başvuru süresi boyunca karar askıya alınır",
+			"Evet; karar kesinleşinceye kadar uygulanamaz",
+			"Yalnızca idare başvurursa durdurur",
+			"Yalnızca vergi davalarında durdurur",
+			"Hayır; başvuru kararın yürütülmesini durdurmaz"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 52 nci maddesine göre temyiz veya istinaf yoluna başvurulması kararın yürütülmesini durdurmaz; teminat karşılığında yürütmenin durdurulması istenebilir. Kararın bozulması ise yürütmeyi kendiliğinden durdurur.",
+		"legalRef": {
+			"law": "2577 sayılı İdari Yargılama Usulü Kanunu",
+			"lawId": "2577",
+			"article": "52",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2577.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2577 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7331 ve 7589 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2577",
+			"idari-yargilama"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-2577-044",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/idari-yargilama-usulu",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "2577 sayılı Kanun'a göre temyiz dilekçesine cevap veren karşı taraf hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Cevap dilekçesiyle kendisi de kararı temyiz edebilir",
+			"Cevabı yalnızca Danıştay Başsavcılığı aracılığıyla verebilir",
+			"Cevap süresi on gündür",
+			"Cevap dilekçesinde yeni talepte bulunamaz ve temyiz edemez",
+			"Cevap verme zorunludur, vermezse temyiz kabul edilir"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 48 inci maddesine göre temyiz dilekçesi karşı tarafa tebliğ edilir; karşı taraf tebliğden itibaren otuz gün içinde cevap verebilir ve cevap dilekçesinde kararı temyiz edebilir (katılma yoluyla temyiz).",
+		"legalRef": {
+			"law": "2577 sayılı İdari Yargılama Usulü Kanunu",
+			"lawId": "2577",
+			"article": "48",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2577.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2577 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7331 ve 7589 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2577",
+			"idari-yargilama"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
 	}
 ]

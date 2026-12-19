@@ -1228,5 +1228,365 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-2872-035",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/cevre-kanunu",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "2872 sayılı Çevre Kanunu'nun kirletme yasağına göre aşağıdakilerden hangisi yasaktır?",
+		"options": [
+			"Atık yönetim planı hazırlamak",
+			"Atıkları lisanslı bir tesiste geri kazanmak",
+			"Arıtılmış atıksuyu standartlara uygun olarak deşarj etmek",
+			"Atık ve artıkları ilgili standartlara aykırı biçimde alıcı ortama vermek",
+			"Ambalaj atıklarını ayrı toplamak"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 8 inci maddesine göre her türlü atık ve artığı, ilgili yönetmeliklerde belirlenen standartlara ve yöntemlere aykırı olarak doğrudan veya dolaylı biçimde alıcı ortama vermek, depolamak ve taşımak yasaktır. Kirlenme ihtimali varsa önlemek, kirlenme olmuşsa durdurmak ve gidermek kirletenin yükümlülüğüdür.",
+		"legalRef": {
+			"law": "2872 sayılı Çevre Kanunu",
+			"lawId": "2872",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2872.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2872 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7552, 7554, 7576 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2872",
+			"cevre-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-2872-036",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/cevre-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "2872 sayılı Kanun'a göre arıtma veya bertaraf yükümlülüğünü yerine getireceğini göstermeyen bir işletme hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"İşletme ruhsatı vali onayıyla verilir",
+			"Yapı ruhsatı alır ama vergi indiriminden yararlanamaz",
+			"Yalnızca uyarılır",
+			"Bir yıl süreyle faaliyetine izin verilir",
+			"Yapı ruhsatı alamaz"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 11 inci maddesine göre arıtma ve bertaraf yükümlülüğünü yerine getireceğini göstermeyenler yapı ruhsatı alamaz; yükümlülüğü yerine getirmeyenlere yapı kullanma izni ve işletme ruhsatı verilmez, verilmişse iptal edilir.",
+		"legalRef": {
+			"law": "2872 sayılı Çevre Kanunu",
+			"lawId": "2872",
+			"article": "11",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2872.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2872 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7552, 7554, 7576 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2872",
+			"cevre-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-2872-037",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/cevre-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "2872 sayılı Kanun'a göre atıksu altyapı hizmetleri karşılığında alınan ücretler hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Yarısı Bakanlığa gönderilir",
+			"Başka bir hizmette kullanılamaz",
+			"Tamamı genel bütçeye gelir kaydedilir",
+			"İl özel idaresine devredilir",
+			"Belediye bütçesinin genel giderlerine aktarılabilir"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 11 inci maddesine göre atıksu altyapı tesislerinin yapımı ve işletilmesi için alınan atıksu ücretleri başka bir hizmette kullanılamaz.",
+		"legalRef": {
+			"law": "2872 sayılı Çevre Kanunu",
+			"lawId": "2872",
+			"article": "11",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2872.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2872 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7552, 7554, 7576 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2872",
+			"cevre-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-2872-038",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/cevre-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "2872 sayılı Kanun'a göre tehlikeli kimyasallar ve atıklarla ilgili faaliyette bulunanların sorumluluğu hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Sorumluluk taşıyıcıya aittir, sigorta gerekmez",
+			"Zararı devlet üstlenir",
+			"Yalnızca kusurlu olan sorumludur, sigorta isteğe bağlıdır",
+			"Sorumluluk yalnızca üreticiye aittir",
+			"Müteselsilen sorumludurlar ve mali sorumluluk sigortası yaptırmak zorundadırlar"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 13 üncü maddesine göre tehlikeli kimyasalların ve atıkların üretimi, taşınması, depolanması ve bertarafı gibi faaliyetlerde bulunanlar doğacak zararlardan müteselsilen sorumludur ve mali sorumluluk sigortası yaptırmak zorundadır. Sigortası olmayanlara bu faaliyetler için izin verilmez.",
+		"legalRef": {
+			"law": "2872 sayılı Çevre Kanunu",
+			"lawId": "2872",
+			"article": "13",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2872.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2872 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7552, 7554, 7576 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2872",
+			"cevre-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-2872-039",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/cevre-kanunu",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "2872 sayılı Kanun'a göre gürültü ve titreşim konusunda aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Yönetmelikle belirlenen standartların üzerinde gürültü ve titreşim oluşturmak yasaktır",
+			"Gürültü konusunda yalnızca belediye meclisi karar alabilir",
+			"Gürültü yalnızca gece saatlerinde sınırlandırılmıştır",
+			"Titreşim Kanun kapsamı dışındadır",
+			"Sanayi bölgelerinde gürültü sınırı yoktur"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 14 üncü maddesine göre yönetmeliklerle belirlenen standartlar üzerinde gürültü ve titreşim oluşturmak yasaktır; faaliyet sahipleri gürültü ve titreşimin olumsuz etkilerini önlemek için gerekli tedbirleri almakla yükümlüdür.",
+		"legalRef": {
+			"law": "2872 sayılı Çevre Kanunu",
+			"lawId": "2872",
+			"article": "14",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2872.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2872 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7552, 7554, 7576 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2872",
+			"cevre-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-2872-040",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/cevre-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "2872 sayılı Kanun'a göre verilen idari para cezalarının diğer kanunlardaki cezalarla ilişkisi nasıldır?",
+		"options": [
+			"Bu Kanun'daki idari cezalar diğer kanunlardaki cezaların uygulanmasına engel değildir",
+			"Önce Türk Ceza Kanunu cezası beklenir",
+			"Yalnızca en ağır ceza uygulanır",
+			"Cezalar birbirinden mahsup edilir",
+			"Diğer kanunlardaki cezalar uygulanmaz"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 27 nci maddesine göre bu Kanun'da yazılı idari cezalar, diğer kanunlarda yer alan cezaların uygulanmasına engel teşkil etmez.",
+		"legalRef": {
+			"law": "2872 sayılı Çevre Kanunu",
+			"lawId": "2872",
+			"article": "27",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2872.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2872 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7552, 7554, 7576 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2872",
+			"cevre-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-2872-041",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/cevre-kanunu",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "2872 sayılı Kanun'a göre motorlu taşıt sahiplerinin egzoz emisyonu konusundaki yükümlülüğü nedir?",
+		"options": [
+			"Belediyeye emisyon beyannamesi vermek",
+			"Her yıl araç değiştirmek",
+			"Yalnızca dizel araçlar için filtre taktırmak",
+			"Egzoz emisyon ölçümü yaptırmak",
+			"Aracı yılda bir kez Bakanlığa göstermek"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un ek 4 üncü maddesine göre motorlu kara taşıtı sahipleri egzoz emisyon ölçümü yaptırmakla yükümlüdür; üreticiler de taşıtların emisyon standartlarını sağlamasından sorumludur.",
+		"legalRef": {
+			"law": "2872 sayılı Çevre Kanunu",
+			"lawId": "2872",
+			"article": "Ek-4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2872.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2872 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7552, 7554, 7576 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2872",
+			"cevre-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-2872-042",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/cevre-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "2872 sayılı Kanun'a göre Bakanlığın kurum ve kuruluşlardan istediği veri ve bilgiler hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Ücret karşılığında verilir",
+			"Altı ay içinde verilmesi yeterlidir",
+			"Bedelsiz olarak ve talep edilen sürede verilir",
+			"Yalnızca mahkeme kararıyla istenebilir",
+			"Yalnızca kamu kurumlarından istenebilir"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un ek 7 nci maddesine göre Bakanlık görevleriyle ilgili veri ve bilgileri kurum ve kuruluşlardan isteyebilir; istenen veri ve bilgiler bedelsiz olarak ve talep edilen süre içinde verilir.",
+		"legalRef": {
+			"law": "2872 sayılı Çevre Kanunu",
+			"lawId": "2872",
+			"article": "Ek-7",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2872.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2872 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7552, 7554, 7576 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2872",
+			"cevre-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-2872-043",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/cevre-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "2872 sayılı Kanun'daki geri kazanım katılım payı hakkında aşağıdakilerden hangisi YANLIŞTIR?",
+		"options": [
+			"Pay genel bütçeye gelir kaydedilir",
+			"Payı depozito uygulayanlar da ödemek zorundadır",
+			"Poşetler için pay satış noktalarından alınır",
+			"Cumhurbaşkanı payı iki katına kadar artırabilir veya yarısına kadar indirebilir",
+			"Pay her yıl yeniden değerleme oranında artar"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un ek 11 inci maddesine göre geri kazanım katılım payı ekli listedeki ürünler için alınır; poşetlerde satış noktalarından, diğer ürünlerde piyasaya süren veya ithalatçıdan tahsil edilir, yeniden değerleme oranında artar ve genel bütçeye gelir kaydedilir. Cumhurbaşkanı tutarları iki katına kadar artırabilir veya yarısına kadar indirebilir. Depozito uygulayanlar bu paydan muaftır.",
+		"legalRef": {
+			"law": "2872 sayılı Çevre Kanunu",
+			"lawId": "2872",
+			"article": "Ek-11",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2872.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2872 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7552, 7554, 7576 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2872",
+			"cevre-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-2872-044",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/cevre-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "Toplu ısıtma sistemi bulunan bir apartmanda 2872 sayılı Kanun'a aykırı ısınma nedeniyle verilecek idari para cezasından kim sorumludur?",
+		"options": [
+			"Kaloriferci",
+			"Binanın müteahhidi",
+			"Yönetici",
+			"Belediye",
+			"Her bir daire sahibi ayrı ayrı"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 20 nci maddesine göre konutlarda ısınmaya ilişkin aykırılıklarda toplu ısıtma sistemlerinde yönetici, ferdi ısıtma sistemlerinde ise kullanan sorumludur.",
+		"legalRef": {
+			"law": "2872 sayılı Çevre Kanunu",
+			"lawId": "2872",
+			"article": "20",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2872.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2872 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7552, 7554, 7576 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2872",
+			"cevre-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
 	}
 ]
