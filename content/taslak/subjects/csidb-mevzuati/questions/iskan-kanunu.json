@@ -1091,5 +1091,365 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-031",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "5543 sayılı Kanun'a göre münferit göçmen olarak gelmek isteyen kişi hangi yolla başvurur?",
+		"options": [
+			"Yalnızca sınır kapısında sözlü beyanla",
+			"Yalnızca İçişleri Bakanlığına e-posta göndererek",
+			"Yalnızca ÇŞİDB'ye dilekçe vererek",
+			"Bir turizm acentesi aracılığıyla",
+			"Türkiye'deki birinci veya ikinci derece yakınının referansıyla ya da konsolosluğa bizzat başvurarak"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 5 inci maddesine göre münferit göçmen olarak gelmek isteyenler Türkiye'deki birinci veya ikinci derece yakınlarının referansıyla ya da Türk konsolosluklarına bizzat başvurarak müracaat eder; başvurular Dışişleri ve İçişleri bakanlıklarınca incelenir.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-032",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "5543 sayılı Kanun'a göre toplu göçmen kabulü hangi esaslara göre yapılır?",
+		"options": [
+			"Yalnızca TBMM kararına göre",
+			"Bakanlık genelgesine göre",
+			"Uluslararası anlaşmalar ve Cumhurbaşkanı kararına göre",
+			"Valilik kararına göre",
+			"Mahalli İskân Komisyonu kararına göre"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 6 ncı maddesine göre toplu göçmen kabulü, iki ülke arasındaki anlaşmalar ve Cumhurbaşkanı kararı doğrultusunda yapılır.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-033",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "5543 sayılı Kanun'a göre kabul merkezlerinde misafir edilen göçmenlerin bakım, beslenme ve barınma ihtiyaçları nasıl karşılanır?",
+		"options": [
+			"Göçmenlerin kendi imkânlarıyla",
+			"Yalnızca uluslararası kuruluşların bağışlarıyla",
+			"Belediyelerce ücret karşılığında",
+			"Borçlandırma yoluyla ÇŞİDB'ce",
+			"Kızılay'ın yardımıyla İçişleri Bakanlığınca karşılıksız olarak"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 8 inci maddesine göre kabul merkezlerinde misafir edilen göçmenlerin bakım, beslenme ve barınma ihtiyaçları Kızılay'ın yardımıyla İçişleri Bakanlığınca karşılıksız olarak karşılanır.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-034",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "5543 sayılı Kanun'a göre göçmenlerin Türk vatandaşlığına alınması hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Göçmen Belgesinin süresi dolunca kendiliğinden vatandaş olur",
+			"Mahalli İskân Komisyonu kararıyla yapılır",
+			"Valilik kararıyla yapılır; küçükler vatandaşlığa alınamaz",
+			"Cumhurbaşkanı kararıyla yapılır; kimsesiz küçükler yaşlarına bakılmaksızın vatandaşlığa alınabilir",
+			"Göçmen kendiliğinden vatandaş olur"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 8 inci maddesine göre göçmenlerin Türk vatandaşlığına alınması Cumhurbaşkanı kararıyla yapılır; kimsesiz küçükler yaşlarına bakılmaksızın vatandaşlığa alınabilir.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-035",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "5543 sayılı Kanun'a göre arazi devrinden sonra işletme ve donatım kredisini hangi süre içinde istemeyen hak sahibine bu kredi kullandırılmaz?",
+		"options": [
+			"İki yıl",
+			"Beş yıl",
+			"Bir yıl",
+			"Altı ay",
+			"Üç yıl"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 9 uncu maddesine göre arazi devrinden sonra iki yıl içinde işletme ve donatım kredisini istemeyenlere bu krediler kullandırılmaz.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "9",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-036",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "5543 sayılı Kanun'a göre iskân edilecek ailelerin yeni yerleşim yerlerine nakli nasıl karşılanır?",
+		"options": [
+			"Borçlandırma yoluyla",
+			"Ailelerin kendi imkânlarıyla",
+			"Devletçe karşılıksız olarak",
+			"Belediyelerce yarı yarıya",
+			"İskân kredisinden mahsup edilerek"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 9 uncu maddesine göre iskân edilecek ailelerin nakil giderleri Devletçe karşılıksız olarak karşılanır.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "9",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-037",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "5543 sayılı Kanun'a göre aşağıdakilerden hangisi hak sahiplerine borçlandırılmadan, karşılıksız olarak yapılır?",
+		"options": [
+			"Arazi tahsisi",
+			"İskân yerlerinin altyapı hizmetleri",
+			"Konut yapımı",
+			"Arsa satışı",
+			"İşletme kredisi"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 30 uncu maddesine göre karşılıksız yardımlar, altyapı hizmetleri, sosyal ve kültürel tesisler, imar planları ve tip projeler borçlandırma yapılmaksızın karşılanır.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "30",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-038",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "5543 sayılı Kanun'a göre göçmenlerin beraberinde getirdikleri kullanılmış ev eşyası ve meslek araçları hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Hiçbir muafiyet tanınmaz",
+			"Yalnızca Hazineye satılabilir",
+			"Yalnızca yarı oranda vergilendirilir",
+			"Bir defaya mahsus gümrük vergisi ve damga vergisi gibi vergilerden muaftır",
+			"Her yıl vergiden muaftır"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 34 üncü maddesine göre göçmenlerin kullanılmış zati eşyası, meslek araç ve gereçleri ile ev eşyası bir defaya mahsus olmak üzere gümrük vergisi ve damga vergisi gibi vergi ve harçlardan muaftır.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "34",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-039",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "5543 sayılı Kanun'a göre iskân işlerinde zaruri hâllerde Türk Silahlı Kuvvetleri personeli hangi şartla görevlendirilebilir?",
+		"options": [
+			"Genelkurmay Başkanlığının izniyle",
+			"Bakanlık genelgesiyle",
+			"Mahalli İskân Komisyonu kararıyla",
+			"Kaymakamın yazılı emriyle",
+			"Valinin talimatıyla"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 23 üncü maddesine göre iskân işleri Bakanlığın mahalli teşkilatınca yürütülür; vali ve kaymakamlar yargı mensupları dışındaki personeli görevlendirebilir. Zaruri hallerde Genelkurmay Başkanlığının izniyle TSK personeli de görevlendirilebilir.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "23",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-5543-040",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iskan-kanunu",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "5543 sayılı İskân Kanunu ile hangi kanun yürürlükten kaldırılmıştır?",
+		"options": [
+			"775 sayılı Gecekondu Kanunu",
+			"2510 sayılı İskân Kanunu",
+			"3194 sayılı İmar Kanunu",
+			"2942 sayılı Kamulaştırma Kanunu",
+			"2644 sayılı Tapu Kanunu"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 48 inci maddesine göre 2510 sayılı İskân Kanunu yürürlükten kaldırılmıştır.",
+		"legalRef": {
+			"law": "5543 sayılı İskân Kanunu",
+			"lawId": "5543",
+			"article": "48",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5543.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5543 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7143, 7221 ve 7410 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5543",
+			"iskan-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
 	}
 ]

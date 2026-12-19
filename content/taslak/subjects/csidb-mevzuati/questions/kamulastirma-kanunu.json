@@ -1114,5 +1114,365 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-2942-032",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kamulastirma-kanunu",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "2942 sayılı Kanun'da 'taşınmazın bulunduğu yer' ifadesi neyi anlatır?",
+		"options": [
+			"Malikin nüfusa kayıtlı olduğu yeri",
+			"Taşınmazın tapuda kayıtlı olduğu il veya ilçeyi",
+			"Malikin ikamet ettiği yeri",
+			"İdarenin merkezinin bulunduğu yeri",
+			"Kamulaştırma kararının alındığı yeri"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 2 nci maddesine göre taşınmazın bulunduğu yer, taşınmazın tapuda kayıtlı olduğu il veya ilçedir.",
+		"legalRef": {
+			"law": "2942 sayılı Kamulaştırma Kanunu",
+			"lawId": "2942",
+			"article": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2942.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2942 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; AYM'ce iptal edilen ve yürürlüğü bekleyen hükümlerden soru yazılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2942",
+			"kamulastirma"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-2942-033",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kamulastirma-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "2942 sayılı Kanun'a göre taksitle ödenebilen kamulaştırma bedellerinde peşin ödenen kısım dışındaki tutar en fazla ne kadar sürede ödenir?",
+		"options": [
+			"Beş yılda, faiziyle birlikte eşit taksitlerle",
+			"Üç yılda, enflasyon farkıyla",
+			"Bir yılda, defaten",
+			"İki yılda, faizsiz",
+			"On yılda, faizsiz"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 3 üncü maddesine göre Cumhurbaşkanınca kabul edilen büyük projelerde Genel Bütçe Kanunu'ndaki miktar peşin ödenir; bu miktar bedelin altıda birinden az olamaz. Kalan kısım en fazla beş yılda, Devlet borçları için öngörülen en yüksek faiziyle eşit taksitlerle ödenir.",
+		"legalRef": {
+			"law": "2942 sayılı Kamulaştırma Kanunu",
+			"lawId": "2942",
+			"article": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2942.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2942 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; AYM'ce iptal edilen ve yürürlüğü bekleyen hükümlerden soru yazılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2942",
+			"kamulastirma"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-2942-034",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kamulastirma-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "2942 sayılı Kanun'a göre kamulaştırma işlemlerinde vergi dairesi taşınmazın beyan değerini idareye en geç ne kadar sürede bildirir?",
+		"options": [
+			"Üç ay",
+			"Yedi gün",
+			"Altı ay",
+			"Bir ay",
+			"On beş gün"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 7 nci maddesine göre idarenin isteği üzerine vergi dairesi kamulaştırılacak taşınmazın vergi beyan değerini en geç bir ay içinde bildirir.",
+		"legalRef": {
+			"law": "2942 sayılı Kamulaştırma Kanunu",
+			"lawId": "2942",
+			"article": "7",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2942.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2942 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; AYM'ce iptal edilen ve yürürlüğü bekleyen hükümlerden soru yazılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2942",
+			"kamulastirma"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-2942-035",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kamulastirma-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "2942 sayılı Kanun'a göre kadastrosu yapılmamış yerlerde kamulaştırılacak taşınmazların tespiti için bilirkişiler nasıl seçilir?",
+		"options": [
+			"Bilirkişileri malik seçer",
+			"İdare tek bir bilirkişiyi kendisi belirler",
+			"Mülki amirin isteğiyle iki asıl iki yedek bilirkişi seçilir ve sulh hukuk hâkimi önünde yemin eder",
+			"Bilirkişi seçilmez, muhtar tek başına tespit yapar",
+			"Bilirkişiler noterce atanır"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 9 uncu maddesine göre kadastrosu yapılmamış yerlerde mülki amirce sekiz gün içinde iki asıl iki yedek bilirkişi seçtirilir ve bunlar sulh hukuk hâkimi önünde yemin eder. Tespit muhtar, ihtiyar kurulundan iki üye ve bilirkişilerle birlikte yapılır.",
+		"legalRef": {
+			"law": "2942 sayılı Kamulaştırma Kanunu",
+			"lawId": "2942",
+			"article": "9",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2942.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2942 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; AYM'ce iptal edilen ve yürürlüğü bekleyen hükümlerden soru yazılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2942",
+			"kamulastirma"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-2942-036",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kamulastirma-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "2942 sayılı Kanun'a göre bedel tespiti davasında mahkemenin tespit ettiği bedeli yatırması için idareye ne kadar süre verilir?",
+		"options": [
+			"Altı ay",
+			"Otuz gün; uzatılamaz",
+			"Üç ay; iki defa uzatılabilir",
+			"On beş gün; bu süre bir defa uzatılabilir",
+			"Yedi gün; uzatılamaz"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 10 uncu maddesine göre hâkim adil ve hakkaniyete uygun bedeli tespit eder ve bedelin bankaya yatırılması için idareye on beş gün süre verir; bu süre bir defa uzatılabilir. Makbuzun ibrazıyla taşınmazın idare adına tesciline karar verilir.",
+		"legalRef": {
+			"law": "2942 sayılı Kamulaştırma Kanunu",
+			"lawId": "2942",
+			"article": "10",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2942.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2942 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; AYM'ce iptal edilen ve yürürlüğü bekleyen hükümlerden soru yazılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2942",
+			"kamulastirma"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-2942-037",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kamulastirma-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "2942 sayılı Kanun'a göre idarenin açtığı bedel tespiti ve tescil davasında ilk duruşma en geç ne zamana bırakılır?",
+		"options": [
+			"Malikin cevap vermesinden sonraki ilk adli yıla",
+			"Bilirkişi raporu gelinceye kadar",
+			"Başvuru tarihinden itibaren en geç altı ay sonrasına",
+			"Başvuru tarihinden itibaren en geç yedi gün sonrasına",
+			"Başvuru tarihinden itibaren en geç otuz gün sonrasına"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 10 uncu maddesine göre mahkeme, idarenin başvurusu üzerine başvuru tarihinden itibaren en geç otuz gün sonrasına duruşma günü belirler ve malike davetiye gönderir; ilk duruşmada tarafları anlaşmaya davet eder.",
+		"legalRef": {
+			"law": "2942 sayılı Kamulaştırma Kanunu",
+			"lawId": "2942",
+			"article": "10",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2942.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2942 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; AYM'ce iptal edilen ve yürürlüğü bekleyen hükümlerden soru yazılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2942",
+			"kamulastirma"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-2942-038",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kamulastirma-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "2942 sayılı Kanun'a göre tapusuz bir taşınmazın kamulaştırılmasında zilyetliğe dayanan bedel kime ödenir?",
+		"options": [
+			"Son ilandan itibaren otuz gün içinde Hazine veya üçüncü kişi itiraz etmezse zilyede",
+			"Doğrudan köy tüzel kişiliğine",
+			"Muhtarlığa",
+			"Her durumda Hazineye",
+			"Zilyede ancak on yıl sonra"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 19 uncu maddesine göre tapusuz taşınmazlarda önce kamu malı olup olmadığı araştırılır; zilyetlikle kazanma iddiası bilirkişilerle tutanağa bağlanıp ilan edilir. Son ilandan itibaren otuz gün içinde Hazine veya üçüncü kişi itiraz etmezse bedel zilyede ödenir; itiraz varsa bedel vadeli hesapta bekletilir.",
+		"legalRef": {
+			"law": "2942 sayılı Kamulaştırma Kanunu",
+			"lawId": "2942",
+			"article": "19",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2942.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2942 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; AYM'ce iptal edilen ve yürürlüğü bekleyen hükümlerden soru yazılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2942",
+			"kamulastirma"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-2942-039",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kamulastirma-kanunu",
+		"scope": "alan",
+		"difficulty": "uzman",
+		"stem": "2942 sayılı Kanun'a göre büyük projelerde kamu yararı kararı ilan edildikten sonra taşınmaz üzerinde yapılan tesis ve dikilen ağaçlar hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Malik bunları kaldırmazsa ceza ödenir",
+			"Her durumda bedele eklenir",
+			"Kararın muhtarlıkta on beş gün asılmasından sonra yapılanların bedeli dikkate alınmaz",
+			"Yalnızca ağaçların bedeli dikkate alınmaz",
+			"İlan yapılmaz, bedel her zaman ödenir"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 25 inci maddesine göre büyük projelerde kamu yararı kararı muhtarlıkta on beş gün süreyle asılır; bu ilandan sonra yapılan tesis ve dikilen ağaçların bedeli kamulaştırma bedeline eklenmez. Bu sınırlama ilanın bitiminden itibaren beş yıl sürer.",
+		"legalRef": {
+			"law": "2942 sayılı Kamulaştırma Kanunu",
+			"lawId": "2942",
+			"article": "25",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2942.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2942 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; AYM'ce iptal edilen ve yürürlüğü bekleyen hükümlerden soru yazılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2942",
+			"kamulastirma"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-2942-040",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kamulastirma-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "2942 sayılı Kanun'a göre kamulaştırma sürecindeki mahkeme harcırahı, bilirkişi ve muhtar ücretleri ile tapu harçları kim tarafından ödenir?",
+		"options": [
+			"Malik ile idare yarı yarıya",
+			"Malik",
+			"Bilirkişiyi seçen taraf",
+			"Hazine",
+			"İdare"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 29 uncu maddesine göre kamulaştırma işlemleri nedeniyle yapılan mahkeme harcırahı, bilirkişi ve muhtar ücretleri ile tapu harçları gibi giderler idarece ödenir.",
+		"legalRef": {
+			"law": "2942 sayılı Kamulaştırma Kanunu",
+			"lawId": "2942",
+			"article": "29",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2942.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2942 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; AYM'ce iptal edilen ve yürürlüğü bekleyen hükümlerden soru yazılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2942",
+			"kamulastirma"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-2942-041",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kamulastirma-kanunu",
+		"scope": "alan",
+		"difficulty": "uzman",
+		"stem": "2942 sayılı Kanun'un ek 1 inci maddesine göre imar planlarında kamu hizmetine ayrılan taşınmazlar hakkında idarenin yükümlülüğü nedir?",
+		"options": [
+			"Planı yirmi yıl korumak",
+			"Planın yürürlüğünden itibaren beş yıl içinde imar programı ve kamulaştırma veya plan değişikliği yapmak",
+			"On yıl içinde taşınmazı kiralamak",
+			"Bir yıl içinde malike tazminat ödemek",
+			"Malikin talebi olmadıkça hiçbir işlem yapmamak"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un ek 1 inci maddesine göre imar planlarında kamu hizmetine ayrılan taşınmazlar için planın yürürlüğe girdiği tarihten itibaren beş yıl içinde imar programı hazırlanması ve kamulaştırma ya da plan değişikliği yapılması gerekir.",
+		"legalRef": {
+			"law": "2942 sayılı Kamulaştırma Kanunu",
+			"lawId": "2942",
+			"article": "Ek 1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2942.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2942 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; AYM'ce iptal edilen ve yürürlüğü bekleyen hükümlerden soru yazılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2942",
+			"kamulastirma"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
 	}
 ]

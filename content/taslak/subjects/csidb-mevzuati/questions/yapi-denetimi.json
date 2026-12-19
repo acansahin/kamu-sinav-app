@@ -1042,5 +1042,365 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-4708-030",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/yapi-denetimi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "4708 sayılı Kanun'a göre aşağıdakilerden hangisi Kanun kapsamı dışındadır?",
+		"options": [
+			"Alışveriş merkezi",
+			"Beş katlı konut binası",
+			"Okul binası yapan özel şirketin projesi",
+			"Üç katlı ve 600 m² ofis binası",
+			"Güneş ve rüzgâr enerjisi santralleri"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 1 inci maddesine göre 3194 sayılı Kanun'un 26 ncı maddesindeki kamu yapıları, ruhsata tabi olmayan yapılar, bodrum hariç en çok iki katlı ve toplam 200 m²'yi geçmeyen müstakil yapılar, entegre olmayan tarım ve hayvancılık yapıları ile güneş ve rüzgâr enerjisi santralleri Kanun kapsamı dışındadır.",
+		"legalRef": {
+			"law": "4708 sayılı Yapı Denetimi Hakkında Kanun",
+			"lawId": "4708",
+			"article": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4708.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4708 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 değişiklikleri dâhil) yazılan AI taslağı; para cezası tutarları ve hizmet bedeli oranları sorulmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4708",
+			"yapi-denetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-4708-031",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/yapi-denetimi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "Nüfusu 5.000'in altındaki bir belediyede bodrum ve çatı arası hariç iki katlı ve toplam 450 m² konut yapılacaktır. 4708 sayılı Kanun'a göre bu yapı için ne söylenebilir?",
+		"options": [
+			"Yapı ruhsatı gerekmez",
+			"Kanun kapsamı dışındadır; fennî mesuliyet 3194 sayılı Kanun'a göre mimar ve mühendislerdedir",
+			"Yalnızca belediye fen işleri tarafından ücretsiz denetlenir",
+			"Yapı denetim kuruluşu tarafından denetlenmesi zorunludur",
+			"Bakanlık doğrudan denetler"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 1 inci maddesine göre köy yerleşik alanları, belediye ve mücavir alan dışındaki iskân dışı alanlar ve nüfusu 5.000'in altındaki belediyelerde bodrum ve çatı arası dışında en çok iki katlı, toplam 500 m²'yi geçmeyen konutlar Kanun kapsamı dışındadır. Bunlarda fennî mesuliyet 3194 sayılı Kanun'un 26 ve 28 inci maddelerine göre mimar ve mühendislere aittir.",
+		"legalRef": {
+			"law": "4708 sayılı Yapı Denetimi Hakkında Kanun",
+			"lawId": "4708",
+			"article": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4708.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4708 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 değişiklikleri dâhil) yazılan AI taslağı; para cezası tutarları ve hizmet bedeli oranları sorulmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4708",
+			"yapi-denetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-4708-032",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/yapi-denetimi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "4708 sayılı Kanun'a göre yapı denetim kuruluşunun taşıyıcı sistem dışındaki yapı kısımlarından doğan hasarlardaki sorumluluk süresi ne kadardır?",
+		"options": [
+			"On beş yıl",
+			"On yıl",
+			"Bir yıl",
+			"Yapı kullanma izninden itibaren iki yıl",
+			"Beş yıl"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 3 üncü maddesine göre sorumluluk süresi yapı kullanma izninden itibaren taşıyıcı sistemde on beş yıl, diğer kısımlarda iki yıldır.",
+		"legalRef": {
+			"law": "4708 sayılı Yapı Denetimi Hakkında Kanun",
+			"lawId": "4708",
+			"article": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4708.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4708 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 değişiklikleri dâhil) yazılan AI taslağı; para cezası tutarları ve hizmet bedeli oranları sorulmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4708",
+			"yapi-denetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-4708-033",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/yapi-denetimi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "4708 sayılı Kanun'a göre yapı denetim kuruluşu, sağlık ve güvenlik planına uyulmadığını tespit ederse durumu kime bildirir?",
+		"options": [
+			"Çalışma ve İş Kurumu il müdürlüğüne",
+			"Cumhuriyet başsavcılığına",
+			"Meslek odasına",
+			"Belediye zabıtasına",
+			"Valiliğe"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 2 nci maddesine göre yapı denetim kuruluşu iş sağlığı ve güvenliği yönünden sağlık ve güvenlik planına uyulup uyulmadığını kontrol eder; uyulmazsa durumu Çalışma ve İş Kurumu il müdürlüğüne bildirir.",
+		"legalRef": {
+			"law": "4708 sayılı Yapı Denetimi Hakkında Kanun",
+			"lawId": "4708",
+			"article": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4708.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4708 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 değişiklikleri dâhil) yazılan AI taslağı; para cezası tutarları ve hizmet bedeli oranları sorulmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4708",
+			"yapi-denetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-4708-034",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/yapi-denetimi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "4708 sayılı Kanun'a göre inşaat alanı 1.000 m²'ye kadar olan yapılarda yapı denetim hizmet bedeli yapı yaklaşık maliyetinin yüzde kaçıdır?",
+		"options": [
+			"Yüzde 1,5",
+			"Yüzde 1,75",
+			"Yüzde 3,5",
+			"Yüzde 1,25",
+			"Yüzde 5"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 5 inci maddesine göre hizmet bedeli 1.000 m²'ye kadar yapılarda yaklaşık maliyetin yüzde 1,75'i, 1.001-50.000 m² arasında yüzde 1,5'i, diğerlerinde yüzde 1,25'idir. Yapım süresi bir yılı aşarsa bedel her yıl için yüzde beş artırılır.",
+		"legalRef": {
+			"law": "4708 sayılı Yapı Denetimi Hakkında Kanun",
+			"lawId": "4708",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4708.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4708 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 değişiklikleri dâhil) yazılan AI taslağı; para cezası tutarları ve hizmet bedeli oranları sorulmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4708",
+			"yapi-denetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-4708-035",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/yapi-denetimi",
+		"scope": "alan",
+		"difficulty": "uzman",
+		"stem": "4708 sayılı Kanun'a göre emanet hesaba yatırılan yapı denetim hizmet bedelinden kesintiler hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Tamamı yapı denetim kuruluşuna ödenir",
+			"Yüzde beşi meslek odasına aktarılır",
+			"Yüzde üçü ruhsatı veren idareye, yüzde üçü Bakanlık döner sermayesine aktarılır",
+			"Yarısı belediyeye verilir",
+			"Yüzde onu genel bütçeye gelir kaydedilir"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 5 inci maddesine göre hizmet bedeli il muhasebe birimlerinde açılan emanet hesaba yatırılır; bedelin yüzde üçü yapı ruhsatını veren idareye, yüzde üçü Bakanlık döner sermaye işletmesine aktarılır.",
+		"legalRef": {
+			"law": "4708 sayılı Yapı Denetimi Hakkında Kanun",
+			"lawId": "4708",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4708.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4708 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 değişiklikleri dâhil) yazılan AI taslağı; para cezası tutarları ve hizmet bedeli oranları sorulmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4708",
+			"yapi-denetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-4708-036",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/yapi-denetimi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "4708 sayılı Kanun'a göre yapı denetim kuruluşlarına uygulanacak idari para cezalarını kim verir?",
+		"options": [
+			"Vali yardımcısı",
+			"Belediye encümeni",
+			"Merkez Yapı Denetim Komisyonu başkanı",
+			"Cumhuriyet başsavcılığı",
+			"İl Yapı Denetim Komisyonunun teklifi üzerine il müdürlüğü"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 8 inci maddesine göre bu Kanun'daki idari para cezaları İl Yapı Denetim Komisyonunun teklifi üzerine il müdürlüğünce verilir ve tebliğden itibaren bir ay içinde ödenir; cezaya karşı on beş gün içinde idare mahkemesine itiraz edilebilir.",
+		"legalRef": {
+			"law": "4708 sayılı Yapı Denetimi Hakkında Kanun",
+			"lawId": "4708",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4708.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4708 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 değişiklikleri dâhil) yazılan AI taslağı; para cezası tutarları ve hizmet bedeli oranları sorulmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4708",
+			"yapi-denetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-4708-037",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/yapi-denetimi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "4708 sayılı Kanun'a göre projeye ve statik hesaplara aykırılığa göz yuman yapı denetim kuruluşuna hangi müeyyide uygulanır?",
+		"options": [
+			"Sözleşme bedelinin yüzde biri idari para cezası",
+			"Yalnızca uyarı",
+			"İl Yapı Denetim Komisyonunun teklifiyle Bakanlıkça bir yıl süreyle yeni iş almaktan men",
+			"Süresiz faaliyetten men",
+			"Ortaklara hapis cezası"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 8 inci maddesine göre projeye ve statik hesaplara aykırılık ile ticari faaliyet yasağının ihlali gibi fiillerde İl Komisyonunun teklifiyle Bakanlıkça bir yıl süreyle yeni iş almaktan men müeyyidesi uygulanır.",
+		"legalRef": {
+			"law": "4708 sayılı Yapı Denetimi Hakkında Kanun",
+			"lawId": "4708",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4708.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4708 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 değişiklikleri dâhil) yazılan AI taslağı; para cezası tutarları ve hizmet bedeli oranları sorulmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4708",
+			"yapi-denetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-4708-038",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/yapi-denetimi",
+		"scope": "alan",
+		"difficulty": "uzman",
+		"stem": "4708 sayılı Kanun'a göre hangi durumda yapı denetim kuruluşunun izin belgesi iptal edilir?",
+		"options": [
+			"Son on yılda üçüncü kez yeni iş almaktan men cezası alması",
+			"Ortak sayısının değişmesi",
+			"Denetçilerinden birinin istifa etmesi",
+			"Bir yıl içinde iki idari para cezası alması",
+			"Bir yapının iskânının gecikmesi"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 8 inci maddesine göre son on yılda üçüncü defa yeni iş almaktan men cezası alan veya denetlediği yapının taşıyıcı sisteminde on beş yıl içinde onarılamaz hasara sebep olan kuruluşun izin belgesi Merkez Komisyonun teklifiyle iptal edilir ve teminatı irat kaydedilir.",
+		"legalRef": {
+			"law": "4708 sayılı Yapı Denetimi Hakkında Kanun",
+			"lawId": "4708",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4708.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4708 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 değişiklikleri dâhil) yazılan AI taslağı; para cezası tutarları ve hizmet bedeli oranları sorulmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4708",
+			"yapi-denetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "csb-4708-039",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/yapi-denetimi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "4708 sayılı Kanun'a göre yeni iş almaktan men veya izin belgesi iptalini gerektiren fiillerde görevini kötüye kullanan denetçiye hangi ceza verilir?",
+		"options": [
+			"Yalnızca idari para cezası",
+			"Meslekten süresiz men",
+			"Bir yıldan beş yıla kadar hapis",
+			"Altı aydan üç yıla kadar hapis",
+			"Üç aydan bir yıla kadar hapis"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 9 uncu maddesine göre yeni iş almaktan men veya izin belgesi iptalini gerektiren fiillerde görevini kötüye kullanan ortak, yönetici, denetçi, müteahhit, şantiye şefi, proje müellifi ve laboratuvar görevlileri altı aydan üç yıla kadar hapis cezasıyla cezalandırılır.",
+		"legalRef": {
+			"law": "4708 sayılı Yapı Denetimi Hakkında Kanun",
+			"lawId": "4708",
+			"article": "9",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4708.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4708 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 değişiklikleri dâhil) yazılan AI taslağı; para cezası tutarları ve hizmet bedeli oranları sorulmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4708",
+			"yapi-denetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
 	}
 ]
