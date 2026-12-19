@@ -2,7 +2,7 @@
 	"id": "csidb-mevzuati",
 	"name": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Mevzuatı",
 	"shortName": "ÇŞİDB Mevzuatı",
-	"description": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı görevde yükselme sınavına özgü konular: 1 sayılı Cumhurbaşkanlığı Kararnamesinin Bakanlığın teşkilatını ve görevlerini düzenleyen 97-126 ncı maddeleri, 2872 sayılı Çevre Kanunu, 7552 sayılı İklim Kanunu, 3194 sayılı İmar Kanunu ve 5393 sayılı Belediye Kanunu; Şube Müdürü (Teknik) alanından 3621 sayılı Kıyı Kanunu, 4708 sayılı Yapı Denetimi Hakkında Kanun ve 2942 sayılı Kamulaştırma Kanunu.",
+	"description": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı görevde yükselme sınavına özgü konular: 1 sayılı Cumhurbaşkanlığı Kararnamesinin Bakanlığın teşkilatını ve görevlerini düzenleyen 97-126 ncı maddeleri, 2872 sayılı Çevre Kanunu, 7552 sayılı İklim Kanunu, 3194 sayılı İmar Kanunu ve 5393 sayılı Belediye Kanunu; Şube Müdürü (Teknik) alanından 3621 sayılı Kıyı Kanunu, 4708 sayılı Yapı Denetimi Hakkında Kanun, 2942 sayılı Kamulaştırma Kanunu, 5543 sayılı İskân Kanunu, 775 sayılı Gecekondu Kanunu ve Sıfır Atık Yönetmeliği.",
 	"scope": "alan",
 	"basis": "mevzuat",
 	"order": 14,
@@ -63,6 +63,27 @@
 			"name": "Kamulaştırma Kanunu (2942)",
 			"order": 8,
 			"estimatedMinutes": 14
+		},
+		{
+			"id": "csidb-mevzuati/iskan-kanunu",
+			"slug": "iskan-kanunu",
+			"name": "İskân Kanunu (5543)",
+			"order": 9,
+			"estimatedMinutes": 10
+		},
+		{
+			"id": "csidb-mevzuati/gecekondu-kanunu",
+			"slug": "gecekondu-kanunu",
+			"name": "Gecekondu Kanunu (775)",
+			"order": 10,
+			"estimatedMinutes": 10
+		},
+		{
+			"id": "csidb-mevzuati/sifir-atik-yonetmeligi",
+			"slug": "sifir-atik-yonetmeligi",
+			"name": "Sıfır Atık Yönetmeliği",
+			"order": 11,
+			"estimatedMinutes": 10
 		}
 	]
 }
