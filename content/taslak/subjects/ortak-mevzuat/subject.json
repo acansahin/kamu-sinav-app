@@ -2,7 +2,7 @@
 	"id": "ortak-mevzuat",
 	"name": "Ortak Kamu Mevzuatı",
 	"shortName": "Ortak Mevzuat",
-	"description": "Görevde yükselme ve unvan değişikliği sınavlarında birçok kurumda ortak sorulan mevzuat: 6698 sayılı Kişisel Verilerin Korunması Kanunu, 6245 sayılı Harcırah Kanunu, hastalık raporları ve refakat izni yönetmeliği, 6331 sayılı İş Sağlığı ve Güvenliği Kanunu, 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu ve 4734 sayılı Kamu İhale Kanunu.",
+	"description": "Görevde yükselme ve unvan değişikliği sınavlarında birçok kurumda ortak sorulan mevzuat: 6698 sayılı Kişisel Verilerin Korunması Kanunu, 6245 sayılı Harcırah Kanunu, hastalık raporları ve refakat izni yönetmeliği, 6331 sayılı İş Sağlığı ve Güvenliği Kanunu, 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu, 4734 sayılı Kamu İhale Kanunu, 4735 sayılı Kamu İhale Sözleşmeleri Kanunu, 4483 sayılı Memurların Yargılanması Kanunu ve 2577 sayılı İdari Yargılama Usulü Kanunu.",
 	"scope": "ortak",
 	"basis": "mevzuat",
 	"order": 13,
@@ -49,6 +49,27 @@
 			"name": "Kamu İhale Kanunu (4734)",
 			"order": 6,
 			"estimatedMinutes": 15
+		},
+		{
+			"id": "ortak-mevzuat/memurlarin-yargilanmasi",
+			"slug": "memurlarin-yargilanmasi",
+			"name": "Memurların Yargılanması (4483)",
+			"order": 7,
+			"estimatedMinutes": 10
+		},
+		{
+			"id": "ortak-mevzuat/idari-yargilama-usulu",
+			"slug": "idari-yargilama-usulu",
+			"name": "İdari Yargılama Usulü (2577)",
+			"order": 8,
+			"estimatedMinutes": 15
+		},
+		{
+			"id": "ortak-mevzuat/kamu-ihale-sozlesmeleri",
+			"slug": "kamu-ihale-sozlesmeleri",
+			"name": "Kamu İhale Sözleşmeleri (4735)",
+			"order": 9,
+			"estimatedMinutes": 12
 		}
 	]
 }
