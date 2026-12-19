@@ -1,0 +1,12 @@
+# Taslak içerik
+
+Bu klasör `npm run content:build` tarafından okunmaz; buradaki dersler uygulamaya girmez.
+
+Yapı `content/subjects/` ile aynıdır. Sorular `source.kind: "ai-draft"` ve
+`status: "review"` durumundadır. Bir ders yayına hazır olduğunda:
+
+1. Klasörü `content/subjects/` altına taşıyın.
+2. Onaylanan soruları `kind: "original"` ve `status: "published"` yapın.
+3. Dersin ilk konusunu `src/lib/billing/entitlement.ts` içindeki `FREE_TOPIC_BY_SUBJECT` haritasına ekleyin.
+4. Dersi `content/exam-templates.json` içindeki her deneme şablonunun dağılımına ekleyin.
+5. `npm run content:build` ve testleri çalıştırın.
