@@ -10,3 +10,5 @@ Yapı `content/subjects/` ile aynıdır. Sorular `source.kind: "ai-draft"` ve
 3. Dersin ilk konusunu `src/lib/billing/entitlement.ts` içindeki `FREE_TOPIC_BY_SUBJECT` haritasına ekleyin.
 4. Dersi `content/exam-templates.json` içindeki her deneme şablonunun dağılımına ekleyin.
 5. `npm run content:build` ve testleri çalıştırın.
+
+`denemeler/` klasöründe sabit soru listesiyle hazırlanmış deneme taslakları vardır. Uygulamadaki `exam-templates.json` yalnızca ders düzeyinde rastgele dağılımı desteklediği için bu dosyalar derlemeye girmez.
