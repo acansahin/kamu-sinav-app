@@ -274,8 +274,8 @@
 			"Başvuru geçersiz hâle gelir ve yenilenmesi gerekir.",
 			"Başvuru, altmış günün geçmesiyle reddedilmiş sayılır."
 		],
-		"correctIndex": 4,
-		"explanation": "4982 sayılı Kanun'a göre belirtilen süreler içinde kurum ve kuruluşlar tarafından başvuru sahibine olumlu veya olumsuz herhangi bir cevap verilmemesi hâlinde başvuru, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 10. maddesi uyarınca altmış günün geçmesiyle reddedilmiş sayılır. Bu zımni ret, dava açma hakkını doğurur.",
+		"correctIndex": 0,
+		"explanation": "4982 sayılı Kanun ve Bilgi Edinme Yönetmeliği'nin 24. maddesine göre belirtilen süreler içinde kurum ve kuruluşlar tarafından başvuru sahibine olumlu veya olumsuz herhangi bir cevap verilmemesi hâlinde başvuru, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 10. maddesi uyarınca reddedilmiş sayılır. İYUK m.10'daki bu süre 8/7/2021 tarihli ve 7331 sayılı Kanunla altmış günden otuz güne indirilmiştir; Yönetmelik metninde hâlâ \"altmış gün\" yazsa da uygulanacak süre otuz gündür. Bu zımni ret, Kurula itiraz ve dava açma hakkını doğurur.",
 		"legalRef": {
 			"law": "2577 sayılı İdari Yargılama Usulü Kanunu",
 			"lawId": "2577",
@@ -292,8 +292,8 @@
 			"zimni-ret",
 			"sure"
 		],
-		"version": 4,
-		"updatedAt": "2026-08-03"
+		"version": 5,
+		"updatedAt": "2026-12-20"
 	},
 	{
 		"id": "etik-saydam-010",
@@ -309,7 +309,7 @@
 			"İtiraz için süre öngörülmemiştir."
 		],
 		"correctIndex": 3,
-		"explanation": "4982 sayılı Kanun'a göre bilgi edinme istemi reddedilen başvuru sahibi, yargı yoluna başvurmadan önce kararın tebliğinden itibaren on beş gün içinde Kurula itiraz edebilir. 20. günde yapılan itiraz bu süreyi aşmıştır. Şıklardaki 30 iş günü Kurulun karar süresi, 60 gün ise zımni ret süresidir; ikisi de itiraz süresi değildir.",
+		"explanation": "4982 sayılı Kanun'a göre bilgi edinme istemi reddedilen başvuru sahibi, yargı yoluna başvurmadan önce kararın tebliğinden itibaren on beş gün içinde Kurula itiraz edebilir. 20. günde yapılan itiraz bu süreyi aşmıştır. Şıklardaki 30 iş günü Kurulun karar süresi, 60 gün ise idari yargıda genel dava açma süresidir (İYUK m.7); ikisi de itiraz süresi değildir.",
 		"legalRef": {
 			"law": "4982 sayılı Bilgi Edinme Hakkı Kanunu",
 			"lawId": "4982"
@@ -326,8 +326,8 @@
 			"senaryo",
 			"tuzak"
 		],
-		"version": 3,
-		"updatedAt": "2026-08-03"
+		"version": 4,
+		"updatedAt": "2026-12-20"
 	},
 	{
 		"id": "etik-saydam-011",
@@ -339,11 +339,11 @@
 			"30 gün; genel kuraldır.",
 			"30 iş günü; genel kuralın istisnasıdır.",
 			"15 iş günü; genel kuraldır.",
-			"60 gün; zımni ret süresidir.",
+			"30 gün; zımni ret süresidir.",
 			"30 iş günü; genel kuraldır."
 		],
 		"correctIndex": 1,
-		"explanation": "Genel kural on beş iş günüdür. Bilginin başka bir birimden sağlanması, başka bir kurumun görüşünün alınmasının gerekmesi veya başvurunun birden fazla kurumu ilgilendirmesi hâllerinde süre otuz iş gününe çıkar; bu istisnai bir süredir. 60 gün ise cevap verilmemesi hâlindeki zımni ret süresidir ve farklı bir kurumu ifade eder.",
+		"explanation": "Genel kural on beş iş günüdür. Bilginin başka bir birimden sağlanması, başka bir kurumun görüşünün alınmasının gerekmesi veya başvurunun birden fazla kurumu ilgilendirmesi hâllerinde süre otuz iş gününe çıkar; bu istisnai bir süredir. Takvim günüyle 30 gün ise cevap verilmemesi hâlindeki zımni ret süresidir (İYUK m.10, 7331 sayılı Kanunla altmış günden indirildi) ve farklı bir kurumu ifade eder.",
 		"legalRef": {
 			"law": "4982 sayılı Bilgi Edinme Hakkı Kanunu",
 			"lawId": "4982"
@@ -359,8 +359,8 @@
 			"bilgi-edinme",
 			"senaryo"
 		],
-		"version": 3,
-		"updatedAt": "2026-08-03"
+		"version": 4,
+		"updatedAt": "2026-12-20"
 	},
 	{
 		"id": "etik-saydam-012",
