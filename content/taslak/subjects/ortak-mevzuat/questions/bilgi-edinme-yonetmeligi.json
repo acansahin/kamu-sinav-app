@@ -1135,16 +1135,16 @@
 		"topicId": "ortak-mevzuat/bilgi-edinme-yonetmeligi",
 		"scope": "ortak",
 		"difficulty": "uzman",
-		"stem": "Bir kuruma yapılan bilgi edinme başvurusuna süresi içinde hiçbir cevap verilmemiştir. Bilgi Edinme Yönetmeliği'ne göre bu durumda aşağıdakilerden hangisi doğrudur?",
+		"stem": "Bir kuruma yapılan bilgi edinme başvurusuna, Yönetmelikte öngörülen erişim süreleri içinde hiçbir cevap verilmemiştir. Bilgi Edinme Yönetmeliği'nin 24 üncü maddesi ve atıf yaptığı 2577 sayılı Kanun'un 10 uncu maddesi birlikte değerlendirildiğinde aşağıdakilerden hangisi doğrudur?",
 		"options": [
 			"Başvuru kabul edilmiş sayılır ve kurum bilgiyi vermek zorundadır",
-			"Başvuran yalnızca doğrudan idare mahkemesinde dava açabilir",
-			"Başvuru otuz günün geçmesiyle reddedilmiş sayılır; Kurula itiraz edilemez",
-			"Başvuru altmış günün geçmesiyle reddedilmiş sayılır; başvuran dava açma süresinin başladığı tarihten itibaren on beş gün içinde Kurula itiraz edebilir",
-			"Başvuru on beş iş günü sonunda reddedilmiş sayılır; itiraz süresi otuz gündür"
+			"Başvuru reddedilmiş sayılır; bu durumda Kurula itiraz yolu kapalıdır, yalnızca dava açılabilir",
+			"Başvuru reddedilmiş sayılmaz; başvuran kurumun cevabını süresiz bekler",
+			"Başvuru reddedilmiş sayılır; başvuran yargı yoluna gitmeden önce dava açma süresinin başladığı tarihten itibaren on beş gün içinde Kurula yazılı itiraz edebilir",
+			"Başvuru reddedilmiş sayılır; Kurula itiraz kararın tebliğinden itibaren otuz gün içinde yapılır ve dava açma süresini durdurmaz"
 		],
 		"correctIndex": 3,
-		"explanation": "Yönetmeliğin 24 üncü maddesine göre süreler içinde cevap verilmezse başvuru, 2577 sayılı Kanun'un 10 uncu maddesi uyarınca altmış günün geçmesiyle reddedilmiş sayılır. Bu durumda başvuran, yargı yoluna gitmeden önce dava açma süresinin başladığı tarihten itibaren on beş gün içinde Kurula yazılı itiraz edebilir.",
+		"explanation": "Yönetmeliğin 24 üncü maddesine göre süreler içinde cevap verilmezse başvuru, 2577 sayılı Kanun'un 10 uncu maddesi uyarınca reddedilmiş sayılır. Yönetmelik metni hâlâ \"altmış gün\" ifadesini taşısa da İYUK m.10'daki süre 8/7/2021 tarihli ve 7331 sayılı Kanunla otuz güne indirilmiştir; bu nedenle zımni ret otuz günün geçmesiyle oluşur. Bu durumda başvuran, yargı yoluna gitmeden önce dava açma süresinin başladığı tarihten itibaren on beş gün içinde Kurula yazılı itiraz edebilir; Kurul otuz iş günü içinde karar verir ve itiraz idari yargıya başvurma süresini durdurur.",
 		"legalRef": {
 			"law": "Bilgi Edinme Hakkı Kanununun Uygulanmasına İlişkin Esas ve Usuller Hakkında Yönetmelik",
 			"lawId": "2004/7189",
@@ -1163,8 +1163,8 @@
 			"bilgi-edinme",
 			"4982"
 		],
-		"version": 1,
-		"updatedAt": "2026-12-19"
+		"version": 2,
+		"updatedAt": "2026-12-20"
 	},
 	{
 		"id": "om-bey-033",
