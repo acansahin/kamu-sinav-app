@@ -14,50 +14,50 @@
 			"title": "1 sayılı CBK, ÇŞİDB teşkilat ve görevleri (m.97–126)",
 			"count": 8,
 			"questionIds": [
-				"csb-teskilat-014",
-				"csb-teskilat-049",
-				"csb-teskilat-067",
-				"csb-teskilat-018",
-				"csb-teskilat-005",
-				"csb-teskilat-050",
-				"csb-teskilat-026",
-				"csb-teskilat-091"
+				"csb-teskilat-051",
+				"csb-teskilat-057",
+				"csb-teskilat-019",
+				"csb-teskilat-101",
+				"csb-teskilat-061",
+				"csb-teskilat-092",
+				"csb-teskilat-015",
+				"csb-teskilat-045"
 			]
 		},
 		{
 			"title": "657 sayılı Devlet Memurları Kanunu",
 			"count": 8,
 			"questionIds": [
-				"657-atama-005",
-				"657-ilke-001",
-				"657-ilke-008",
-				"657-yasak-008",
-				"657-disiplin-035",
-				"657-ilke-022",
+				"657-genel-030",
 				"657-hak-043",
-				"657-sona-001"
+				"657-yasak-008",
+				"657-hak-047",
+				"657-genel-038",
+				"657-atama-012",
+				"657-sona-001",
+				"657-hak-050"
 			]
 		},
 		{
 			"title": "Hastalık Raporları Yönetmeliği",
 			"count": 5,
 			"questionIds": [
-				"om-rapor-046",
-				"om-rapor-028",
-				"om-rapor-020",
 				"om-rapor-030",
-				"om-rapor-051"
+				"om-rapor-028",
+				"om-rapor-021",
+				"om-rapor-025",
+				"om-rapor-020"
 			]
 		},
 		{
 			"title": "6245 sayılı Harcırah Kanunu",
 			"count": 5,
 			"questionIds": [
-				"om-harcirah-006",
-				"om-harcirah-053",
-				"om-harcirah-033",
-				"om-harcirah-003",
-				"om-harcirah-027"
+				"om-harcirah-066",
+				"om-harcirah-018",
+				"om-harcirah-025",
+				"om-harcirah-027",
+				"om-harcirah-035"
 			]
 		},
 		{
@@ -65,59 +65,59 @@
 			"count": 4,
 			"questionIds": [
 				"ataturk-hazirlik-011",
-				"ataturk-inkilap-024",
 				"ataturk-inkilap-022",
-				"ataturk-inkilap-003"
+				"ataturk-inkilap-003",
+				"ataturk-inkilap-004"
 			]
 		},
 		{
 			"title": "6698 sayılı KVKK",
 			"count": 4,
 			"questionIds": [
+				"om-kvkk-016",
 				"om-kvkk-025",
-				"om-kvkk-059",
-				"om-kvkk-034",
-				"om-kvkk-019"
+				"om-kvkk-006",
+				"om-kvkk-056"
 			]
 		},
 		{
 			"title": "Resmî Yazışma Yönetmeliği",
 			"count": 4,
 			"questionIds": [
-				"yazisma-ozellik-002",
-				"yazisma-bolum-003",
+				"yazisma-bolum-034",
 				"yazisma-bolum-004",
-				"yazisma-bolum-034"
+				"yazisma-bolum-003",
+				"yazisma-ozellik-002"
 			]
 		},
 		{
 			"title": "4982 sayılı Bilgi Edinme Hakkı Kanunu",
 			"count": 4,
 			"questionIds": [
-				"om-bey-040",
-				"om-bey-039",
-				"om-bey-009",
-				"om-bey-025"
+				"etik-saydam-029",
+				"etik-saydam-001",
+				"etik-saydam-031",
+				"om-bey-009"
 			]
 		},
 		{
 			"title": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
 			"count": 4,
 			"questionIds": [
-				"om-isg-024",
-				"om-isg-038",
 				"om-isg-027",
-				"om-isg-013"
+				"om-isg-014",
+				"om-isg-006",
+				"om-isg-041"
 			]
 		},
 		{
 			"title": "3628 sayılı Kanun ve Mal Bildirimi Yönetmeliği",
 			"count": 4,
 			"questionIds": [
-				"etik-kurul-019",
-				"etik-cikar-013",
 				"om-malb-005",
-				"etik-cikar-015"
+				"om-malb-006",
+				"om-malb-038",
+				"etik-cikar-014"
 			]
 		}
 	]
