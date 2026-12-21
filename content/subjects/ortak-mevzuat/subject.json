@@ -1,0 +1,54 @@
+{
+	"id": "ortak-mevzuat",
+	"name": "Ortak Kamu Mevzuatı",
+	"shortName": "Ortak Mevzuat",
+	"description": "Görevde yükselme ve unvan değişikliği sınavlarında birçok kurumda ortak sorulan mevzuat: 6698 sayılı Kişisel Verilerin Korunması Kanunu, 6245 sayılı Harcırah Kanunu, hastalık raporları ve refakat izni yönetmeliği, 6331 sayılı İş Sağlığı ve Güvenliği Kanunu, 3628 sayılı Kanun ile Mal Bildiriminde Bulunulması Hakkında Yönetmelik ve Bilgi Edinme Hakkı Kanununun Uygulanmasına İlişkin Yönetmelik.",
+	"scope": "ortak",
+	"basis": "mevzuat",
+	"order": 13,
+	"icon": "BookMarked",
+	"topics": [
+		{
+			"id": "ortak-mevzuat/kisisel-verilerin-korunmasi",
+			"slug": "kisisel-verilerin-korunmasi",
+			"name": "Kişisel Verilerin Korunması (6698)",
+			"order": 1,
+			"estimatedMinutes": 14
+		},
+		{
+			"id": "ortak-mevzuat/harcirah",
+			"slug": "harcirah",
+			"name": "Harcırah Kanunu (6245)",
+			"order": 2,
+			"estimatedMinutes": 14
+		},
+		{
+			"id": "ortak-mevzuat/hastalik-raporlari-ve-refakat-izni",
+			"slug": "hastalik-raporlari-ve-refakat-izni",
+			"name": "Hastalık Raporları ve Refakat İzni",
+			"order": 3,
+			"estimatedMinutes": 10
+		},
+		{
+			"id": "ortak-mevzuat/is-sagligi-ve-guvenligi",
+			"slug": "is-sagligi-ve-guvenligi",
+			"name": "İş Sağlığı ve Güvenliği (6331)",
+			"order": 4,
+			"estimatedMinutes": 12
+		},
+		{
+			"id": "ortak-mevzuat/mal-bildirimi",
+			"slug": "mal-bildirimi",
+			"name": "Mal Bildirimi (3628 ve Yönetmelik)",
+			"order": 5,
+			"estimatedMinutes": 12
+		},
+		{
+			"id": "ortak-mevzuat/bilgi-edinme-yonetmeligi",
+			"slug": "bilgi-edinme-yonetmeligi",
+			"name": "Bilgi Edinme Yönetmeliği",
+			"order": 6,
+			"estimatedMinutes": 12
+		}
+	]
+}

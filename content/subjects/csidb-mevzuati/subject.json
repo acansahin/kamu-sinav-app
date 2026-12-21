@@ -1,0 +1,19 @@
+{
+	"id": "csidb-mevzuati",
+	"name": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Mevzuatı",
+	"shortName": "ÇŞİDB Mevzuatı",
+	"description": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı görevde yükselme sınavına özgü konular: 1 sayılı Cumhurbaşkanlığı Kararnamesinin Bakanlığın teşkilatını ve görevlerini düzenleyen 97-126 ncı maddeleri.",
+	"scope": "alan",
+	"basis": "mevzuat",
+	"order": 14,
+	"icon": "Building2",
+	"topics": [
+		{
+			"id": "csidb-mevzuati/bakanlik-teskilati-ve-gorevleri",
+			"slug": "bakanlik-teskilati-ve-gorevleri",
+			"name": "Bakanlığın Teşkilatı ve Görevleri (1 sayılı CBK m.97-126)",
+			"order": 1,
+			"estimatedMinutes": 16
+		}
+	]
+}

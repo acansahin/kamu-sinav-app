@@ -10,11 +10,11 @@
 		"distribution": [
 			{
 				"subjectId": "657-dmk",
-				"count": 4
+				"count": 3
 			},
 			{
 				"subjectId": "anayasa",
-				"count": 3
+				"count": 2
 			},
 			{
 				"subjectId": "etik",
@@ -55,6 +55,14 @@
 			{
 				"subjectId": "edebiyat",
 				"count": 1
+			},
+			{
+				"subjectId": "ortak-mevzuat",
+				"count": 1
+			},
+			{
+				"subjectId": "csidb-mevzuati",
+				"count": 1
 			}
 		]
 	},
@@ -69,7 +77,7 @@
 		"distribution": [
 			{
 				"subjectId": "657-dmk",
-				"count": 12
+				"count": 10
 			},
 			{
 				"subjectId": "anayasa",
@@ -114,6 +122,14 @@
 			{
 				"subjectId": "edebiyat",
 				"count": 2
+			},
+			{
+				"subjectId": "ortak-mevzuat",
+				"count": 1
+			},
+			{
+				"subjectId": "csidb-mevzuati",
+				"count": 1
 			}
 		]
 	},
@@ -128,7 +144,7 @@
 		"distribution": [
 			{
 				"subjectId": "657-dmk",
-				"count": 24
+				"count": 22
 			},
 			{
 				"subjectId": "anayasa",
@@ -172,6 +188,14 @@
 			},
 			{
 				"subjectId": "edebiyat",
+				"count": 1
+			},
+			{
+				"subjectId": "ortak-mevzuat",
+				"count": 1
+			},
+			{
+				"subjectId": "csidb-mevzuati",
 				"count": 1
 			}
 		]

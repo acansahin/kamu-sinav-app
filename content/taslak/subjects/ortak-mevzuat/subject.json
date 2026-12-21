@@ -9,115 +9,73 @@
 	"icon": "BookMarked",
 	"topics": [
 		{
-			"id": "ortak-mevzuat/kisisel-verilerin-korunmasi",
-			"slug": "kisisel-verilerin-korunmasi",
-			"name": "Kişisel Verilerin Korunması (6698)",
-			"order": 1,
-			"estimatedMinutes": 14
-		},
-		{
-			"id": "ortak-mevzuat/harcirah",
-			"slug": "harcirah",
-			"name": "Harcırah Kanunu (6245)",
-			"order": 2,
-			"estimatedMinutes": 14
-		},
-		{
-			"id": "ortak-mevzuat/hastalik-raporlari-ve-refakat-izni",
-			"slug": "hastalik-raporlari-ve-refakat-izni",
-			"name": "Hastalık Raporları ve Refakat İzni",
-			"order": 3,
-			"estimatedMinutes": 10
-		},
-		{
-			"id": "ortak-mevzuat/is-sagligi-ve-guvenligi",
-			"slug": "is-sagligi-ve-guvenligi",
-			"name": "İş Sağlığı ve Güvenliği (6331)",
-			"order": 4,
-			"estimatedMinutes": 12
-		},
-		{
 			"id": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
 			"slug": "kamu-mali-yonetimi-ve-kontrol",
 			"name": "Kamu Malî Yönetimi ve Kontrol (5018)",
-			"order": 5,
+			"order": 1,
 			"estimatedMinutes": 15
 		},
 		{
 			"id": "ortak-mevzuat/kamu-ihale",
 			"slug": "kamu-ihale",
 			"name": "Kamu İhale Kanunu (4734)",
-			"order": 6,
+			"order": 2,
 			"estimatedMinutes": 15
 		},
 		{
 			"id": "ortak-mevzuat/memurlarin-yargilanmasi",
 			"slug": "memurlarin-yargilanmasi",
 			"name": "Memurların Yargılanması (4483)",
-			"order": 7,
+			"order": 3,
 			"estimatedMinutes": 10
 		},
 		{
 			"id": "ortak-mevzuat/idari-yargilama-usulu",
 			"slug": "idari-yargilama-usulu",
 			"name": "İdari Yargılama Usulü (2577)",
-			"order": 8,
+			"order": 4,
 			"estimatedMinutes": 15
 		},
 		{
 			"id": "ortak-mevzuat/kamu-ihale-sozlesmeleri",
 			"slug": "kamu-ihale-sozlesmeleri",
 			"name": "Kamu İhale Sözleşmeleri (4735)",
-			"order": 9,
+			"order": 5,
 			"estimatedMinutes": 12
 		},
 		{
 			"id": "ortak-mevzuat/kamu-konutlari",
 			"slug": "kamu-konutlari",
 			"name": "Kamu Konutları (2946)",
-			"order": 10,
+			"order": 6,
 			"estimatedMinutes": 10
 		},
 		{
 			"id": "ortak-mevzuat/tebligat",
 			"slug": "tebligat",
 			"name": "Tebligat Kanunu (7201)",
-			"order": 11,
+			"order": 7,
 			"estimatedMinutes": 12
 		},
 		{
 			"id": "ortak-mevzuat/tasinir-mal-yonetimi",
 			"slug": "tasinir-mal-yonetimi",
 			"name": "Taşınır Mal Yönetmeliği",
-			"order": 12,
-			"estimatedMinutes": 12
-		},
-		{
-			"id": "ortak-mevzuat/mal-bildirimi",
-			"slug": "mal-bildirimi",
-			"name": "Mal Bildirimi (3628 ve Yönetmelik)",
-			"order": 13,
-			"estimatedMinutes": 12
-		},
-		{
-			"id": "ortak-mevzuat/bilgi-edinme-yonetmeligi",
-			"slug": "bilgi-edinme-yonetmeligi",
-			"name": "Bilgi Edinme Yönetmeliği",
-			"order": 14,
+			"order": 8,
 			"estimatedMinutes": 12
 		},
 		{
 			"id": "ortak-mevzuat/dilekce-hakki",
 			"slug": "dilekce-hakki",
 			"name": "Dilekçe Hakkı (3071)",
-			"order": 15,
+			"order": 9,
 			"estimatedMinutes": 6
 		},
 		{
 			"id": "ortak-mevzuat/kamu-gorevlileri-sendikalari",
 			"slug": "kamu-gorevlileri-sendikalari",
 			"name": "Kamu Görevlileri Sendikaları (4688)",
-			"order": 16,
+			"order": 10,
 			"estimatedMinutes": 8
 		}
 	]
