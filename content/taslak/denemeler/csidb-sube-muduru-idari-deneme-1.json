@@ -1,0 +1,252 @@
+{
+	"id": "csidb-sube-muduru-idari-deneme-1",
+	"name": "ÇŞİDB GYS Şube Müdürü (İdari) Denemesi 1 — 100 Soru",
+	"examKind": "gorevde-yukselme",
+	"questionCount": 100,
+	"durationSeconds": 9000,
+	"passingScore": 60,
+	"negativeMarking": false,
+	"status": "review",
+	"createdAt": "2026-12-21",
+	"note": "27 Şubat 2027 ÇŞİDB GYS Şube Müdürü (İdari) konu dağılımına (GYS Akademi tablosu: 70 ortak + 30 İdari alan; resmî ilan eki doğrulanamadı) göre seçilmiş sabit soru listesi. Uygulamadaki şablon şeması konu düzeyinde dağılım desteklemediği için bu dosya derlemeye girmez.",
+	"sections": [
+		{
+			"title": "1 sayılı CBK, ÇŞİDB teşkilat ve görevleri (m.97–126)",
+			"count": 8,
+			"questionIds": [
+				"csb-teskilat-062",
+				"csb-teskilat-004",
+				"csb-teskilat-059",
+				"csb-teskilat-023",
+				"csb-teskilat-050",
+				"csb-teskilat-035",
+				"csb-teskilat-068",
+				"csb-teskilat-082"
+			]
+		},
+		{
+			"title": "657 sayılı Devlet Memurları Kanunu",
+			"count": 8,
+			"questionIds": [
+				"657-disiplin-009",
+				"657-genel-038",
+				"657-ilke-001",
+				"657-yasak-005",
+				"657-hak-006",
+				"657-hak-069",
+				"657-yasak-010",
+				"657-atama-005"
+			]
+		},
+		{
+			"title": "2872 sayılı Çevre Kanunu",
+			"count": 5,
+			"questionIds": [
+				"csb-2872-019",
+				"csb-2872-018",
+				"csb-2872-033",
+				"csb-2872-035",
+				"csb-2872-023"
+			]
+		},
+		{
+			"title": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"count": 5,
+			"questionIds": [
+				"om-5018-004",
+				"om-5018-037",
+				"om-5018-036",
+				"om-5018-075",
+				"om-5018-011"
+			]
+		},
+		{
+			"title": "2577 sayılı İdari Yargılama Usulü Kanunu",
+			"count": 5,
+			"questionIds": [
+				"om-2577-033",
+				"om-2577-018",
+				"om-2577-005",
+				"om-2577-020",
+				"om-2577-027"
+			]
+		},
+		{
+			"title": "Anayasa",
+			"count": 4,
+			"questionIds": [
+				"anayasa-genel-004",
+				"anayasa-yasama-032",
+				"anayasa-genel-023",
+				"anayasa-yargi-014"
+			]
+		},
+		{
+			"title": "Atatürk İlkeleri ve İnkılap Tarihi",
+			"count": 4,
+			"questionIds": [
+				"ataturk-inkilap-003",
+				"ataturk-hazirlik-011",
+				"ataturk-inkilap-007",
+				"ataturk-inkilap-008"
+			]
+		},
+		{
+			"title": "5393 sayılı Belediye Kanunu",
+			"count": 4,
+			"questionIds": [
+				"csb-5393-016",
+				"csb-5393-009",
+				"csb-5393-023",
+				"csb-5393-001"
+			]
+		},
+		{
+			"title": "7552 sayılı İklim Kanunu",
+			"count": 4,
+			"questionIds": [
+				"csb-7552-034",
+				"csb-7552-030",
+				"csb-7552-031",
+				"csb-7552-022"
+			]
+		},
+		{
+			"title": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+			"count": 4,
+			"questionIds": [
+				"om-isg-031",
+				"om-isg-037",
+				"om-isg-047",
+				"om-isg-041"
+			]
+		},
+		{
+			"title": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+			"count": 4,
+			"questionIds": [
+				"om-4483-018",
+				"om-4483-027",
+				"om-4483-013",
+				"om-4483-022"
+			]
+		},
+		{
+			"title": "3194 sayılı İmar Kanunu",
+			"count": 4,
+			"questionIds": [
+				"csb-3194-036",
+				"csb-3194-006",
+				"csb-3194-026",
+				"csb-3194-015"
+			]
+		},
+		{
+			"title": "4735 sayılı Kamu İhale Sözleşmeleri Kanunu",
+			"count": 3,
+			"questionIds": [
+				"om-4735-014",
+				"om-4735-019",
+				"om-4735-001"
+			]
+		},
+		{
+			"title": "4982 sayılı Bilgi Edinme Hakkı Kanunu",
+			"count": 3,
+			"questionIds": [
+				"etik-saydam-002",
+				"etik-saydam-034",
+				"om-bey-041"
+			]
+		},
+		{
+			"title": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"count": 3,
+			"questionIds": [
+				"om-kvkk-040",
+				"om-kvkk-002",
+				"om-kvkk-025"
+			]
+		},
+		{
+			"title": "4734 sayılı Kamu İhale Kanunu",
+			"count": 2,
+			"questionIds": [
+				"om-4734-011",
+				"om-4734-035"
+			]
+		},
+		{
+			"title": "6245 sayılı Harcırah Kanunu",
+			"count": 5,
+			"questionIds": [
+				"om-harcirah-002",
+				"om-harcirah-027",
+				"om-harcirah-018",
+				"om-harcirah-001",
+				"om-harcirah-015"
+			]
+		},
+		{
+			"title": "Hastalık Raporları ve Refakat İzni Yönetmeliği",
+			"count": 5,
+			"questionIds": [
+				"om-rapor-035",
+				"om-rapor-007",
+				"om-rapor-026",
+				"om-rapor-004",
+				"om-rapor-018"
+			]
+		},
+		{
+			"title": "2946 sayılı Kamu Konutları Kanunu ve Kamu Konutları Yönetmeliği",
+			"count": 5,
+			"questionIds": [
+				"om-2946-009",
+				"om-kky-004",
+				"om-2946-007",
+				"om-kky-023",
+				"om-2946-015"
+			]
+		},
+		{
+			"title": "3628 sayılı Kanun ve Mal Bildirimi Yönetmeliği",
+			"count": 4,
+			"questionIds": [
+				"om-malb-006",
+				"om-malb-004",
+				"etik-cikar-014",
+				"om-malb-005"
+			]
+		},
+		{
+			"title": "Taşınır Mal Yönetmeliği",
+			"count": 4,
+			"questionIds": [
+				"om-tmy-011",
+				"om-tmy-025",
+				"om-tmy-035",
+				"om-tmy-018"
+			]
+		},
+		{
+			"title": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik",
+			"count": 4,
+			"questionIds": [
+				"yazisma-ozellik-003",
+				"yazisma-ozellik-002",
+				"yazisma-genel-019",
+				"yazisma-bolum-021"
+			]
+		},
+		{
+			"title": "7201 sayılı Tebligat Kanunu",
+			"count": 3,
+			"questionIds": [
+				"om-7201-017",
+				"om-7201-004",
+				"om-7201-022"
+			]
+		}
+	]
+}
