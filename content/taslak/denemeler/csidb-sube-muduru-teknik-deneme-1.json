@@ -1,0 +1,258 @@
+{
+	"id": "csidb-sube-muduru-teknik-deneme-1",
+	"name": "ÇŞİDB GYS Şube Müdürü (Teknik) Denemesi 1 — 100 Soru",
+	"examKind": "gorevde-yukselme",
+	"questionCount": 100,
+	"durationSeconds": 9000,
+	"passingScore": 60,
+	"negativeMarking": false,
+	"status": "review",
+	"createdAt": "2026-12-21",
+	"note": "27 Şubat 2027 ÇŞİDB GYS Şube Müdürü (Teknik) konu dağılımına (GYS Akademi tablosu: 70 ortak + 30 Teknik alan; resmî ilan eki doğrulanamadı) göre seçilmiş sabit soru listesi. Uygulamadaki şablon şeması konu düzeyinde dağılım desteklemediği için bu dosya derlemeye girmez.",
+	"sections": [
+		{
+			"title": "1 sayılı CBK, ÇŞİDB teşkilat ve görevleri (m.97–126)",
+			"count": 8,
+			"questionIds": [
+				"csb-teskilat-084",
+				"csb-teskilat-096",
+				"csb-teskilat-064",
+				"csb-teskilat-049",
+				"csb-teskilat-011",
+				"csb-teskilat-100",
+				"csb-teskilat-045",
+				"csb-teskilat-026"
+			]
+		},
+		{
+			"title": "657 sayılı Devlet Memurları Kanunu",
+			"count": 8,
+			"questionIds": [
+				"657-disiplin-085",
+				"657-hak-007",
+				"657-atama-033",
+				"657-atama-020",
+				"657-hak-047",
+				"657-sona-001",
+				"657-odev-013",
+				"657-hak-045"
+			]
+		},
+		{
+			"title": "2872 sayılı Çevre Kanunu",
+			"count": 5,
+			"questionIds": [
+				"csb-2872-039",
+				"csb-2872-028",
+				"csb-2872-032",
+				"csb-2872-016",
+				"csb-2872-014"
+			]
+		},
+		{
+			"title": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"count": 5,
+			"questionIds": [
+				"om-5018-043",
+				"om-5018-077",
+				"om-5018-049",
+				"om-5018-016",
+				"om-5018-078"
+			]
+		},
+		{
+			"title": "2577 sayılı İdari Yargılama Usulü Kanunu",
+			"count": 5,
+			"questionIds": [
+				"om-2577-044",
+				"om-2577-008",
+				"om-2577-029",
+				"om-2577-035",
+				"om-2577-036"
+			]
+		},
+		{
+			"title": "Anayasa",
+			"count": 4,
+			"questionIds": [
+				"anayasa-yurutme-047",
+				"anayasa-yasama-001",
+				"anayasa-thakl-006",
+				"anayasa-yasama-037"
+			]
+		},
+		{
+			"title": "Atatürk İlkeleri ve İnkılap Tarihi",
+			"count": 4,
+			"questionIds": [
+				"ataturk-inkilap-023",
+				"ataturk-inkilap-022",
+				"ataturk-inkilap-004",
+				"ataturk-kurtulus-001"
+			]
+		},
+		{
+			"title": "5393 sayılı Belediye Kanunu",
+			"count": 4,
+			"questionIds": [
+				"csb-5393-022",
+				"dt-mi-018",
+				"csb-5393-026",
+				"csb-5393-010"
+			]
+		},
+		{
+			"title": "7552 sayılı İklim Kanunu",
+			"count": 4,
+			"questionIds": [
+				"csb-7552-013",
+				"csb-7552-019",
+				"csb-7552-029",
+				"csb-7552-018"
+			]
+		},
+		{
+			"title": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+			"count": 4,
+			"questionIds": [
+				"om-isg-028",
+				"om-isg-004",
+				"om-isg-039",
+				"om-isg-001"
+			]
+		},
+		{
+			"title": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+			"count": 4,
+			"questionIds": [
+				"om-4483-031",
+				"om-4483-011",
+				"om-4483-016",
+				"om-4483-021"
+			]
+		},
+		{
+			"title": "3194 sayılı İmar Kanunu",
+			"count": 4,
+			"questionIds": [
+				"csb-3194-023",
+				"csb-3194-007",
+				"csb-3194-039",
+				"csb-3194-029"
+			]
+		},
+		{
+			"title": "4735 sayılı Kamu İhale Sözleşmeleri Kanunu",
+			"count": 3,
+			"questionIds": [
+				"om-4735-004",
+				"om-4735-011",
+				"om-4735-018"
+			]
+		},
+		{
+			"title": "4982 sayılı Bilgi Edinme Hakkı Kanunu",
+			"count": 3,
+			"questionIds": [
+				"om-bey-009",
+				"om-bey-040",
+				"etik-saydam-031"
+			]
+		},
+		{
+			"title": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+			"count": 3,
+			"questionIds": [
+				"om-kvkk-052",
+				"om-kvkk-047",
+				"om-kvkk-056"
+			]
+		},
+		{
+			"title": "4734 sayılı Kamu İhale Kanunu",
+			"count": 2,
+			"questionIds": [
+				"om-4734-018",
+				"om-4734-034"
+			]
+		},
+		{
+			"title": "5543 sayılı İskân Kanunu",
+			"count": 4,
+			"questionIds": [
+				"csb-5543-004",
+				"csb-5543-008",
+				"csb-5543-028",
+				"csb-5543-019"
+			]
+		},
+		{
+			"title": "775 sayılı Gecekondu Kanunu",
+			"count": 4,
+			"questionIds": [
+				"csb-775-023",
+				"csb-775-029",
+				"csb-775-038",
+				"csb-775-011"
+			]
+		},
+		{
+			"title": "3621 sayılı Kıyı Kanunu",
+			"count": 4,
+			"questionIds": [
+				"csb-3621-006",
+				"csb-3621-034",
+				"csb-3621-020",
+				"csb-3621-008"
+			]
+		},
+		{
+			"title": "4708 sayılı Yapı Denetimi Hakkında Kanun",
+			"count": 4,
+			"questionIds": [
+				"csb-4708-035",
+				"csb-4708-006",
+				"csb-4708-039",
+				"csb-4708-037"
+			]
+		},
+		{
+			"title": "2942 sayılı Kamulaştırma Kanunu",
+			"count": 4,
+			"questionIds": [
+				"csb-2942-002",
+				"csb-2942-026",
+				"csb-2942-009",
+				"csb-2942-023"
+			]
+		},
+		{
+			"title": "Sıfır Atık Yönetmeliği",
+			"count": 4,
+			"questionIds": [
+				"csb-sifir-atik-040",
+				"csb-sifir-atik-023",
+				"csb-sifir-atik-037",
+				"csb-sifir-atik-038"
+			]
+		},
+		{
+			"title": "Çevresel Etki Değerlendirmesi Yönetmeliği",
+			"count": 3,
+			"questionIds": [
+				"csb-ced-002",
+				"csb-ced-007",
+				"csb-ced-023"
+			]
+		},
+		{
+			"title": "Planlı Alanlar İmar Yönetmeliği",
+			"count": 3,
+			"questionIds": [
+				"csb-paiy-016",
+				"csb-paiy-003",
+				"csb-paiy-018"
+			]
+		}
+	]
+}

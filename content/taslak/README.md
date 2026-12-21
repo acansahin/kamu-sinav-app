@@ -11,4 +11,4 @@ Yapı `content/subjects/` ile aynıdır. Sorular `source.kind: "ai-draft"` ve
 4. Dersi `content/exam-templates.json` içindeki her deneme şablonunun dağılımına ekleyin.
 5. `npm run content:build` ve testleri çalıştırın.
 
-`denemeler/` klasöründe sabit soru listesiyle hazırlanmış deneme taslakları vardır. Uygulamadaki `exam-templates.json` yalnızca ders düzeyinde rastgele dağılımı desteklediği için bu dosyalar derlemeye girmez.
+`denemeler/` klasöründe sabit soru listesiyle hazırlanmış deneme taslakları vardır (Memur 50 soru, Şube Müdürü İdari ve Teknik 100'er soru). Uygulamadaki `exam-templates.json` yalnızca ders düzeyinde rastgele dağılımı desteklediği için bu dosyalar derlemeye girmez.
