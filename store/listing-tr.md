@@ -35,6 +35,8 @@ Mevzuat
 • Resmî Yazışmalarda Uygulanacak Usul ve Esaslar
 • Devlet Teşkilatı ile İlgili Mevzuat
 • Güvenlik Soruşturması ve Arşiv Araştırması (7315 sayılı Kanun) — bazı kurumların alan bilgisi bölümünde çıkar
+• Ortak Kamu Mevzuatı: Kişisel Verilerin Korunması, Harcırah, Hastalık Raporları ve Refakat İzni, İş Sağlığı ve Güvenliği, Mal Bildirimi, Bilgi Edinme
+• Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Mevzuatı — Bakanlığın görevde yükselme sınavına özgü
 
 Genel kültür ve genel yetenek
 • Türkçe ve Dil Bilgisi
@@ -44,7 +46,7 @@ Genel kültür ve genel yetenek
 • Türkiye Coğrafyası
 • Türk ve Dünya Edebiyatında Klasikleşmiş Eserler
 
-Toplam 12 ders, 60 konu, 60 konu özeti ve 1700'ün üzerinde soru.
+Toplam 14 ders, 67 konu, 67 konu özeti ve 2600'ün üzerinde soru.
 
 NASIL ÇALIŞIRSINIZ
 
@@ -76,7 +78,7 @@ Hedef kitlenin yaş profili gözetilerek tasarlandı: büyük dokunma hedefleri,
 Bu uygulama resmî değildir. Hiçbir bakanlık, kurum, kuruluş veya sınav merkeziyle bağlantılı değildir ve onlar tarafından onaylanmamıştır. İçerik bilgi amaçlıdır, hukuki tavsiye değildir. Bağlayıcı olan tek metin Resmî Gazete'de yayımlanan mevzuatın yürürlükteki hâlidir. Sorular gerçek sınav soruları değildir; bu uygulama için hazırlanmıştır ve sınavda çıkacak soruları göstermez.
 ```
 
-Karakter sayısı: 3.010 (17 Eylül 2026 ölçümü) — 4000 sınırının altında ama
+Karakter sayısı: 3.265 (21 Aralık 2026 ölçümü) — 4000 sınırının altında ama
 artık boşluk sınırsız değil; yeni ders eklerken yeniden sayın.
 
 > **Sayılar içerikle birlikte değişir.** “12 ders, 60 konu” ve “1700'ün
@@ -88,6 +90,7 @@ artık boşluk sınırsız değil; yeni ders eklerken yeniden sayın.
 > türemediği için havuz küçülmedikçe doğru kalmalıdır. 17 Eylül 2026
 > ölçümü 2275 soru (genel kültür konuları 20-30, Türkçe ve sayısal mantık konuları 40 soruya çıkarıldı); “1700'ün
 > üzerinde” doğru kalıyor, bir sonraki metin güncellemesinde “2000'in üzerinde” yazılabilir.
+> 21 Aralık 2026 (1.6.0): 14 ders, 67 konu, 2698 soru; metin “2600'ün üzerinde” olarak güncellendi.
 >
 > ⚠️ **“Her sorunun mevzuat dayanağı var” artık YAZILMAZ.** 1.0.0'dan beri
 > doğruydu; genel kültür ve genel yetenek dersleri eklenince yanlış oldu:
@@ -100,6 +103,23 @@ artık boşluk sınırsız değil; yeni ders eklerken yeniden sayın.
 > uygulamanın kapsamı hakkında yanlış bir izlenim verir.
 
 ## Sürüm notları (en çok 500 karakter)
+
+### 1.6.0 — Ortak Kamu Mevzuatı ve ÇŞİDB Mevzuatı
+
+```
+• 2 yeni ders: Ortak Kamu Mevzuatı (KVKK, Harcırah, Hastalık Raporları, İSG,
+  Mal Bildirimi, Bilgi Edinme) ve ÇŞİDB Mevzuatı. 423 yeni soru; havuz 2698
+  soruya ulaştı. Her yeni dersin ilk konusu ücretsiz.
+• Deneme sınavlarında iki yeni dersten birer soru var; bu yüzden 657 DMK ve
+  Anayasa'nın denemedeki soru sayısı biraz azaldı.
+• Cevapsız bilgi edinme başvurusunun reddedilmiş sayılma süresi güncel
+  mevzuata göre 30 gün olarak düzeltildi.
+```
+
+⚠️ **İkinci madde çıkarılmamalıdır** (1.4.0'daki ikinci maddeyle aynı
+gerekçe): 20 soruluk denemede 657 DMK 4'ten 3'e, Anayasa 3'ten 2'ye; 50 ve 80
+soruluk denemelerde 657 DMK ikişer soru azaldı. Mevcut derslerin konu testleri
+DEĞİŞMEDİ.
 
 ### 1.5.0 — genel kültür ve genel yetenek soruları artırıldı
 
