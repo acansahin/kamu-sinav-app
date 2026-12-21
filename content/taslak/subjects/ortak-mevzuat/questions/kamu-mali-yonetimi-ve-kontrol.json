@@ -1,0 +1,2922 @@
+[
+	{
+		"id": "om-5018-001",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "5018 sayılı Kanun'a göre mali yıl neyi ifade eder?",
+		"options": [
+			"Bütçe kanununun yürürlüğe girdiği tarihten itibaren on iki ayı",
+			"1 Mart ile 28 Şubat arasındaki dönemi",
+			"Takvim yılını",
+			"1 Haziran ile 31 Mayıs arasındaki dönemi",
+			"Kalkınma planının kapsadığı dönemi"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 3 üncü maddesinin (o) bendine göre mali yıl takvim yılıdır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "3",
+			"clause": "1-o",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-002",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "5018 sayılı Kanun'a göre belediyelerde üst yönetici kimdir?",
+		"options": [
+			"Vali",
+			"Belediye encümeni",
+			"Mali hizmetler müdürü",
+			"Belediye meclisi",
+			"Belediye başkanı"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 11 inci maddesine göre bakanlıklarda ve diğer kamu idarelerinde en üst yönetici, il özel idarelerinde vali, belediyelerde belediye başkanı üst yöneticidir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "11",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-003",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "5018 sayılı Kanun'a göre bütçeyle ödenek tahsis edilen her bir harcama biriminde harcama yetkilisi kimdir?",
+		"options": [
+			"Harcama biriminin en üst yöneticisi",
+			"Gerçekleştirme görevlisi",
+			"Muhasebe yetkilisi",
+			"İç denetçi",
+			"Mali hizmetler birimi yöneticisi"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 31 inci maddesine göre bütçeyle ödenek tahsis edilen her bir harcama biriminin en üst yöneticisi harcama yetkilisidir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "31",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-004",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "5018 sayılı Kanun'a göre aşağıdaki görevlerden hangileri aynı kişide birleşemez?",
+		"options": [
+			"Harcama yetkilisi ile muhasebe yetkilisi",
+			"Mali hizmetler birimi yöneticisi ile strateji uzmanı",
+			"Harcama yetkilisi ile gerçekleştirme görevlisi",
+			"Gerçekleştirme görevlisi ile taşınır kayıt yetkilisi",
+			"Üst yönetici ile harcama yetkilisi"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 60 ıncı maddesine göre harcama yetkilisi ile muhasebe yetkilisi görevi aynı kişide birleşemez; mali hizmetler biriminde ön mali kontrol görevini yürütenler de mali işlem sürecinde görev alamaz.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "60",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-005",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "5018 sayılı Kanun'a göre genel yönetim kapsamındaki kamu idarelerinin harcama sonrası dış denetimi kim tarafından yapılır?",
+		"options": [
+			"İç Denetim Koordinasyon Kurulu",
+			"İdarenin iç denetçileri",
+			"Hazine ve Maliye Bakanlığı",
+			"Sayıştay",
+			"Devlet Denetleme Kurulu"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 68 inci maddesine göre harcama sonrası dış denetim Sayıştay tarafından yapılır ve sonuçları TBMM'ye raporlanır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "68",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-006",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "5018 sayılı Kanun'a göre cari yılda kullanılmayan ödenekler ne olur?",
+		"options": [
+			"Ertesi yıla aynen devreder",
+			"Hazine ve Maliye Bakanlığı bütçesine aktarılır",
+			"Yıl sonunda iptal edilir",
+			"Emanet hesaplarına alınır",
+			"Yedek ödeneğe aktarılır"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 20 nci maddesinin (f) bendine göre cari yılda kullanılmayan ödenekler yıl sonunda iptal edilir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "20",
+			"clause": "1-f",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-007",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "5018 sayılı Kanun'a göre kaynakların ekonomiklik, etkililik ve verimlilik esaslarına göre yönetilip yönetilmediğini değerlendirmek amacıyla yapılan bağımsız, nesnel güvence sağlama ve danışmanlık faaliyeti nedir?",
+		"options": [
+			"Ön mali kontrol",
+			"Dış denetim",
+			"Performans programı",
+			"İç denetim",
+			"Teftiş"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 63 üncü maddesi iç denetimi kamu idaresinin çalışmalarına değer katmak amacıyla yapılan bağımsız, nesnel güvence sağlama ve danışmanlık faaliyeti olarak tanımlar ve iç denetçiler tarafından yapılır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "63",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-008",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "5018 sayılı Kanun'a göre vergi, resim, harç ve benzeri mali yükümlülükler nasıl konulur, değiştirilir veya kaldırılır?",
+		"options": [
+			"Hazine ve Maliye Bakanlığı tebliğiyle",
+			"Yönetmelikle",
+			"İlgili idarenin kararıyla",
+			"Kanunla",
+			"Cumhurbaşkanı kararıyla"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 37 nci maddesine göre vergi, resim, harç ve benzeri mali yükümlülükler kanunla konulur, değiştirilir veya kaldırılır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "37",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-009",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "5018 sayılı Kanun'a göre mahalli idareler için bakanlar düzeyindeki hesap verme sorumluluğu hangi bakana aittir?",
+		"options": [
+			"Sanayi ve Teknoloji Bakanına",
+			"Hazine ve Maliye Bakanına",
+			"Çevre ve Şehircilik Bakanına",
+			"İçişleri Bakanına",
+			"Adalet Bakanına"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 10 uncu maddesine göre bu sorumluluk YÖK, ÖSYM, üniversiteler ve yüksek teknoloji enstitüleri için Milli Eğitim Bakanına, mahalli idareler için Çevre ve Şehircilik Bakanına aittir (7153 sayılı Kanunla 2018'de İçişleri yerine Çevre ve Şehircilik yazılmıştır).",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "10",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-010",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'a göre Kanuna ekli (I) sayılı cetvelde yer alan kamu idarelerinin bütçesi hangi bütçe türüdür?",
+		"options": [
+			"Düzenleyici ve denetleyici kurum bütçesi",
+			"Genel bütçe",
+			"Özel bütçe",
+			"Sosyal güvenlik kurumu bütçesi",
+			"Mahalli idare bütçesi"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 12 nci maddesine göre genel bütçe (I), özel bütçe (II), düzenleyici ve denetleyici kurum bütçesi (III), sosyal güvenlik kurumu bütçesi (IV) sayılı cetvellerde yer alan idarelerin bütçesidir. Merkezi yönetim bütçesi (I), (II) ve (III) sayılı cetvellerden oluşur.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "12",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-011",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'da sayılan bütçe ilkeleriyle ilgili aşağıdakilerden hangisi yanlıştır?",
+		"options": [
+			"Bütçelerde bütçeyi ilgilendirmeyen hususlara yer verilmez",
+			"Belirli gelirlerin belirli giderlere tahsis edilmesi esastır",
+			"Bütçeler, ait olduğu yıl başlamadan önce kabul edilmedikçe uygulanamaz",
+			"Tüm gelir ve giderler gayri safi olarak bütçelerde gösterilir",
+			"Bütçelerde gelir ve gider denkliğinin sağlanması esastır"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 13 üncü maddesinin (g) bendine göre belirli gelirlerin belirli giderlere tahsis edilmemesi esastır. Diğer ifadeler aynı maddenin (f), (h), (i) ve (j) bentlerinde yer alır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "13",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-012",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'a göre merkezi yönetim bütçe kanun teklifi Türkiye Büyük Millet Meclisine en geç ne zaman sunulur?",
+		"options": [
+			"Eylül ayı sonuna kadar",
+			"Mali yılbaşından en az yetmiş beş gün önce",
+			"Ekim ayının ilk haftası sonuna kadar",
+			"Mali yılbaşından en az kırk beş gün önce",
+			"Mali yılbaşından en az doksan gün önce"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 18 inci maddesine göre merkezi yönetim bütçe kanun teklifi mali yılbaşından en az yetmiş beş gün önce Cumhurbaşkanı tarafından TBMM'ye sunulur.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "18",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-013",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'a göre kamu idareleri bütçe gelir ve gider tekliflerini en geç ne zamana kadar Cumhurbaşkanlığına gönderir?",
+		"options": [
+			"Ekim ayının on beşine kadar",
+			"Temmuz ayı sonuna kadar",
+			"Eylül ayı sonuna kadar",
+			"Ağustos ayı sonuna kadar",
+			"Haziran ayı sonuna kadar"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 17 nci maddesine göre kamu idareleri bütçe tekliflerini gerekçeli olarak ve yetkililerince imzalanmış şekilde en geç Eylül ayı sonuna kadar Cumhurbaşkanlığına gönderir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "17",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-014",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'a göre merkezi yönetim bütçe kanununa konulabilecek yedek ödenek en fazla ne kadardır ve bu ödenekten aktarma yapmaya kim yetkilidir?",
+		"options": [
+			"Genel bütçe ödeneklerinin yüzde ikisine kadar; Cumhurbaşkanı",
+			"Genel bütçe ödeneklerinin yüzde beşine kadar; Hazine ve Maliye Bakanı",
+			"Genel bütçe ödeneklerinin yüzde ikisine kadar; Hazine ve Maliye Bakanı",
+			"Genel bütçe ödeneklerinin yüzde onuna kadar; TBMM",
+			"Genel bütçe ödeneklerinin binde beşine kadar; Cumhurbaşkanı"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 23 üncü maddesine göre genel bütçe ödeneklerinin yüzde ikisine kadar yedek ödenek konulabilir ve bu ödenekten aktarma yapmaya Cumhurbaşkanı yetkilidir. Binde beş sınırı 24 üncü maddedeki örtülü ödeneğe aittir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "23",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-015",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'a göre örtülü ödenek için bir yılda tahsis edilen ödenekler toplamı en fazla ne kadar olabilir?",
+		"options": [
+			"Genel bütçe başlangıç ödenekleri toplamının yüzde ikisi",
+			"Genel bütçe başlangıç ödenekleri toplamının binde biri",
+			"Genel bütçe başlangıç ödenekleri toplamının yüzde biri",
+			"Cumhurbaşkanlığı bütçesinin yüzde onu",
+			"Genel bütçe başlangıç ödenekleri toplamının binde beşi"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 24 üncü maddesine göre örtülü ödenek için tahsis edilen ödenekler toplamı genel bütçe başlangıç ödenekleri toplamının binde beşini geçemez; Cumhurbaşkanı ve ailesinin kişisel harcamaları ile siyasi partilerin ihtiyaçlarında kullanılamaz.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "24",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-016",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'a göre aşağıdakilerden hangisi harcama talimatında yer alması gereken bilgilerden biri DEĞİLDİR?",
+		"options": [
+			"Kullanılabilir ödenek",
+			"Hizmet gerekçesi",
+			"Yapılacak işin konusu ve tutarı",
+			"Gerçekleştirme usulü",
+			"Muhasebe yetkilisinin adı ve sicil numarası"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 32 nci maddesine göre harcama talimatında hizmet gerekçesi, işin konusu ve tutarı, süresi, kullanılabilir ödenek, gerçekleştirme usulü ile gerçekleştirmeyle görevli olanlara ilişkin bilgiler yer alır; muhasebe yetkilisine ilişkin bilgi sayılmamıştır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "32",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-017",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'a göre giderlerin gerçekleştirilmesi ne zaman tamamlanmış olur?",
+		"options": [
+			"Ödeme emri belgesinin harcama yetkilisince imzalanması ve tutarın hak sahibine ödenmesiyle",
+			"Muayene ve kabul komisyonunun tutanağı imzalamasıyla",
+			"Ödeme emri belgesinin muhasebe birimine teslim edilmesiyle",
+			"Sözleşmenin imzalanmasıyla",
+			"Harcama talimatının verilmesiyle"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 33 üncü maddesine göre giderlerin gerçekleştirilmesi, harcama yetkilisince belirlenen görevlinin düzenlediği ödeme emri belgesinin harcama yetkilisince imzalanması ve tutarın hak sahibine ödenmesiyle tamamlanır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "33",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-018",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'a göre muhasebe yetkilisi, belgesi eksik veya hatalı olan ödeme emri belgesini ne yapar?",
+		"options": [
+			"Eksikliği kendisi tamamlayarak ödemeyi yapar",
+			"Ödemeyi yapar ve durumu iç denetçiye bildirir",
+			"En geç beş iş günü içinde üst yöneticiye gönderir",
+			"En geç bir iş günü içinde gerekçesiyle birlikte harcama yetkilisine yazılı olarak gönderir",
+			"Belgeyi iptal ederek Sayıştaya bildirir"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 61 inci maddesine göre muhasebe yetkilisi ilgili mevzuatında düzenlenmiş belgeler dışında belge arayamaz; hata veya eksiklik varsa ödeme yapamaz ve belgeyi en geç bir iş günü içinde gerekçeleriyle birlikte harcama yetkilisine yazılı olarak gönderir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "61",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-019",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'a göre muhasebe yetkilisi ödeme aşamasında aşağıdakilerden hangisini kontrol etmekle yükümlü DEĞİLDİR?",
+		"options": [
+			"Harcamanın yerindeliğini ve ihtiyaca uygunluğunu",
+			"Maddi hata bulunup bulunmadığını",
+			"Hak sahibinin kimliğine ilişkin bilgileri",
+			"Ödemeye ilişkin mevzuatta sayılan belgelerin tamam olmasını",
+			"Yetkililerin imzasını"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 61 inci maddesine göre muhasebe yetkilisi ödeme aşamasında yetkililerin imzasını, belgelerin tamam olmasını, maddi hata bulunup bulunmadığını ve hak sahibinin kimliğini kontrol eder. Harcamanın yerindeliği bu kontrollerin kapsamında değildir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "61",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-020",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'a göre mahalli idarelerce hazırlanan idare faaliyet raporlarının birer örneği nereye gönderilir?",
+		"options": [
+			"Yalnızca belediye meclisine",
+			"Sayıştay ve Çevre ve Şehircilik Bakanlığına",
+			"Cumhurbaşkanlığı ve Hazine ve Maliye Bakanlığına",
+			"İç Denetim Koordinasyon Kuruluna",
+			"Sayıştay ve İçişleri Bakanlığına"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 41 inci maddesine göre mahalli idarelerin idare faaliyet raporlarının birer örneği Sayıştay ve Çevre ve Şehircilik Bakanlığına gönderilir; Bakanlık bunları esas alarak mahalli idareler genel faaliyet raporunu hazırlar.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "41",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-021",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'a göre Sayıştay, genel uygunluk bildirimini Türkiye Büyük Millet Meclisine en geç ne zaman sunar?",
+		"options": [
+			"Her yıl Haziran ayı sonuna kadar",
+			"Kesin hesap kanun teklifinin verilmesinden başlayarak en geç yetmiş beş gün içinde",
+			"Mali yılın bitiminden itibaren en geç altı ay içinde",
+			"Kesin hesap kanun teklifinin verilmesinden başlayarak en geç otuz gün içinde",
+			"Kesin hesap kanun teklifinin verilmesinden başlayarak en geç doksan gün içinde"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 43 üncü maddesine göre Sayıştay genel uygunluk bildirimini kesin hesap kanun teklifinin verilmesinden başlayarak en geç yetmiş beş gün içinde TBMM'ye sunar.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "43",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-022",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'a göre kesin hesap kanunu teklifi Türkiye Büyük Millet Meclisine en geç ne zaman sunulur?",
+		"options": [
+			"İzleyen mali yılın Haziran ayı sonuna kadar",
+			"Bütçe kanun teklifiyle birlikte Ekim ayında",
+			"İzleyen mali yılın Mart ayı sonuna kadar",
+			"İzleyen mali yılın Eylül ayı sonuna kadar",
+			"İzleyen mali yılın Ocak ayı sonuna kadar"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 42 nci maddesine göre kesin hesap kanunu teklifi Hazine ve Maliye Bakanlığınca hazırlanır ve izleyen mali yılın Haziran ayı sonuna kadar Cumhurbaşkanı tarafından TBMM'ye sunulur, bir örneği Sayıştaya gönderilir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "42",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-023",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'a göre İç Denetim Koordinasyon Kurulu hangi bakanlığa bağlıdır ve kaç üyeden oluşur?",
+		"options": [
+			"Cumhurbaşkanlığına bağlı, dokuz üye",
+			"Hazine ve Maliye Bakanlığına bağlı, beş üye",
+			"Adalet Bakanlığına bağlı, yedi üye",
+			"İçişleri Bakanlığına bağlı, beş üye",
+			"Hazine ve Maliye Bakanlığına bağlı, yedi üye"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 2018'de değişen 66 ncı maddesine göre Hazine ve Maliye Bakanlığına bağlı İç Denetim Koordinasyon Kurulu yedi üyeden oluşur.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "66",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-024",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'da belirtilen para cezalarını kim verir?",
+		"options": [
+			"İlgili kamu idaresinin üst yöneticisi",
+			"Cumhuriyet başsavcılığı",
+			"İç Denetim Koordinasyon Kurulu",
+			"Hazine ve Maliye Bakanı",
+			"Sayıştay"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 73 üncü maddesine göre bu Kanunda belirtilen para cezaları ilgili kamu idaresinin üst yöneticisi tarafından verilir ve bir aylık net ödemelerin dörtte biri oranında kesilerek tahsil edilir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "73",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-025",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "5018 sayılı Kanun'a göre merkezi yönetim kapsamındaki bir kamu idaresi kendi bütçesi içinde aktarma yapılacak tertipteki ödeneğin en fazla yüzde kaçına kadar ödenek aktarabilir?",
+		"options": [
+			"Yüzde beşine kadar",
+			"Yüzde otuzuna kadar",
+			"Yüzde onuna kadar",
+			"Yüzde yirmisine kadar",
+			"Yüzde ellisine kadar"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 21 inci maddesine göre idareler aktarma yapılacak tertipteki ödeneğin yüzde yirmisine kadar kendi bütçeleri içinde aktarma yapabilir; yüzde yirmiyi aşan aktarmaları kurum başlangıç ödenekleri toplamının yüzde yirmisini geçmemek üzere Cumhurbaşkanlığı yapar.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "21",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-026",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "5018 sayılı Kanun'a göre kamu idareleri kendi bütçeleri içinde aşağıdaki tertiplerin hangisinden diğer tertiplere ödenek aktaramaz?",
+		"options": [
+			"Cari transfer tertiplerinden",
+			"Faiz giderleri tertiplerinden",
+			"Mal ve hizmet alım giderleri tertiplerinden",
+			"Sermaye giderleri tertiplerinden",
+			"Personel giderleri tertiplerinden"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 21 inci maddesine göre personel giderleri tertiplerinden, aktarma yapılmış tertiplerden ve yedek ödenekten aktarma yapılmış tertiplerden diğer tertiplere ödenek aktarılamaz.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "21",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-027",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "5018 sayılı Kanun'a göre niteliği gereği mali yılla sınırlı tutulamayan işlerde ertesi yıla geçen yüklenmeye girişilebilmesi için hangi koşul aranır?",
+		"options": [
+			"Bütçedeki ödeneğin yüzde yirmisini aşmamak ve Hazine ve Maliye Bakanlığının iznini almak",
+			"Bütçedeki ödeneğin yüzde ellisini, izleyen yılın Haziran ayını ve on iki aylık yüklenme süresini aşmamak ve üst yöneticinin onayını almak",
+			"İzleyen yılın Aralık ayını geçmemek ve harcama yetkilisinin onayını almak",
+			"Bütçedeki ödeneğin tamamını kullanmak ve Sayıştayın onayını almak",
+			"Yüklenme süresi üç yılı aşmamak ve Cumhurbaşkanının onayını almak"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 27 nci maddesine göre bu işler için her iş itibarıyla bütçe ödeneklerinin yüzde ellisini, izleyen yılın Haziran ayını geçmemek ve yüklenme süresi on iki ayı aşmamak üzere ilgili üst yöneticinin onayıyla ertesi yıla geçen yüklenmeye girişilebilir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "27",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-028",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "5018 sayılı Kanun'un 27 nci maddesine göre aşağıdakilerden hangisi ertesi yıla geçen yüklenmeye konu olabilecek iş ve hizmetlerden biri DEĞİLDİR?",
+		"options": [
+			"Yiyecek, yakacak ve akaryakıt ihtiyaçları",
+			"Hizmet binası yapımı gibi yatırım projeleri",
+			"Temizlik ve yemek hizmetleri",
+			"Taşıtların mali sorumluluk sigortası",
+			"Temini ve korunması güç ilaç, aşı ve serum alımları"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 27 nci maddesi yiyecek, yakacak, akaryakıt, ilaç ve aşı, süreli yayın, taşıma, koruma ve güvenlik, temizlik, yemek, sigorta ve bakım işlerini sayar. Bir mali yılda tamamlanamayan yatırım projeleri ise 28 inci maddedeki gelecek yıllara yaygın yüklenmenin konusudur.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "27",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-029",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "5018 sayılı Kanun'a göre ödeme emri belgesine bağlandığı hâlde ödenemeyerek emanet hesabına alınan tutar, hangi süre içinde talep edilmezse bütçeye gelir kaydedilir?",
+		"options": [
+			"Mali yılı izleyen onuncu yılın sonuna kadar",
+			"Mali yılı izleyen ikinci yılın sonuna kadar",
+			"Ödeme emrinin düzenlendiği yılın sonuna kadar",
+			"Ödeme emrinin düzenlendiği tarihten itibaren bir yıl içinde",
+			"Malın alındığı veya hizmetin yapıldığı mali yılı izleyen beşinci yılın sonuna kadar"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 34 üncü maddesine göre malın alındığı veya hizmetin yapıldığı mali yılı izleyen beşinci yılın sonuna kadar talep edilmeyen emanet tutarları bütçeye gelir kaydedilir; gelir kaydedilen tutarlar mahkeme kararı üzerine ödenir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "34",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-030",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "5018 sayılı Kanun'a göre mutemet, ön ödeme olarak aldığı tutarın harcandığına ilişkin belgeleri ilgili kanunlarında süre belirtilmemişse ne zaman muhasebe yetkilisine vermek zorundadır?",
+		"options": [
+			"Her ikisinde de mali yıl sonuna kadar",
+			"Avanslarda bir ay, kredilerde üç ay içinde",
+			"Avanslarda on beş gün, kredilerde bir ay içinde",
+			"Avanslarda üç ay, kredilerde altı ay içinde",
+			"Avanslarda bir hafta, kredilerde bir ay içinde"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 35 inci maddesine göre mutemet kanıtlayıcı belgeleri avanslarda bir ay, kredilerde üç ay içinde muhasebe yetkilisine vermek ve artan tutarı iade etmekle yükümlüdür; süresinde mahsup edilmeyen avanslara 6183 sayılı Kanun uygulanır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "35",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-031",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "5018 sayılı Kanun'a göre sözleşmesinde belirtilmek kaydıyla yükleniciye teminat karşılığında ödenebilecek bütçe dışı avans en fazla ne kadardır?",
+		"options": [
+			"Sözleşme bedelinin tamamı",
+			"Yüklenme tutarının yüzde ellisi",
+			"Yüklenme tutarının yüzde yirmisi",
+			"Yüklenme tutarının yüzde otuzu",
+			"Yüklenme tutarının yüzde onu"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 35 inci maddesine göre sözleşmesinde belirtilmek ve yüklenme tutarının yüzde otuzunu geçmemek üzere yüklenicilere teminat karşılığında bütçe dışı avans ödenebilir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "35",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-032",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "5018 sayılı Kanun'a göre genel bütçe kapsamındaki bir kamu idaresinde muhasebe yetkilisini kim atar?",
+		"options": [
+			"Hazine ve Maliye Bakanlığı",
+			"İdarenin harcama yetkilisi",
+			"İdarenin üst yöneticisi",
+			"Cumhurbaşkanı",
+			"Sayıştay Başkanlığı"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 62 nci maddesine göre genel bütçe kapsamındaki kamu idarelerinde muhasebe yetkilisi Hazine ve Maliye Bakanlığınca, diğer kamu idarelerinde ise üst yöneticiler tarafından atanır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "62",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-033",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "5018 sayılı Kanun'a göre iç denetim raporları ve bunlar üzerine yapılan işlemler, üst yönetici tarafından en geç hangi süre içinde İç Denetim Koordinasyon Kuruluna gönderilir?",
+		"options": [
+			"Üç ay",
+			"Bir ay",
+			"İki ay",
+			"On beş gün",
+			"Altı ay"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 64 üncü maddesine göre iç denetçiler raporlarını doğrudan üst yöneticiye sunar; raporlar ve üzerine yapılan işlemler üst yönetici tarafından en geç iki ay içinde İç Denetim Koordinasyon Kuruluna gönderilir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "64",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-034",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "5018 sayılı Kanun'a göre bir bakanlıkta iç denetçi kim tarafından atanır?",
+		"options": [
+			"Üst yöneticinin teklifi üzerine Bakan tarafından, sertifikalı adaylar arasından",
+			"Üst yönetici tarafından, Bakanın onayı aranmaksızın",
+			"İç Denetim Koordinasyon Kurulu tarafından",
+			"Cumhurbaşkanı tarafından",
+			"Hazine ve Maliye Bakanlığı tarafından"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 65 inci maddesine göre iç denetçiler bakanlıklar ve bağlı idarelerde üst yöneticilerin teklifi üzerine Bakan, diğer idarelerde üst yöneticiler tarafından sertifikalı adaylar arasından atanır ve aynı usulle görevden alınır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "65",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-035",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "5018 sayılı Kanun'a göre tespit edilen kamu zararı ilgililerden nasıl tahsil edilir?",
+		"options": [
+			"Faizsiz olarak, zararın tespit edildiği tarihteki tutar üzerinden",
+			"Zararın iki katı tutarında",
+			"Zararın tespit edildiği tarihten itibaren yasal faiziyle",
+			"Yalnızca mahkeme kararı kesinleştikten sonra faizsiz olarak",
+			"Zararın oluştuğu tarihten itibaren hesaplanacak faiziyle birlikte"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 71 inci maddesine göre kontrol, denetim, inceleme, kesin hükme bağlama veya yargılama sonucunda tespit edilen kamu zararı, zararın oluştuğu tarihten itibaren ilgili mevzuatına göre hesaplanacak faiziyle birlikte ilgililerden tahsil edilir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "71",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-036",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Kamu zararı oluşturmamakla birlikte ödenek gönderme belgesindeki ödenek miktarını aşan harcama talimatı veren harcama yetkilisine 5018 sayılı Kanun'a göre hangi yaptırım uygulanır?",
+		"options": [
+			"Kınama cezası",
+			"Görevden uzaklaştırma",
+			"Harcama tutarının iki katı kadar para cezası",
+			"Bir aylık net ödemeler toplamının dörtte biri kadar kesinti",
+			"Bir aylık net ödemeler toplamının iki katı tutarına kadar para cezası"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 70 inci maddesine göre bu durumda harcama yetkilisine her türlü aylık, ödenek, zam ve tazminat dâhil bir aylık net ödemeler toplamının iki katı tutarına kadar para cezası verilir. Dörtte bir oranı, 73 üncü maddede cezanın aylıktan kesilerek tahsil edilme oranıdır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "70",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-037",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Bir kamu görevlisinin işleminden 2024 yılı Mayıs ayında kamu zararı doğmuştur. 5018 sayılı Kanun'a göre zamanaşımını kesen ve durduran hâller saklı kalmak kaydıyla bu zarar en geç hangi tarihe kadar tespit ve tahsil edilmezse zamanaşımına uğrar?",
+		"options": [
+			"31 Aralık 2029",
+			"31 Aralık 2034",
+			"Mayıs 2034",
+			"Mayıs 2029",
+			"31 Aralık 2025"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 74 üncü maddesine göre zamanaşımı, fiilin işlendiği yılı izleyen mali yılın başından (1 Ocak 2025) başlar ve onuncu yılın sonunda (31 Aralık 2034) dolar.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "74",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-038",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "5018 sayılı Kanun'a göre aşağıdaki ifadelerden hangileri doğrudur?\nI. Muhasebe yetkilisi olarak atanacakların son üç yıl içinde olumsuz sicil almamış olması gerekir.\nII. Nüfusu 25.000'in altındaki ilçe belediyelerinde muhasebe yetkilisi için en az lise mezunu olmak ve muhasebe hizmetlerinde en az dört yıl çalışmış olmak yeterlidir.\nIII. Muhasebe yetkilisi sertifikası almış olmak şartı yalnızca genel bütçeli idarelerde aranır.",
+		"options": [
+			"Yalnız I",
+			"I ve II",
+			"I ve III",
+			"II ve III",
+			"I, II ve III"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 62 nci maddesinin birinci fıkrasının (d) bendi I'i doğrular. İkinci fıkraya göre belde ve nüfusu 25.000'in altındaki ilçe belediyeleri ile mahalli idare birliklerinde (c), (d), (e), (f) şartlarıyla birlikte lise mezuniyeti ve dört yıllık çalışma yeterlidir; II doğrudur. Sertifika şartı (c) bendinde tüm muhasebe yetkilileri için aranır; III yanlıştır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "62",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-039",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "5018 sayılı Kanun'a göre mali hizmetler uzman yardımcısı kadrosuna atanabilmek için aşağıdaki şartlardan hangileri aranır?\nI. En az dört yıllık hukuk, siyasal bilgiler, iktisat, işletme veya iktisadi ve idari bilimler fakültesi mezunu olmak.\nII. Özel yarışma sınavında başarılı olmak.\nIII. Sınavın yapıldığı yılın başı itibarıyla 35 yaşını doldurmamış olmak.",
+		"options": [
+			"Yalnız I",
+			"I ve II",
+			"I ve III",
+			"II ve III",
+			"I, II ve III"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 60 ıncı maddesi I ve II'deki şartları sayar. Yaş şartı ise sınavın yapıldığı yılın başı itibarıyla 30 yaşını doldurmamış olmaktır; III yanlıştır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "60",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-040",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "5018 sayılı Kanun'a göre faaliyet raporlarıyla ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Üst yönetici, harcama yetkililerinin birim faaliyet raporlarını esas alarak idare faaliyet raporunu düzenler ve kamuoyuna açıklar.\nII. Merkezi yönetim kapsamındaki idareler, idare faaliyet raporlarının birer örneğini Sayıştaya ve Cumhurbaşkanlığına gönderir.\nIII. TBMM'deki görüşmelere üst yöneticinin veya görevlendireceği yardımcısının ilgili bakanla birlikte katılması zorunludur.",
+		"options": [
+			"Yalnız I",
+			"I ve II",
+			"I ve III",
+			"II ve III",
+			"I, II ve III"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 41 inci maddesi üç ifadeyi de içerir: üst yönetici idare faaliyet raporunu birim raporlarına dayanarak hazırlar ve açıklar; merkezi yönetim idareleri ve SGK örnekleri Sayıştay ve Cumhurbaşkanlığına gönderir; TBMM görüşmelerine üst yönetici veya yardımcısının ilgili bakanla birlikte katılması zorunludur.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "41",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-041",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "5018 sayılı Kanun'a göre harcama yetkisiyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Harcama yetkisinin devredilmesi, yetkiyi devredenin idari sorumluluğunu ortadan kaldırmaz.\nII. Kanunun verdiği yetkiye dayanarak kurul kararıyla yapılan harcamalarda harcama yetkisinden doğan sorumluluk kurula aittir.\nIII. Ödenek gönderme belgesiyle kendisine ödenek verilen harcama yetkilisi, bütçedeki toplam ödenek kadar harcama yapabilir.",
+		"options": [
+			"Yalnız I",
+			"I ve II",
+			"I ve III",
+			"II ve III",
+			"I, II ve III"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 31 inci maddesi I ve II'yi doğrular. Aynı maddeye göre ödenek gönderme belgesiyle ödenek verilen harcama yetkilileri ancak kendilerine tahsis edilen ödenek tutarında harcama yapabilir; III yanlıştır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "31",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-042",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "5018 sayılı Kanun'a göre kamu idarelerinin mali yönetim ve kontrol sistemlerini oluşturan unsurlar aşağıdakilerin hangisinde doğru olarak verilmiştir?",
+		"options": [
+			"Üst yönetici, iç denetim ve dış denetim",
+			"Muhasebe birimi, Hazine ve Maliye Bakanlığı ve Sayıştay",
+			"Harcama birimleri, muhasebe ve mali hizmetler, ön mali kontrol ve iç denetim",
+			"Harcama birimleri, Sayıştay denetimi ve teftiş kurulu",
+			"Ön mali kontrol, teftiş ve dış denetim"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 57 nci maddesine göre kamu idarelerinin mali yönetim ve kontrol sistemleri; harcama birimleri, muhasebe ve mali hizmetler ile ön mali kontrol ve iç denetimden oluşur. Sayıştayın yaptığı dış denetim bu sistemin dışındadır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "57",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-043",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Genel bütçe kapsamındaki bir bakanlığın kullanmadığı bir taşınmazın satışı söz konusudur. 5018 sayılı Kanun'a göre hangisi doğrudur?",
+		"options": [
+			"Satışa Hazine ve Maliye Bakanlığı yetkilidir ve bedel özel hesaba alınır",
+			"Satışa bakanlığın üst yöneticisi yetkilidir ve bedel bakanlık bütçesine gelir kaydedilir",
+			"Satışa Çevre ve Şehircilik Bakanlığı yetkilidir ve satış bedeli genel bütçeye gelir kaydedilir",
+			"Satışa Sayıştay onayıyla bakanlığın harcama yetkilisi yetkilidir",
+			"Satış ancak TBMM kararıyla yapılabilir"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 46 ncı maddesine göre genel bütçe kapsamındaki kamu idarelerinin her türlü taşınır ve taşınmazlarının satışına Çevre ve Şehircilik Bakanlığı yetkilidir ve satış bedelleri genel bütçeye gelir kaydedilir. Bütçe kanununda belirtilen sınırın üzerindeki taşınmazlar Cumhurbaşkanı kararıyla satılır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "46",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-044",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "5018 sayılı Kanun'a göre genel yönetim kapsamındaki kamu idareleri hangileridir?",
+		"options": [
+			"Merkezi yönetim kapsamındaki idareler ve kamu iktisadi teşebbüsleri",
+			"Mahalli idareler ve kamu kurumu niteliğindeki meslek kuruluşları",
+			"Yalnızca genel bütçeli idareler",
+			"Merkezi yönetim kapsamındaki kamu idareleri, sosyal güvenlik kurumları ve mahalli idareler",
+			"Bakanlıklar ve bağlı kuruluşları"
+		],
+		"correctIndex": 3,
+		"explanation": "5018 sayılı Kanun'un 3 üncü maddesine göre genel yönetim kapsamındaki kamu idareleri; merkezi yönetim kapsamındaki kamu idareleri, sosyal güvenlik kurumları ve mahalli idarelerden oluşur.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-045",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'daki Hazine birliği ilkesine göre (I) sayılı cetvelde yer alan kamu idarelerinin gelirleri hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Bütün gelirler Hazine veznelerine girer; bu idareler özel vezne açamaz",
+			"Her idare kendi veznesinde topladığı gelirleri harcayabilir",
+			"Gelirler Sayıştay hesabına yatırılır",
+			"Gelirlerin yarısı Hazineye, yarısı idareye aktarılır",
+			"Gelirler Merkez Bankasındaki idare hesaplarında tutulur ve idarece kullanılır"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 6 ncı maddesine göre (I) sayılı cetvelde yer alan kamu idarelerinin bütün gelirleri Hazine veznelerine girer ve bütün giderleri bu veznelerden çıkar. Bu idareler özel vezne açamaz.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-046",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "5018 sayılı Kanun'daki mali saydamlık ilkesine göre devlet tarafından sağlanan teşvik, destek ve yardımlar hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Yalnızca talep hâlinde bilgi edinme yoluyla açıklanır",
+			"Bir yılı geçmemek üzere belirli dönemler itibarıyla kamuoyuna açıklanır",
+			"Beş yılda bir kamuoyuna açıklanır",
+			"Açıklanmaz, yalnızca Sayıştay denetler",
+			"Yalnızca TBMM'ye gizli olarak raporlanır"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 7 nci maddesine göre devletin sağladığı teşvik, destek, yardım ve benzeri ödemeler, bir yılı geçmemek üzere belirli dönemler itibarıyla kamuoyuna açıklanır ve Hazine ve Maliye Bakanlığınca izlenir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "7",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-047",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'a göre Yükseköğretim Kurulu, ÖSYM ve üniversiteler için bakanlar düzeyindeki hesap verme sorumluluğu kime aittir?",
+		"options": [
+			"Millî Eğitim Bakanına",
+			"Hazine ve Maliye Bakanına",
+			"Cumhurbaşkanı Yardımcısına",
+			"Aile ve Sosyal Hizmetler Bakanına",
+			"Sanayi ve Teknoloji Bakanına"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 10 uncu maddesine göre bakanlar, bakanlıklarının ve bağlı kuruluşlarının hesap verme sorumluluğunu taşır. Yükseköğretim Kurulu, Ölçme, Seçme ve Yerleştirme Merkezi ve üniversiteler için bu sorumluluk Millî Eğitim Bakanına, mahalli idareler için ise Çevre, Şehircilik ve İklim Değişikliği Bakanına aittir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "10",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-048",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "5018 sayılı Kanun'a göre il özel idarelerinde üst yönetici kimdir?",
+		"options": [
+			"Vali",
+			"Defterdar",
+			"Mali hizmetler müdürü",
+			"İl genel meclisi başkanı",
+			"Genel sekreter"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 11 inci maddesine göre bakanlıklarda bakanlık en üst yöneticisi, diğer kamu idarelerinde en üst yönetici, il özel idarelerinde vali ve belediyelerde belediye başkanı üst yöneticidir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "11",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-049",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'da sayılan bütçe ilkelerine göre bütçeler hangi esasa göre hazırlanır?",
+		"options": [
+			"Gayri safi olarak ve izleyen beş yılın tahminleriyle",
+			"Gayri safi olarak ve izleyen iki yılın gelir ve gider tahminleriyle birlikte",
+			"Yalnızca harcama birimlerinin talepleri toplanarak",
+			"Safi olarak ve önceki iki yılın gerçekleşmeleriyle",
+			"Safi olarak ve yalnızca cari yılın tahminleriyle"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 13 üncü maddesine göre bütçeler izleyen iki yılın bütçe gelir ve gider tahminlerini de içerir; gelirler ve giderler gayri safi olarak gösterilir. Belirli gelirlerin belirli giderlere tahsis edilmemesi de bütçe ilkelerindendir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "13",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-050",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "5018 sayılı Kanun'a göre Orta Vadeli Program en geç ne zamana kadar kamuoyuna duyurulur?",
+		"options": [
+			"Haziran ayının sonuna kadar",
+			"Ekim ayının ortasına kadar",
+			"Temmuz ayının ilk haftası sonuna kadar",
+			"Mali yılbaşından yetmiş beş gün önce",
+			"Eylül ayının ilk haftası sonuna kadar"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 16 ncı maddesine göre Orta Vadeli Program en geç eylül ayının ilk haftası sonuna kadar Resmî Gazete'de yayımlanır. Bütçe Çağrısı ve Bütçe Hazırlama Rehberi ise en geç 15 Eylül'e kadar yayımlanır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "16",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-051",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "5018 sayılı Kanun'a göre TBMM, Sayıştay ve düzenleyici ve denetleyici kurumların bütçe teklifleri nasıl sunulur?",
+		"options": [
+			"Cumhurbaşkanlığına gönderilir, merkezi yönetim bütçe teklifine eklenir",
+			"Mali yılbaşından en az yetmiş beş gün önce Sayıştaya sunulur",
+			"Bu kurumlar bütçe teklifi hazırlamaz",
+			"Hazine ve Maliye Bakanlığı aracılığıyla TBMM'ye sunulur",
+			"Eylül ayı sonuna kadar doğrudan TBMM'ye sunulur"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 18 inci maddesine göre TBMM, Sayıştay ve düzenleyici ve denetleyici kurumlar bütçe tekliflerini eylül ayı sonuna kadar doğrudan TBMM'ye sunar. Merkezi yönetim bütçe kanunu teklifi ise mali yılbaşından en az yetmiş beş gün önce Cumhurbaşkanınca TBMM'ye sunulur.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "18",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-052",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "5018 sayılı Kanun'a göre bütçe kanunu yeni mali yılın başına kadar yürürlüğe giremezse ve geçici bütçe kanunu da çıkarılamazsa ne olur?",
+		"options": [
+			"Önceki yılın bütçesi, ödenekleri yeniden değerleme oranında artırılarak uygulanır",
+			"Cumhurbaşkanı kararnameyle bütçe yürürlüğe konur",
+			"Bir önceki yılın bütçesi aynen uygulanır",
+			"Hazine ve Maliye Bakanlığı geçici ödenek tahsis eder",
+			"Kamu idareleri harcama yapamaz"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 19 uncu maddesine göre bütçe kanunu süresinde yürürlüğe giremezse geçici bütçe kanunu çıkarılır. Geçici bütçe kanunu da çıkarılamazsa yeni bütçe kabul edilinceye kadar önceki yılın bütçesi, yeniden değerleme oranına göre artırılarak uygulanır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "19",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-053",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "5018 sayılı Kanun'a göre yatırım programı ne zaman ve hangi işlemle yayımlanır?",
+		"options": [
+			"Bütçe kanunu teklifiyle birlikte Cumhurbaşkanlığı genelgesiyle",
+			"Bütçe kanunuyla birlikte TBMM kararıyla",
+			"Her idarenin kendi üst yöneticisinin onayıyla",
+			"Mali yılın ilk üç ayı içinde Hazine ve Maliye Bakanlığı tebliğiyle",
+			"Bütçe kanununun yürürlüğe girmesinden itibaren on beş gün içinde Cumhurbaşkanı kararıyla Resmî Gazete'de"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 19 uncu maddesine göre yatırım programı, merkezi yönetim bütçe kanununun yürürlüğe girdiği tarihten itibaren on beş gün içinde Cumhurbaşkanı kararıyla Resmî Gazete'de yayımlanır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "19",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-054",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'a göre merkez harcama yetkilileri merkez dışındaki birimlere hangi belgeyle ödenek gönderir?",
+		"options": [
+			"Bütçe Aktarma Belgesi",
+			"Ayrıntılı Harcama Programı",
+			"Harcama Talimatı",
+			"Ödenek Gönderme Belgesi",
+			"Ödeme Emri Belgesi"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 22 nci maddesine göre merkez harcama yetkilileri, merkez dışındaki harcama yetkililerine kullanmaları için ödenek gönderme belgesiyle ödenek gönderir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "22",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-055",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "5018 sayılı Kanun'a göre kamu idareleri, yatırım projelerinin uygulama sonuçlarını en geç ne zamana kadar ilgili kurumlara gönderir?",
+		"options": [
+			"Mali yıl sonuna kadar yalnızca Cumhurbaşkanlığına",
+			"İzleyen yılın mart ayı sonuna kadar Sayıştay, Cumhurbaşkanlığı ve Hazine ve Maliye Bakanlığına",
+			"Her üç ayda bir Sayıştaya",
+			"İzleyen yılın ocak ayı içinde kamuoyuna",
+			"İzleyen yılın haziran ayı sonuna kadar yalnızca TBMM'ye"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 25 inci maddesine göre kamu idareleri yatırım projelerinin uygulama sonuçlarını izleyen yılın mart ayı sonuna kadar Sayıştay, Cumhurbaşkanlığı ve Hazine ve Maliye Bakanlığına gönderir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "25",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-056",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "5018 sayılı Kanun'a göre bütçede ödeneği bulunmayan bir iş için yüklenmeye girişilmesi hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Yalnızca yatırım projelerinde yüklenmeye girişilebilir",
+			"Üst yönetici onayıyla yüklenmeye girişilebilir",
+			"Ertesi yıl ödeneğinden karşılanmak üzere yüklenmeye girişilebilir",
+			"Ödeneği bulunmayan iş için yüklenmeye girişilemez",
+			"Harcama yetkilisinin yazılı talimatıyla yüklenmeye girişilebilir"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 26 ncı maddesine göre bütçede ödeneği bulunmayan iş için yüklenmeye girişilemez ve yüklenmeler mali yılla sınırlıdır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "26",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-057",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "5018 sayılı Kanun'a göre gelecek yıllara yaygın yüklenmeler kapsamında kiralama ve finansal kiralama işlerinin süresi hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Kiralamada üç, finansal kiralamada dört yılı geçemez; Cumhurbaşkanı bu süreleri beş katına kadar artırabilir",
+			"Her ikisinde de beş yılı geçemez ve süre artırılamaz",
+			"Kiralamada on, finansal kiralamada yirmi yılı geçemez",
+			"Kiralamada bir, finansal kiralamada iki yılı geçemez",
+			"Süreleri üst yönetici sınırsız olarak belirler"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 28 inci maddesine göre kiralama ve benzeri işler üç yılı, finansal kiralama dört yılı geçmemek üzere üst yönetici onayıyla gelecek yıllara yaygın yüklenmeye konu edilebilir. Cumhurbaşkanı bu süreleri beş katına kadar artırmaya yetkilidir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "28",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-058",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'a göre kamu idarelerinin dernek, vakıf ve benzeri kuruluşlara yardım yapabilmesi hangi şarta bağlıdır?",
+		"options": [
+			"Kuruluşun kamuya yararlı sayılmış olması",
+			"Bütçelerinde ödenek öngörülmüş olması",
+			"Yardımın her yıl kanunla belirlenmesi",
+			"Sayıştayın ön izin vermesi",
+			"İçişleri Bakanlığının uygun görüşü"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 29 uncu maddesine göre kanuni dayanak olmadan kamu kaynağı kullandırılamaz. Kamu idareleri bütçelerinde öngörülmüş olmak kaydıyla dernek, vakıf ve benzeri kuruluşlara yardım yapabilir; usul ve esaslar Cumhurbaşkanınca çıkarılan yönetmelikle belirlenir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "29",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-059",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'a göre kamu idareleri bütçelerinin ilk altı aylık uygulama sonuçlarını ne zaman kamuoyuna açıklar?",
+		"options": [
+			"Haziran ayı sonunda",
+			"Ağustos ayı içinde",
+			"Mali yıl sonunda",
+			"Temmuz ayı içinde",
+			"Eylül ayının ilk haftasında"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 30 uncu maddesine göre kamu idareleri bütçelerinin ilk altı aylık uygulama sonuçlarını, beklentileri ve hedeflerle birlikte temmuz ayı içinde kamuoyuna açıklar.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "30",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-060",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'a göre bütçeye konulan özel ödenek ile ilgili aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Tahsil edilen özel gelir tutarını geçemez",
+			"Yalnızca personel giderlerine kullanılabilir",
+			"Tahsil edilen özel gelirin iki katına kadar kullanılabilir",
+			"Yıl sonunda tamamı genel bütçeye aktarılır",
+			"Özel gelir tahsil edilmese de tamamı harcanabilir"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 39 uncu maddesine göre özel gelir karşılığında bütçeye konulan özel ödenekler, tahsil edilen özel gelir tutarını geçemez.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "39",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-061",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "5018 sayılı Kanun'a göre bağış ve yardımlarla ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Kamu idareleri yürüttükleri kamu hizmetleri karşılığında bağış toplayamaz.\nII. Şartlı bağışların ödenekleri amacı gerçekleşinceye kadar ertesi yıla devredilebilir.\nIII. İki yıl devredilip harcanmayan şartlı bağış ödenekleri genel bütçeli idarelerde Sayıştayca iptal edilir.",
+		"options": [
+			"Yalnız I",
+			"I ve II",
+			"I ve III",
+			"II ve III",
+			"I, II ve III"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 40 ıncı maddesine göre kamu idareleri kamu hizmetleri karşılığında bağış toplayamaz. Şartlı bağış ödenekleri amacı gerçekleşinceye kadar ertesi yıla devredilebilir. İki yıl devredip harcanmayan ödenekleri genel bütçeli idarelerde Cumhurbaşkanı, diğer idarelerde üst yönetici iptal eder; Sayıştayın böyle bir yetkisi yoktur. Bu nedenle I ve II doğrudur.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "40",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-062",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'a göre genel bütçe kapsamındaki kamu idarelerinin edindiği taşınmazlar kimin adına tescil edilir?",
+		"options": [
+			"İlgili belediye adına",
+			"Çevre, Şehircilik ve İklim Değişikliği Bakanlığı adına",
+			"Hazine adına",
+			"Taşınmazı edinen idarenin adına",
+			"Sayıştay adına"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 45 inci maddesine göre genel bütçe kapsamındaki kamu idarelerinin edindiği taşınmazlar Hazine adına, diğer kamu idarelerinin edindiği taşınmazlar ise kendi tüzel kişilikleri adına tescil edilir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "45",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-063",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "5018 sayılı Kanun'a göre kamu idarelerinin taşınmazlarını birbirlerine tahsisi hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Tahsis yalnızca genel bütçeli idareler arasında yapılabilir",
+			"Kamu idareleri ve köy tüzel kişilikleri arasında bedelsiz tahsis yapılabilir",
+			"Tahsis edilen taşınmaz başka amaçla serbestçe kullanılabilir",
+			"Tahsis yalnızca kira karşılığında yapılabilir",
+			"Tahsis için TBMM kararı gerekir"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 47 nci maddesine göre kamu idarelerinin mülkiyetinde veya kullanımında bulunan taşınmazlar, diğer kamu idarelerine ve köy tüzel kişiliklerine bedelsiz tahsis edilebilir. Tahsis edilen taşınmaz tahsis amacı dışında kullanılamaz.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "47",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-064",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "5018 sayılı Kanun'a göre taşınır mallardaki olağan yıpranma ve fireden dolayı sorumluluk hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Taşınırın teslim edildiği görevli her durumda sorumludur",
+			"Fire bedeli görevlinin aylığından kesilir",
+			"Olağan yıpranma ve fireden dolayı sorumluluk aranmaz",
+			"Sorumluluk harcama yetkilisine aittir",
+			"Sorumluluk muhasebe yetkilisine aittir"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 48 inci maddesine göre taşınırları teslim alan görevliler bunların korunmasından ve kötü kullanımdan doğan zararlardan sorumludur; ancak olağan yıpranma ve fireden dolayı sorumluluk aranmaz.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "48",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-065",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'a göre genel yönetim kapsamındaki idarelerin muhasebe standartlarını belirlemek üzere hangi kurul oluşturulmuştur?",
+		"options": [
+			"Kamu Gözetimi Kurumu bünyesinde Kamu Muhasebe Kurulu",
+			"Cumhurbaşkanlığı bünyesinde Mali Standartlar Kurulu",
+			"İç Denetim Koordinasyon Kurulu",
+			"Hazine ve Maliye Bakanlığı bünyesinde Devlet Muhasebesi Standartları Kurulu",
+			"Sayıştay bünyesinde Muhasebe Denetim Kurulu"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 49 uncu maddesine göre genel yönetim kapsamındaki idarelerin muhasebe standartlarını belirlemek üzere Hazine ve Maliye Bakanlığı bünyesinde Devlet Muhasebesi Standartları Kurulu oluşturulmuştur. Kurulun belirlediği standartlar Resmî Gazete'de yayımlanır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "49",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-066",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "5018 sayılı Kanun'a göre bütçe gelir ve giderlerinin muhasebeleştirilmesi ve mahsup işlemleri hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Mahsup süresi hiçbir şekilde uzatılamaz",
+			"Mahsup işlemleri mali yılın bitimini izleyen bir ay içinde yapılır; zorunlu hâllerde bu süre bütçe giderleri için bir ay, diğer işlemler için iki ay uzatılabilir",
+			"Mahsup işlemleri mali yılın son günü tamamlanmak zorundadır",
+			"Mahsup işlemleri izleyen yılın haziran ayı sonuna kadar yapılır",
+			"Mahsup işlemleri Sayıştayın onayıyla izleyen yıl içinde yapılır"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 51 inci maddesine göre gelirler tahsil edildiği, giderler ödendiği mali yılın hesaplarına kaydedilir; mahsup işlemleri mali yılın bitimini izleyen bir ay içinde yapılır. Zorunlu hâllerde Hazine ve Maliye Bakanlığı bu süreyi bütçe giderleri için bir ay, diğer işlemler için iki ay uzatabilir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "51",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-067",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "5018 sayılı Kanun'a göre mali istatistiklerin yayımlanma sıklığı bakımından aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Her ikisi de aylık yayımlanır",
+			"Her ikisi de yıllık yayımlanır",
+			"Merkezi yönetim mali istatistikleri üçer aylık, genel yönetim mali istatistikleri yıllık yayımlanır",
+			"Merkezi yönetim mali istatistikleri altı aylık, genel yönetim mali istatistikleri yıllık yayımlanır",
+			"Merkezi yönetim mali istatistikleri aylık, genel yönetim mali istatistikleri üçer aylık yayımlanır"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 53 üncü maddesine göre Hazine ve Maliye Bakanlığı merkezi yönetim mali istatistiklerini aylık, genel yönetim mali istatistiklerini ise üçer aylık olarak yayımlar.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "53",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-068",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'a göre iç denetim standartlarını hangi kurul belirler?",
+		"options": [
+			"Devlet Denetleme Kurulu",
+			"Sayıştay",
+			"İç Denetim Koordinasyon Kurulu",
+			"Hazine ve Maliye Bakanlığı",
+			"Devlet Muhasebesi Standartları Kurulu"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 55 inci maddesine göre mali yönetim ve kontrol standartları Hazine ve Maliye Bakanlığınca, iç denetim standartları ise İç Denetim Koordinasyon Kurulunca belirlenir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "55",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-069",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "5018 sayılı Kanun'a göre ön mali kontrol görevini yürüten personel ile ilgili aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Gerçekleştirme görevlisi olarak ödeme belgelerini hazırlar",
+			"İç denetçi olarak da görev yapmak zorundadır",
+			"Muhasebe yetkilisi mutemedi olarak görevlendirilebilir",
+			"Aynı zamanda harcama yetkilisi olarak görev yapabilir",
+			"Mali işlem sürecinde görev alamaz"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 60 ıncı maddesine göre harcama yetkilisi ile muhasebe yetkilisi görevleri aynı kişide birleşemez; ön mali kontrol görevini yürütenler de mali işlem sürecinde görev alamaz.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "60",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-070",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'a göre Sayıştayın denetimi kim tarafından yapılır?",
+		"options": [
+			"Hazine ve Maliye Bakanlığı müfettişleri tarafından",
+			"Devlet Denetleme Kurulu tarafından",
+			"Sayıştayın kendi iç denetçileri tarafından",
+			"Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı tarafından",
+			"TBMM Başkanlık Divanınca görevlendirilen komisyon tarafından"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 69 uncu maddesine göre Sayıştayın denetimi, TBMM Başkanlık Divanınca görevlendirilen komisyon tarafından yapılır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "69",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-071",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "5018 sayılı Kanun'a göre bu konuda yetkili olmayan kişilerin kamu idareleri adına tahsilat veya ödeme yapması hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Muhasebe yetkilisinin uygun görüşüyle yapılabilir",
+			"Üst yöneticinin sözlü talimatıyla yapılabilir",
+			"Yetkisiz tahsilat ve ödeme yapılamaz",
+			"Tutar sınırına kadar yapılabilir",
+			"Acil hâllerde yapılabilir"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 72 nci maddesine göre kamu idareleri adına yetkisiz olarak tahsilat ve ödeme yapılamaz; bu işler yalnızca mevzuatla yetkilendirilmiş görevlilerce yürütülür.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "72",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-072",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "5018 sayılı Kanun'a göre mahalli idarelerde mali yönetim ve iç kontrol bakımından ciddi zaaf görülmesi hâlinde teftişi kim yaptırır?",
+		"options": [
+			"İçişleri Bakanı",
+			"Hazine ve Maliye Bakanı",
+			"Çevre, Şehircilik ve İklim Değişikliği Bakanı",
+			"Sayıştay Başkanı",
+			"İç Denetim Koordinasyon Kurulu Başkanı"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 77 nci maddesine göre mahalli idarelerde, valinin veya belediye başkanının talebi ya da Cumhurbaşkanının onayıyla İçişleri Bakanı teftiş ettirir. Teftiş raporunun bir örneği İç Denetim Koordinasyon Kuruluna ve ilgili vali veya belediye başkanına gönderilir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "77",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-073",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "5018 sayılı Kanun'a göre hasılat payı ve gelir fazlalarının aktarılması hakkında aşağıdaki ifadelerden hangileri doğrudur?\nI. Kamu iktisadi teşebbüslerinden gayrisafi hasılatlarının yüzde on beşine kadar hasılat payı alınabilir.\nII. Düzenleyici ve denetleyici kurumların gelir fazlaları üç ayda bir genel bütçeye aktarılır.\nIII. Hasılat payı alınması yalnızca TBMM kararıyla mümkündür.",
+		"options": [
+			"Yalnız I",
+			"I ve II",
+			"I ve III",
+			"II ve III",
+			"I, II ve III"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 78 inci maddesine göre kamu iktisadi teşebbüsleri ve kamu şirketlerinden gayrisafi hasılatlarının yüzde on beşine kadar hasılat payı alınabilir. Düzenleyici ve denetleyici kurumların gelir fazlaları üç ayda bir, izleyen ayın on beşine kadar genel bütçeye aktarılır. Hasılat payı TBMM kararına bağlı değildir. Bu nedenle I ve II doğrudur.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "78",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-074",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "5018 sayılı Kanun'a göre 6183 sayılı Kanun kapsamı dışındaki kamu alacakları hangi durumda silinebilir?",
+		"options": [
+			"Borçlunun talebi hâlinde her durumda",
+			"Yalnızca Sayıştay kararıyla",
+			"Takip ve tahsil giderinin alacaktan fazla olacağı anlaşıldığında ya da zaruri veya mücbir sebeplerle tahsil imkânı kalmadığında",
+			"Borçlunun kamu görevlisi olması hâlinde",
+			"Alacak beş yıl içinde tahsil edilemezse kendiliğinden"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 79 uncu maddesine göre 6183 sayılı Kanun kapsamı dışındaki kamu alacaklarından, zaruri veya mücbir sebeplerle tahsil imkânı kalmayanlar ile takip ve tahsil giderinin alacaktan fazla olacağı anlaşılanlar silinebilir. Merkezi yönetim bütçe kanununda belirtilen tutarlara kadar silmeye üst yönetici yetkilidir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "79",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-075",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'un 1 inci maddesinde belirtilen amaç bakımından aşağıdakilerden hangisi yer almaz?",
+		"options": [
+			"Kamu kaynaklarının etkili, ekonomik ve verimli bir şekilde elde edilmesini ve kullanılmasını sağlamak",
+			"Kamu bütçelerinin hazırlanmasını ve uygulanmasını düzenlemek",
+			"Malî işlemlerin muhasebeleştirilmesini, raporlanmasını ve malî kontrolü düzenlemek",
+			"Kamu harcamalarını her yıl nominal olarak azaltmak",
+			"Hesap verebilirliği ve malî saydamlığı sağlamak"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 1 inci maddesine göre amaç, kalkınma planları ve programlardaki politika ve hedefler doğrultusunda kamu kaynaklarının etkili, ekonomik ve verimli elde edilmesi ve kullanılmasını, hesap verebilirliği ve malî saydamlığı sağlamak üzere kamu malî yönetiminin yapısını, bütçelerin hazırlanması ve uygulanmasını, muhasebeleştirme, raporlama ve malî kontrolü düzenlemektir. Harcamaların nominal olarak azaltılması sayılmamıştır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-076",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'un 4 üncü maddesine göre aşağıdakilerden hangisi kamu maliyesinin kapsamında sayılmamıştır?",
+		"options": [
+			"Özel sektörde istihdamın artırılması",
+			"Gelirlerin toplanması",
+			"Kamunun varlık ve borçları ile diğer yükümlülüklerinin yönetimi",
+			"Harcamaların yapılması",
+			"Açıkların finansmanı"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 4 üncü maddesine göre kamu maliyesi; gelirlerin toplanması, harcamaların yapılması, açıkların finansmanı, kamunun varlık ve borçları ile diğer yükümlülüklerinin yönetimini kapsar.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-077",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "5018 sayılı Kanun'a göre kamu maliyesi hangi esaslara göre yürütülür?",
+		"options": [
+			"Özerklik ve özel bütçe esaslarına göre",
+			"Merkezden ve yerinden yönetim esaslarına göre",
+			"Yalnızca merkezden yönetim esasına göre",
+			"Yalnızca yerinden yönetim esasına göre",
+			"Yetki genişliği ve hiyerarşi esaslarına göre"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 4 üncü maddesinin ikinci fıkrasına göre kamu maliyesi merkezden ve yerinden yönetim esaslarına göre yürütülür. Kamu idarelerinin görevleri kanunlarda veya Cumhurbaşkanlığı kararnamelerinde açıkça belirlenir ve kaynakların dağıtımında esas alınır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "4",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-078",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "5018 sayılı Kanun'un 5 inci maddesinde sayılan kamu maliyesinin temel ilkeleri bakımından aşağıdakilerden hangisi yanlıştır?",
+		"options": [
+			"Kamu malî yönetimi Türkiye Büyük Millet Meclisinin bütçe hakkına uygun şekilde yürütülür",
+			"Maliyet-fayda ve maliyet-etkinlik analizlerinin yapılması idarelerin takdirine bırakılmıştır",
+			"Kamu maliyesi, kamu görevlilerinin hesap verebilmelerini sağlayacak şekilde uygulanır",
+			"Kamu malî yönetimi malî disiplini sağlar",
+			"Kamu malî yönetimi uyumlu bir bütün olarak oluşturulur ve yürütülür"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 5 inci maddesinin (g) bendine göre mal ve hizmet üretimi ile ihtiyaçların karşılanmasında maliyet-fayda veya maliyet-etkinlik ile gerekli görülen diğer ekonomik ve sosyal analizlerin yapılması esastır; bu analizler idarenin takdirine bırakılmamıştır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-079",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'a göre kamu maliyesi ilkelerinin uygulanmasına ilişkin usul ve esaslar kim tarafından belirlenir ve izlenir?",
+		"options": [
+			"Türkiye Büyük Millet Meclisi Plan ve Bütçe Komisyonu tarafından",
+			"Sayıştay tarafından",
+			"Her kamu idaresinin üst yöneticisi tarafından",
+			"Cumhurbaşkanı tarafından",
+			"İç Denetim Koordinasyon Kurulu tarafından"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 5 inci maddesinin son fıkrasına göre ilgili kanunlardaki hükümler saklı kalmak kaydıyla, kamu maliyesi ilkelerinin uygulanmasına ilişkin usul ve esaslar Cumhurbaşkanı tarafından belirlenir ve izlenir.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "5",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-080",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "5018 sayılı Kanun'un hesap verme sorumluluğunu düzenleyen 8 inci maddesine göre kamu kaynağının elde edilmesi ve kullanılmasında görevli ve yetkili olanlar kime hesap vermek zorundadır?",
+		"options": [
+			"Yalnızca bağlı oldukları bakana",
+			"Yetkili kılınmış mercilere",
+			"Yalnızca Hazine ve Maliye Bakanlığına",
+			"Yalnızca Sayıştaya",
+			"Yalnızca kamuoyuna"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 8 inci maddesine göre her türlü kamu kaynağının elde edilmesi ve kullanılmasında görevli ve yetkili olanlar; kaynakların etkili, ekonomik, verimli ve hukuka uygun elde edilmesinden, kullanılmasından, muhasebeleştirilmesinden, raporlanmasından ve kötüye kullanılmaması için önlem alınmasından sorumludur ve yetkili kılınmış mercilere hesap vermek zorundadır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-5018-081",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-mali-yonetimi-ve-kontrol",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "5018 sayılı Kanun'a göre kamu zararı nasıl tanımlanmıştır?",
+		"options": [
+			"Gelir tahminlerinin gerçekleşen gelirden yüksek olması",
+			"Bütçede ödeneği bulunmayan her türlü harcama",
+			"Kamu kaynağının yalnızca kasten eksilmesine neden olunması",
+			"Kamu idaresinin bütçe hedeflerine ulaşamaması",
+			"Kamu görevlilerinin kasıt, kusur veya ihmallerinden kaynaklanan mevzuata aykırı karar, işlem veya eylemleri sonucunda kamu kaynağında artışa engel veya eksilmeye neden olunması"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 71 inci maddesine göre kamu zararı; kamu görevlilerinin kasıt, kusur veya ihmallerinden kaynaklanan mevzuata aykırı karar, işlem veya eylemleri sonucunda kamu kaynağında artışa engel veya eksilmeye neden olunmasıdır.",
+		"legalRef": {
+			"law": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+			"lawId": "5018",
+			"article": "71",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5018.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "5018 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7521 sayılı Kanunla eklenen ek madde 9 dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"5018",
+			"kamu-mali-yonetimi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	}
+]

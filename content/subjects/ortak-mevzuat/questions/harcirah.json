@@ -1,0 +1,2352 @@
+[
+	{
+		"id": "om-harcirah-001",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6245 sayılı Harcırah Kanunu'na göre aşağıdakilerden hangisi harcırahın unsurlarından biri DEĞİLDİR?",
+		"options": [
+			"Aile masrafı",
+			"Yer değiştirme masrafı",
+			"Fazla çalışma ücreti",
+			"Gündelik (yevmiye)",
+			"Yol masrafı"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 5 inci maddesine göre harcırah yol masrafı, yevmiye, aile masrafı ve yer değiştirme masrafını kapsar; ilgili bunlardan birine, birkaçına veya tamamına hak kazanabilir. Fazla çalışma ücreti harcırahın unsuru değildir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-002",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6245 sayılı Kanun'a göre harcırah bakımından \"aile fertleri\" kavramına aşağıdakilerden hangisi GİRMEZ?",
+		"options": [
+			"Memurun bakmakla yükümlü olmadığı yetişkin çocuğu",
+			"Bakmakla yükümlü olduğu kız kardeşi",
+			"Bakmakla yükümlü olduğu torunu",
+			"Bakmakla yükümlü olduğu annesi",
+			"Olay sırasında evlilik bağıyla bağlı olduğu eşi"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 3 üncü maddesinin (e) bendi aile fertlerini; harcırah verilmesini gerektiren olay sırasında evlilik bağıyla bağlı olunan eş ile bakmakla yükümlü olunan usul (anne, baba gibi üstsoy), füru (çocuk, torun gibi altsoy) ve erkek ve kız kardeşler olarak tanımlar. Bakmakla yükümlü olunmayan kişi kapsamda değildir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "3",
+			"clause": "e",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-003",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6245 sayılı Kanun'un tanımlarına göre \"memur\" kavramı aşağıdakilerden hangisini kapsamaz?",
+		"options": [
+			"Personel kanunlarına göre aylık alan genel idari hizmetler sınıfı personelini",
+			"Yardımcı hizmetler sınıfına dahil personeli",
+			"Personel kanunlarına göre aylık alan sağlık hizmetleri sınıfı personelini",
+			"Personel kanunlarına göre aylık alan teknik hizmetler sınıfı personelini",
+			"Personel kanunlarına göre aylık alan eğitim ve öğretim hizmetleri sınıfı personelini"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 3 üncü maddesinin (c) bendi memuru personel kanunlarına göre aylık alan kimseler olarak tanımlar ve yardımcı hizmetler sınıfına dahil personeli hariç tutar. Bu personel (d) bendine göre \"hizmetli\" sayılır.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "3",
+			"clause": "c",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-004",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6245 sayılı Kanun'a göre büyükşehir belediyesi bulunan illerde \"memuriyet mahalli\" belirlenirken esas alınan sınır aşağıdakilerden hangisidir?",
+		"options": [
+			"İl mülki sınırları içinde kalmak kaydıyla, asıl görev yerinin veya ikametgâhın bulunduğu ilçe belediye sınırları",
+			"Yalnızca il merkezindeki merkez ilçe belediye sınırları",
+			"Büyükşehir belediyesinin tüm sınırları",
+			"Valiliğin belirlediği hizmet bölgesi sınırları",
+			"Görev yerine elli kilometre mesafedeki yerleşim yerleri"
+		],
+		"correctIndex": 0,
+		"explanation": "2014'te değişen 3 üncü maddenin (g) bendine göre büyükşehir belediyesi olan illerde, il mülki sınırları içinde kalmak kaydıyla memur ve hizmetlinin asıl görevli olduğu veya ikametgâhının bulunduğu ilçe belediye sınırları içinde kalan ve yerleşim bakımından bütünlük arz eden yerler memuriyet mahallidir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "3",
+			"clause": "g",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-005",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6245 sayılı Kanun'a göre Cumhurbaşkanının yurt içi ve yurt dışı seyahatlerine ilişkin masraflar nasıl ödenir?",
+		"options": [
+			"Yalnızca yol masrafı ödenir, gündelik ödenmez",
+			"Birinci derece memur gündeliğinin iki katı üzerinden ödenir",
+			"Bütçe kanunuyla belirlenen yurt dışı gündeliği üzerinden ödenir",
+			"Bu Kanun hükümlerine tabi tutulmaksızın ödenir",
+			"Türkiye Büyük Millet Meclisi kararıyla ödenir"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 2 nci maddesine göre Cumhurbaşkanının (Kanun metnindeki ifadeyle Reisicumhurun) memleket içi ve dışındaki seyahatleri dolayısıyla yapılan bütün masraflar bu Kanun hükümlerine tabi tutulmaksızın ödenir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-006",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6245 sayılı Kanun'un 4 üncü maddesine göre aşağıdakilerden hangisine harcırah verilmez?",
+		"options": [
+			"Cezaen olmamak üzere görevine son verilen hizmetliye",
+			"Disiplin cezası sonucu memuriyetten çıkarılan memura",
+			"Milli ve resmi spor temasları dolayısıyla seyahat eden sporcuya",
+			"Kadrosuzluk dolayısıyla açıkta kalan memura",
+			"Memur olmamakla beraber kurumca geçici bir görevle görevlendirilen kişiye"
+		],
+		"correctIndex": 1,
+		"explanation": "4 üncü madde kadrosuzluk dolayısıyla açıkta kalan memurlara, geçici görevle görevlendirilen memur olmayanlara, cezaen olmamak üzere görevine son verilen hizmetlilere ve milli ve resmi spor temaslarında sporcu ve idarecilere harcırah verileceğini sayar. Disiplin cezası sonucu memuriyetten çıkarılan memur sayılmamıştır.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-007",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6245 sayılı Kanun'a göre harcırah, aksine hüküm bulunmadıkça hangi yol ve taşıt araçları üzerinden verilir?",
+		"options": [
+			"Gidip gelmeye en uygun ve kullanılması mutat olan yol ve taşıt araçları",
+			"Memurun tercih ettiği yol ve taşıt araçları",
+			"En kısa süren yol ve en hızlı taşıt aracı",
+			"En ucuz yol ve taşıt aracı, her durumda otobüs",
+			"İta amirinin her yolculuk için ayrıca seçeceği yol ve taşıt araçları"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 6 ncı maddesinin birinci fıkrasına göre harcırah, aksine hüküm bulunmadıkça gidip gelmeye en uygun ve kullanılması mutat olan yol ve taşıt araçları üzerinden verilir. Bu yolda hem muayyen hem gayrimuayyen tarifeli taşıt varsa muayyen tarifeli taşıt esas alınır.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-008",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Bir memurun, işin gereği olarak mutat yolun dışındaki bir yoldan ya da kullanılması gereken taşıt dışındaki bir araçla yolculuk yapması zorunlu olmuştur. 6245 sayılı Kanun'a göre bu masrafların kabulü neye bağlıdır?",
+		"options": [
+			"Yetkili amirin önceden verilmiş yazılı bir emrinin bulunmasına",
+			"Sayıştayın uygun görüşüne",
+			"Masrafın gündelik tutarını aşmamasına",
+			"Kurum müfettişinin sonradan onayına",
+			"Yolculuk sonrasında memurun yazılı beyanına"
+		],
+		"correctIndex": 0,
+		"explanation": "6 ncı maddenin dördüncü fıkrasına göre bu masrafların kabulü merkezde ita amirinin veya bu durumdaki amirlerin, taşrada kurumun ita amiri durumundaki kişinin veya mahallin en büyük askeri ve mülki amirinin önceden verilmiş yazılı bir emri bulunmasına bağlıdır.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "6",
+			"clause": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-009",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "6245 sayılı Kanun'a göre işin veya hizmetin gerektirdiği durumlarda uçak kiralanarak seyahat edilebilmesi için aşağıdaki koşullardan hangisi aranır?",
+		"options": [
+			"Tarifeli uçak seferinin bulunmaması ve vali onayı alınması",
+			"Kiralama bedelinin tarifeli uçak bileti toplamını aşmaması",
+			"Seyahatin yurt içinde olması ve ilgili Bakanın veya misafir yabancı Bakanın bizzat katılması",
+			"Seyahatin yurt dışında olması ve heyette en az beş kişi bulunması",
+			"Seyahatin acil olması ve kurum üst yöneticisinin katılması"
+		],
+		"correctIndex": 2,
+		"explanation": "6 ncı maddeye 1988'de eklenen fıkraya göre uçak kiralanarak seyahat, işin veya hizmetin gerekli kıldığı durumlarda, seyahatin yurt içinde olması ve bu seyahate ilgili Bakanın veya misafir yabancı Bakanın bizzat katılması hâllerinde mümkündür.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "6",
+			"clause": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-010",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6245 sayılı Kanun'a göre terfi suretiyle atanan memurun harcırahı hangi aylık derecesi üzerinden ödenir?",
+		"options": [
+			"Eski ve yeni derecenin ortalaması",
+			"Kazanılmış hak aylık derecesinin bir alt derecesi",
+			"Terfi ettiği aylık derecesi",
+			"Kurumun belirleyeceği derece",
+			"Terfiden önceki aylık derecesi"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 7 nci maddesinin üçüncü fıkrasına göre terfi suretiyle atananların harcırahı terfi ettikleri aylık derecesi üzerinden ödenir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "7",
+			"clause": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-011",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "6245 sayılı Kanun'a göre gündelik ile çalışan hizmetlilerin harcırahı nasıl hesaplanır?",
+		"options": [
+			"Gündeliklerinin yarısı üzerinden",
+			"Gündeliklerinin 30 katına en yakın memur aylık tutarı üzerinden",
+			"Asgari ücretin iki katı üzerinden",
+			"Gündeliklerinin 20 katına en yakın memur aylık tutarı üzerinden",
+			"Birinci derece memur aylığı üzerinden"
+		],
+		"correctIndex": 1,
+		"explanation": "7 nci maddenin ikinci fıkrasına göre gündelik ile çalışanların harcırahı gündeliklerinin 30 katına en yakın memur aylık tutarı üzerinden hesaplanır. Ödenek karşılığı çalışanlar hariç bunların harcırahı hiçbir şekilde 4 üncü derecedeki memurlara verilen miktarı geçemez.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "7",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-012",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Memur veya hizmetli olmadığı hâlde bir kamu kurumunca geçici bir görevle görevlendirilen kişiye verilecek yol masrafı ve gündelik 6245 sayılı Kanun'a göre nasıl belirlenir?",
+		"options": [
+			"Her durumda birinci derece memur gündeliği üzerinden ödenir",
+			"Asgari ücretin günlük tutarı üzerinden ödenir",
+			"Bilgi seviyesi, faaliyet sahası ve mahalli şartlar dikkate alınarak 4 üncü dereceye kadar olan memurlardan birine verilene kıyasen ilgili kurumca takdir edilir",
+			"Görevlendirilen kişiyle yapılacak pazarlıkla belirlenir",
+			"Bu kişilere harcırah ödenmez, yalnızca yol masrafı karşılanır"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 8 inci maddesinin birinci fıkrasına göre bu kişilere verilecek yol masrafı ve gündelik, bilgi seviyeleri, faaliyet sahaları ve mahalli şartlar dikkate alınarak 4 üncü dereceye kadar olan memurlardan herhangi birine verilen yol masrafı ve gündeliğe kıyasen ilgili kurumca takdir olunur. Sözleşmesinde harcırahı belirtilen sözleşmeliler hakkında bu hüküm uygulanmaz.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "8",
+			"clause": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-013",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6245 sayılı Kanun'a göre yol masrafı, gündelik, aile masrafı ve yer değiştirme masrafının birlikte verildiği hâl aşağıdakilerden hangisidir?",
+		"options": [
+			"Yurt içinde görev yapmakta iken yurt içindeki sürekli bir göreve naklen atanan memura yeni görev yerine kadar",
+			"Kurs için memuriyet mahalli dışına gönderilen memura",
+			"Mesleki yeterliğinin tespiti için başka bir yere gönderilen memura",
+			"Geçici görevle yurt dışına gönderilen memura",
+			"Memuriyet mahalli içinde taşıtla bir yere gönderilen memura"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 10 uncu maddesinin (1) numaralı bendine göre yurt içinde veya yurt dışında görev yapmakta iken sürekli bir göreve naklen atanan memur ve hizmetlilere yeni görev yerlerine kadar dört unsurun tamamı verilir. Geçici görev hâllerinde 14 üncü maddeye göre yalnızca yol masrafı ve gündelik verilir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "10",
+			"clause": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-014",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6245 sayılı Kanun'a göre geçici (muvakkat) görev harcırahı olarak aşağıdakilerden hangisi verilir?",
+		"options": [
+			"Yol masrafı ile gündelik",
+			"Yer değiştirme masrafı ile gündelik",
+			"Yalnızca gündelik",
+			"Harcırahın dört unsurunun tamamı",
+			"Yol masrafı, gündelik ve aile masrafı"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 14 üncü maddesine göre muvakkat görev harcırahı olarak yol masrafı ile yevmiye verilir; hamal, bagaj ve ikametgâh veya görev yeri ile istasyon, iskele ya da durak arasındaki taşıt masrafları da ayrıca ödenir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "14",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-015",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Eski memuriyetine ilişkin bir mesele nedeniyle kurumunca açılan davada sanık olarak başka bir şehre gönderilen memur hakkında 6245 sayılı Kanun'a göre hangisi doğrudur?",
+		"options": [
+			"Sonuç ne olursa olsun geçici görev harcırahı verilir",
+			"Aleyhine sonuç çıkarsa harcırahın yarısı verilir",
+			"Yalnızca işten el çektirilmemişse harcırah verilir",
+			"Lehine sonuç çıkarsa geçici görev harcırahı verilir",
+			"Hiçbir durumda harcırah verilmez"
+		],
+		"correctIndex": 3,
+		"explanation": "14 üncü maddenin (2) numaralı bendine göre yeni veya eski memuriyetine ilişkin bir meseleden dolayı kurumlarca açılan dava sebebiyle sanık veya davalı olarak başka bir yere gönderilenlerden, işten el çektirilmiş olsun veya olmasın, lehinde netice hasıl olanlara geçici görev harcırahı verilir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "14",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-016",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Mesleki yeterliğinin tespiti için kurumunca memuriyet mahalli dışına gönderilen memura, 6245 sayılı Kanun'a göre gönderildiği yerde geçen süre için en çok kaç günlük gündelik ödenir?",
+		"options": [
+			"Yedi",
+			"Beş",
+			"Üç",
+			"On beş",
+			"On"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 18 inci maddesinin (a) bendine göre görevlerine ait mesleki ve sıhhi yeterliklerinin tespiti veya kurumlarınca görülecek lüzum üzerine imtihan için gönderilenlere gidiş ve dönüş için yol masrafı ve gündelik ile gönderildikleri yerde geçen sürenin en çok yedi günü için gündelik ödenir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "18",
+			"clause": "a",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-017",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "6245 sayılı Kanun'a göre hava değişimi maksadıyla memuriyet mahalli dışına gönderilen memura ne ödenir?",
+		"options": [
+			"Hava değişiminin ilk yedi günü için gündelik, yol masrafı ödenmez",
+			"Aile masrafı ve yer değiştirme masrafı",
+			"Yalnızca hava değişimi süresince gündelik",
+			"Gidiş ve dönüş için yol masrafı ile hava değişimi süresince tam gündelik",
+			"Gidiş ve dönüş için yol masrafı ile yalnız yolda geçen süre için gündelik"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 18 inci maddesinin (b) bendine göre hava değişimi maksadıyla gönderilenlere gidiş ve dönüşleri için yol masrafı ile yalnız yolda geçen süre için gündelik ödenir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "18",
+			"clause": "b",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-018",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Geçici görev mahallinde hastalanması nedeniyle görev yapamayan memura, 6245 sayılı Kanun'a göre görev yapamadığı günlerin en çok kaç günü için gündelik verilebilir?",
+		"options": [
+			"Beş",
+			"Otuz",
+			"On",
+			"Yedi",
+			"Üç"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 19 uncu maddesine göre muvakkat görev mahallinde hastalanması sebebiyle görev yapamayan memur ve hizmetlilere, bu sebeple görev göremedikleri günlerin en çok yedi günü için gündelik verilebilir. Hastanede yatırılarak tedavi masrafları kurumca ödenen günler için gündelik verilmez.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "19",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-019",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Geçici görev yerinde hastalanan ve on gün hastanede yatarak tedavi gören bir memurun tedavi masrafları kurumunca ödenmiştir. 6245 sayılı Kanun'a göre hastanede yatılan bu günler için gündelik konusunda hangisi doğrudur?",
+		"options": [
+			"Bu günler için gündelik verilmez",
+			"İlk üç gün için gündelik verilir",
+			"On günün tamamı için tam gündelik verilir",
+			"On gün için gündeliğin yarısı verilir",
+			"İlk yedi gün için tam gündelik verilir"
+		],
+		"correctIndex": 0,
+		"explanation": "19 uncu maddenin ikinci cümlesine göre hastanede yatırılmak suretiyle tedavi masraflarının kurumlarınca ödenmesi hâlinde bu günler için gündelik verilmez. Yedi günlük üst sınır, hastanede yatırılmadan görev yapılamayan günler içindir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "19",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-020",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Sürekli görevle başka bir yere atanmasına karar verilip harcırahı ödendikten sonra gönderilmesinden vazgeçilen memura, 6245 sayılı Kanun'a göre ne verilir?",
+		"options": [
+			"Hiçbir ödeme yapılmaz, ödenen harcırah geri alınır",
+			"Aylığının yarısı oranında tazminat verilir",
+			"Yer değiştirme masrafını aşmamak şartıyla aylığının 1/4'ü oranında tazminat ile iadesi imkânsız bilet ücretleri",
+			"Ödenen harcırahın tamamı memurda bırakılır",
+			"Yalnızca on günlük gündelik verilir"
+		],
+		"correctIndex": 2,
+		"explanation": "26 ncı maddenin ikinci fıkrasına göre bu durumda, hak kazanılan yer değiştirme masrafını aşmamak şartıyla harcırah hesabına esas aylık veya ücret tutarının 1/4'ü nispetinde tazminat verilir; peşin ödenmiş ve geri alınması kısmen veya tamamen imkânsız tren, vapur, uçak bileti gibi yol masrafları da bu tazminata eklenir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "26",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-021",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6245 sayılı Kanun'a göre geçici veya sürekli görevle gönderilmesine karar verildikten sonra gönderilmesinden vazgeçilen, harcırah almamış ve hareket etmemiş memura ne verilir?",
+		"options": [
+			"Hiçbir şey verilmez",
+			"Yer değiştirme masrafının yarısı verilir",
+			"Aylığının 1/4'ü oranında tazminat verilir",
+			"Bir günlük gündelik verilir",
+			"Yol masrafı verilir"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 26 ncı maddesinin birinci fıkrasına göre görevlendirilmelerinden vazgeçilenler harcırah almamış ve hareket etmemiş bulundukları takdirde kendilerine bir şey verilmez.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "26",
+			"clause": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-022",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6245 sayılı Kanun'a göre memuriyet mahalli içinde görevle bir yere gönderilen memurun, acele ve zorunlu hâllerde mutat taşıt dışındaki bir araçla yaptığı masraf hangi koşulla yol masrafı olarak ödenir?",
+		"options": [
+			"Masrafın belgelenmesi yeterlidir, onay aranmaz",
+			"Sayıştay denetçisinin onayı ile",
+			"Daire amirinin onayı ile",
+			"Valinin onayı ile",
+			"Hiçbir koşulda ödenmez"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 28 inci maddesinin ikinci fıkrasına göre acele ve zorunlu hâllerde daire amirinin onayı ile mutat taşıt dışındaki araçlarla gidilmesi hâlinde bu taşıt için yapılan masraf yol masrafı olarak ödenir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "28",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-023",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "Kurumuna ait bir araçta paso ile parasız seyahat eden memura 6245 sayılı Kanun'a göre yol masrafı konusunda hangisi doğrudur?",
+		"options": [
+			"Mutat taşıt ücreti üzerinden yol masrafı verilir",
+			"Tam bilet bedeli üzerinden yol masrafı verilir",
+			"Bilet bedelinin yarısı verilir",
+			"Gündeliğinin iki katı kadar yol masrafı verilir",
+			"Yol masrafı verilmez"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 31 inci maddesine göre kurumlara ait veya bunlarca kiralanmış nakil vasıtalarında paso veya permi ile veya başka bir şekilde parasız seyahat edenlere yol masrafı verilmez. Tenzilatlı tarifelerde ise yol masrafı fiilen ödenen ücrete göre hesaplanır.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "31",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-024",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6245 sayılı Kanun'a göre yurt içi gündeliklerin miktarı nasıl belirlenir?",
+		"options": [
+			"Kanun'a ekli cetvelle, değişmez şekilde",
+			"Bakanlıklarca çıkarılan tebliğle",
+			"Kurumların yönetmelikleri ile",
+			"Her yıl Cumhurbaşkanı kararı ile",
+			"Her yıl bütçe kanunları ile"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 33 üncü maddesinin (a) bendine göre yurt içi gündeliklerinin miktarı her yıl bütçe kanunları ile tespit olunur. Yurt dışı gündelikleri ise 34 üncü maddeye göre Cumhurbaşkanınca belirlenir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "33",
+			"clause": "a",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-025",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6245 sayılı Kanun'a göre yurt dışı gündeliklerinin miktarını mali yıl itibarıyla kim tayin eder?",
+		"options": [
+			"Her kurumun üst yöneticisi",
+			"Türkiye Büyük Millet Meclisi, bütçe kanunuyla",
+			"Dışişleri Bakanlığı",
+			"Hazine ve Maliye Bakanlığı",
+			"Cumhurbaşkanı"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 34 üncü maddesinin birinci fıkrasına göre yurt dışı gündeliklerinin miktarı, gidilecek ülkeye, memurun aylık veya ücret tutarına ve görevin mahiyetine göre mali yıl itibarıyla Cumhurbaşkanınca tayin olunur.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "34",
+			"clause": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-026",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "6245 sayılı Kanun'a göre yurt içinde geçici görevde bulunan ve yatacak yer için ödediği ücreti belgelendiren memura (müfettiş ve benzerleri hariç) ne ödenir?",
+		"options": [
+			"Belge bedeli gündelikten mahsup edilir, ayrıca ödeme yapılmaz",
+			"Gündeliğinin iki katına kadar olan kısmı ödenir",
+			"Belge bedelinin tamamı, sınırsız olarak ödenir",
+			"Gündeliğinin yarısına kadar olan kısmı ödenir",
+			"Belge bedelini aşmamak üzere gündeliğinin tamamına kadar olan kısmı ayrıca ödenir"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 33 üncü maddesinin (d) bendine göre gündelik ödenenlerden (b) bendine göre gündelik alanlar hariç, yurt içinde yatacak yer temini için ödedikleri ücretleri belgelendirenlere, belge bedelini aşmamak üzere gündeliklerinin tamamına kadar olan kısmı ayrıca ödenir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "33",
+			"clause": "d",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-027",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "6245 sayılı Kanun'a göre Türkiye düzeyinde teftiş ve denetim yetkisine sahip bir müfettişe görev merkezi dışındaki teftiş görevi için ödenecek gündelik, birinci derece kadrolu memur gündeliğinin kaç katıdır?",
+		"options": [
+			"1,1",
+			"1,3",
+			"1,5",
+			"2",
+			"0,9"
+		],
+		"correctIndex": 1,
+		"explanation": "33 üncü maddenin (b) bendine göre Türkiye düzeyinde yetkili olanlara birinci derece kadrolu memur gündeliğinin 1,3 katı, bölge düzeyindekilere 1,1 katı, il düzeyindekilere 0,9 katı gündelik ödenir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "33",
+			"clause": "b",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-028",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6245 sayılı Kanun'a göre taç giyme ve cenaze törenleri gibi özel önemi olan bir merasim dolayısıyla yurt dışına gönderilenlerin gündeliği, Cumhurbaşkanı kararıyla hangi orana kadar artırılabilir?",
+		"options": [
+			"İki misli",
+			"Yüzde yüz",
+			"Yüzde otuz",
+			"Yüzde elli",
+			"Yüzde yirmi beş"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 35 inci maddesine göre bu kişilere verilecek gündelik, Cumhurbaşkanı kararıyla 34 üncü maddeye göre belirlenen azami haddin yüzde ellisi nispetinde artırılabilir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "35",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-029",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Salgın bir hastalığın insana bulaşması nedeniyle tehlike arz eden mücadeleye katılan memurların gündeliğini 6245 sayılı Kanun'a göre kim, hangi orana kadar artırabilir?",
+		"options": [
+			"Cumhurbaşkanı, yüzde elli oranında",
+			"Cumhurbaşkanı, iki misline kadar",
+			"Sağlık Bakanı, iki misline kadar",
+			"Vali, üç misline kadar",
+			"Kurum üst yöneticisi, yüzde yirmi oranında"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 38 inci maddesine göre salgın hastalıkla mücadele tehlike arz ediyorsa bu mücadeleye katılan memur ve hizmetlilerin gündeliğini Cumhurbaşkanı iki misline kadar artırmaya yetkilidir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "38",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-030",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6245 sayılı Kanun'a göre resmi bir görevle memuriyet mahalli içinde bir yere gönderilen memura gündelik konusunda hangisi doğrudur?",
+		"options": [
+			"Yalnızca öğle yemeği saatini geçirirse gündelik verilir",
+			"Tam gündelik verilir",
+			"Gündeliğin üçte biri verilir",
+			"Gündeliğin üçte ikisi verilir",
+			"Gündelik verilmez"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 39 uncu maddesine göre resmi bir görevle memuriyet mahalli içinde bir yere gönderilenlere gündelik verilmez.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "39",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-031",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6245 sayılı Kanun'a göre memuriyet mahalli dışına geçici görevle gönderilen ve görev yerinde öğle (13.00) ve akşam (19.00) yemeği zamanlarının ikisini geçiren, ancak geceyi geçirmeyen memura gündeliğin ne kadarı verilir?",
+		"options": [
+			"Tamamı",
+			"Üçte ikisi",
+			"Dörtte üçü",
+			"Yarısı",
+			"Üçte biri"
+		],
+		"correctIndex": 1,
+		"explanation": "39 uncu maddeye göre öğle (13.00) ve akşam (19.00) yemeği zamanlarından birini geçirenlere 1/3, ikisini geçirenlere 2/3 oranında, geceyi de geçirenlere tam gündelik verilir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "39",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-032",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Bir memur saat 08.00'de memuriyet mahalli dışındaki bir ilçeye geçici görevle gitmiş, işini bitirip saat 16.30'da memuriyet mahalline dönmüştür. 6245 sayılı Kanun'a göre bu memura gündeliğin ne kadarı ödenir?",
+		"options": [
+			"Üçte ikisi",
+			"Tamamı",
+			"Üçte biri",
+			"Hiç ödenmez",
+			"Yarısı"
+		],
+		"correctIndex": 2,
+		"explanation": "39 uncu maddeye göre öğle (13.00) ve akşam (19.00) yemek zamanlarından birini görev yerinde ve yolda geçirenlere gündeliğin 1/3'ü ödenir. Memur 16.30'da döndüğü için yalnızca öğle saatini geçirmiştir; akşam saatini ve geceyi geçirmediğinden 2/3 veya tam gündelik hakkı doğmaz.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "39",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-033",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Geçici görev dönüşünde yolda ani ve ağır bir hastalık geçiren ve yola devam etmesinin hayati tehlike oluşturduğu hastane sağlık kurulu raporuyla anlaşılan memura, 6245 sayılı Kanun'a göre gündelik konusunda hangisi doğrudur?",
+		"options": [
+			"Zati sebebe dayandığı için hiç gündelik verilmez",
+			"Yolculuk yapabilecek hâle gelinceye kadar gündelik verilir",
+			"En çok yedi gün için gündelik verilir",
+			"Yalnızca hastanede yattığı günler için gündelik verilir",
+			"Gündeliğin yarısı otuz güne kadar verilir"
+		],
+		"correctIndex": 1,
+		"explanation": "40 ıncı maddeye göre hastalık dahi olsa zati sebeplere dayanan bekleme günleri için gündelik verilmez; ancak ani ve ağır bir hastalık veya kusursuz bir kaza dolayısıyla yola devam etmenin hayati tehlike arz ettiği hastane sağlık kurulu raporu (bulunmayan yerlerde resmi tabip raporu) ile anlaşılanlara yolculuk yapabilecek hâle gelinceye kadar gündelik verilir. Hastaneye yatarak tedavi masrafı dairesince ödenenlere gündelik verilmez.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "40",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-034",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6245 sayılı Kanun'a göre yurt içinde bir yıllık dönemde aynı yerde, aynı iş için ve aynı kişiye geçici görev gündeliği en fazla kaç gün verilebilir?",
+		"options": [
+			"240",
+			"180",
+			"120",
+			"90",
+			"365"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 42 nci maddesinin (a) bendine göre yurt içinde bir yıllık dönem zarfında aynı yerde, aynı iş için ve aynı şahsa 180 günden fazla gündelik verilemez.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "42",
+			"clause": "a",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-035",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Yurt içinde aynı yerde, aynı iş için 150 gün geçici görev yapan memurun gündeliği 6245 sayılı Kanun'a göre nasıl ödenir?",
+		"options": [
+			"İlk 90 gün tam, kalan 60 gün yarım",
+			"İlk 90 gün tam, kalan 60 gün için gündelik ödenmez",
+			"İlk 90 gün tam, kalan 60 gün 2/3 oranında",
+			"İlk 60 gün tam, kalan 90 gün 2/3 oranında",
+			"150 günün tamamı için tam gündelik"
+		],
+		"correctIndex": 2,
+		"explanation": "42 nci maddenin (a) bendine göre yurt içinde ilk 90 gün için tam, takip eden 90 gün için 2/3 oranında gündelik ödenir; toplam süre bir yıllık dönemde 180 günü aşamaz.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "42",
+			"clause": "a",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-036",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6245 sayılı Kanun'a göre yurt dışına geçici görevle gönderilenlere gündelik nasıl ödenir?",
+		"options": [
+			"İlk 180 gün tam, sonraki günler için 2/3 oranında",
+			"İlk 90 gün tam, sonraki 90 gün 2/3 oranında, 180 günden sonra ödenmez",
+			"İlk 180 gün tam, sonraki günler için yarım",
+			"Süre sınırı olmaksızın her gün tam olarak",
+			"İlk 60 gün tam, sonraki günler için 1/3 oranında"
+		],
+		"correctIndex": 0,
+		"explanation": "42 nci maddenin (b) bendine göre yurt dışında ilk 180 gün tam ve müteakip günler için 2/3 oranında gündelik ödenir. Yurt içindeki 180 günlük üst sınır yurt dışı için öngörülmemiştir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "42",
+			"clause": "b",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-037",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "6245 sayılı Kanun'a göre geçici görevlendirmelerde meydana gelen ara vermeler, gündelik süreleri ve miktarı bakımından nasıl bir sonuç doğurur?",
+		"options": [
+			"Ara verme otuz günü aşarsa süreler yeniden başlar",
+			"Ara verilen günler için de gündelik ödenir",
+			"Ara vermeler gündelik miktarını yarı oranında artırır",
+			"Her ara verme yeni bir 90 günlük dönem başlatır",
+			"Ara vermeler süreleri veya gündelik miktarını artırmaya neden olamaz"
+		],
+		"correctIndex": 4,
+		"explanation": "42 nci maddenin üçüncü fıkrasına göre geçici görevlendirmelerde meydana gelecek ara vermeler bu müddetleri veya gündelik miktarını artırmaya neden olamaz.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "42",
+			"clause": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-038",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6245 sayılı Kanun'a göre seyahat süresi 24 saatten az süren bir yolculuk için gündelik hesabında nasıl işlem yapılır?",
+		"options": [
+			"Saat esasına göre kıst hesaplanır",
+			"Yarım gün sayılır",
+			"Gündelik verilmez",
+			"İki gün sayılır",
+			"Bir gün itibar olunur"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 43 üncü maddesine göre seyahat günlerine ait gündelikler taşıtın hareket saatinden varış saatine kadar her 24 saat için hesap olunur; bu süreden az devam eden seyahatler bir gün itibar olunur ve her 24 saati aşan kesir tam gün sayılır.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "43",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-039",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6245 sayılı Kanun'a göre aile masrafı neden oluşur?",
+		"options": [
+			"Her kilometre başına gündeliğin yüzde beşinden",
+			"Memurun aylığının dörtte birinden",
+			"Aile fertlerinden her biri için memurun hak kazandığı taşıt ücreti ile gündeliklerden",
+			"Memurun gündeliğinin yirmi katından",
+			"Aile fertlerinin her biri için gündeliğin on katından"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 44 üncü maddesine göre aile masrafı, aile fertlerinden her biri için memur veya hizmetlinin bu Kanuna göre hak kazandığı taşıt ücreti ile gündeliklerden oluşur. Gündeliğin yirmi ve on katı gibi tutarlar yer değiştirme masrafına ilişkindir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "44",
+			"clause": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-040",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6245 sayılı Kanun'a göre yurt içinde yer değiştirme masrafı hesaplanırken memurun kendisi için yurt içi gündeliğinin kaç katı esas alınır?",
+		"options": [
+			"On beş",
+			"Otuz",
+			"Yirmi",
+			"Kırk",
+			"On"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 45 inci maddesinin (a) bendine göre yurt içi yer değiştirme masrafı memur veya hizmetlinin kendisi için yurt içi gündeliğinin yirmi katı olarak hesaplanır.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "45",
+			"clause": "a",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-041",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "6245 sayılı Kanun'a göre yurt içi yer değiştirme masrafında harcıraha müstahak aile fertleri için ödenecek kısım nasıl hesaplanır?",
+		"options": [
+			"Aile fertleri için yer değiştirme masrafı ödenmez",
+			"Her biri için yurt içi gündeliğinin yirmi katı, sınırsız",
+			"Her biri için yurt içi gündeliğinin beş katı, toplamı otuz katını aşamaz",
+			"Her biri için yurt içi gündeliğinin on katı, toplamı gündeliğin kırk katını aşamaz",
+			"Her biri için yurt içi gündeliğinin sekiz katı, toplamı otuz iki katını aşamaz"
+		],
+		"correctIndex": 3,
+		"explanation": "45 inci maddenin (b) bendine göre harcıraha müstahak aile fertlerinin her biri için yurt içi gündeliğinin on katı ödenir; bu miktar yurt içi gündeliğinin kırk katını aşamaz. Sekiz kat ve otuz iki kat sınırı 46 ncı maddedeki yurt dışı hesabına aittir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "45",
+			"clause": "b",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-042",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Yurt içinde başka bir ile naklen atanan bir memurun eski ve yeni görev yeri arasındaki mesafe 400 km'dir. 6245 sayılı Kanun'a göre yer değiştirme masrafının mesafeye bağlı kısmı nasıl hesaplanır?",
+		"options": [
+			"Yalnız memur için, her kilometre başına yurt içi gündeliğinin yüzde beşi üzerinden",
+			"Yalnız memur için, her kilometre başına gündeliğin binde yedisi üzerinden",
+			"Yalnız memur için, her kilometre başına gündeliğin yüzde onu üzerinden",
+			"Memur ve her aile ferdi için, her kilometre başına gündeliğin yüzde beşi üzerinden",
+			"Mesafeye bağlı bir ödeme yapılmaz"
+		],
+		"correctIndex": 0,
+		"explanation": "45 inci maddenin (c) bendine göre her kilometre veya deniz mili başına yalnız memurun kendisi için yurt içi gündeliğinin yüzde beşi hesaplanır. Binde yedi oranı 46 ncı maddedeki yurt dışı yer değiştirme masrafına aittir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "45",
+			"clause": "c",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-043",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Karı koca iki memurdan biri harcırah hakkı doğuran bir atamayla başka bir ile atanmış, eşi de aynı eski görev yerinden aynı yeni görev yerine atanmıştır. 6245 sayılı Kanun'a göre atanan memur eşe, mesafeye bağlı yer değiştirme masrafı olarak ne ödenir?",
+		"options": [
+			"Hiçbir ödeme yapılmaz",
+			"(c) bendine göre hesaplanan miktarın dörtte biri",
+			"(c) bendine göre hesaplanan miktarın tamamı",
+			"45 inci maddenin (c) bendine göre hesaplanan miktarın yarısı",
+			"Gündeliğin on katı"
+		],
+		"correctIndex": 3,
+		"explanation": "45 inci maddeye 1983'te eklenen son fıkraya göre harcıraha müstahak memurun eski görev mahallinden yeni görev mahalline atanan memur eşine, (c) bendine göre hesaplanacak kilometre karşılığı miktarın yarısı ödenir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "45",
+			"clause": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-044",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "6245 sayılı Kanun'a göre yurt dışı yer değiştirme masrafında harcıraha müstahak her aile ferdi için ödenecek tutar ve üst sınırı aşağıdakilerden hangisidir?",
+		"options": [
+			"Yurt dışı gündeliğinin sekiz katı; toplamı kırk katını aşamaz",
+			"Yurt dışı gündeliğinin on katı; toplamı kırk katını aşamaz",
+			"Yurt dışı gündeliğinin yirmi katı; sınır yoktur",
+			"Yurt dışı gündeliğinin sekiz katı; toplamı otuz iki katını aşamaz",
+			"Yurt dışı gündeliğinin beş katı; toplamı yirmi katını aşamaz"
+		],
+		"correctIndex": 3,
+		"explanation": "46 ncı maddenin (b) bendine göre yurt dışı yer değiştirme masrafında aile fertlerinin her biri için yurt dışı gündeliğinin sekiz katı ödenir; bu miktar yurt dışı gündeliğinin otuz iki katını aşamaz. Memurun kendisi için ise (a) bendine göre yirmi kat esas alınır.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "46",
+			"clause": "b",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-045",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6245 sayılı Kanun'a göre memuriyet mahalli içinde seyyar olarak görev yapan tahsildar, tebliğ memuru, mübaşir gibi personele gündelik ve yol masrafı konusunda hangisi doğrudur?",
+		"options": [
+			"Her gün için gündeliğin üçte biri verilir",
+			"Gündelik ve yol masrafı verilmez; kurum taşıtlarında kullanılmak üzere fotoğraflı kart verilir",
+			"Ayda en çok on gün için gündelik verilir",
+			"Yalnızca yol masrafı gerçek masraf üzerinden verilir",
+			"Gündelik verilir, yol masrafı verilmez"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 48 inci maddesine göre memuriyet mahalli dahilinde seyyar görev yapan tahsildar, yoklama memuru, mutemet, veznedar, tebliğ memuru, mübaşir gibi personele gündelik ve yol masrafı verilmez; bunlara kurumlarca işletilen taşıtlarda seyahat için fotoğraflı kart verilir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "48",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-046",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Kadrosuzluk nedeniyle açıkta kalan memurun harcırah alabilmesi için 6245 sayılı Kanun'a göre görevden ayrıldığı tarihten itibaren hangi süre içinde başvurması gerekir?",
+		"options": [
+			"Bir yıl",
+			"Üç ay",
+			"Bir ay",
+			"Altı ay",
+			"İki yıl"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 56 ncı maddesine göre açıkta kalan ve vekâlet emrine alınan memurlara görevlerinden ayrıldıkları tarihten itibaren 6 ay içinde başvurmaları hâlinde harcırah verilir. Mücbir sebep varsa süre bu sebebin ortadan kalktığı tarihten başlar; süre geçtikten sonra başvurulursa harcırah verilmez.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "56",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-047",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Harcırahını avans olarak alan memur, zati sebeplerle sürekli veya geçici görev yerine hareket etmemiştir. 6245 sayılı Kanun'a göre memur, hangi süre içinde hareket etmezse aldığı parayı derhal iade etmek zorundadır?",
+		"options": [
+			"Bir ay",
+			"Üç ay",
+			"İki ay",
+			"Yedi gün",
+			"On beş gün"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 59 uncu maddesinin birinci fıkrasına göre harcırahını kesin olarak veya avans suretiyle alanlardan zati sebepler yüzünden görev yerlerine 15 gün içinde hareket etmeyenler aldıkları parayı derhal iade etmeye mecburdur.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "59",
+			"clause": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-048",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6245 sayılı Kanun'a göre geçici görevle gönderilen memur harcırah beyannamesini ve belgelerini, memuriyet mahalline dönüş tarihinden itibaren hangi süre içinde daire amirine vermelidir?",
+		"options": [
+			"Üç ay",
+			"Bir ay",
+			"On beş gün",
+			"İki ay",
+			"Altı ay"
+		],
+		"correctIndex": 1,
+		"explanation": "59 uncu maddenin üçüncü fıkrasına göre sürekli görevle gönderilenler yeni görev yerine varış tarihinden, geçici görevle gönderilenler ise memuriyet mahalline dönüş tarihinden itibaren bir ay içinde harcırah beyannamelerini belgeleriyle birlikte daire amirine verir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "59",
+			"clause": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-049",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Avans olarak aldığı harcırahın mahsubu için gereken belgeleri süresinde vermeyen memurun borcu 6245 sayılı Kanun'a göre nasıl tahsil edilir?",
+		"options": [
+			"Disiplin cezası verilerek, tahsilat yapılmadan",
+			"Yalnızca icra takibi yoluyla, mahkeme kararıyla",
+			"Bir sonraki harcırahından mahsup edilerek, başka işlem yapılmadan",
+			"Faiziyle birlikte, aylık veya ücretinin yarısı borç kapanıncaya kadar hüküm alınmaksızın resen kesilerek",
+			"Aylığından her ay dörtte bir oranında, faizsiz olarak"
+		],
+		"correctIndex": 3,
+		"explanation": "59 uncu maddenin yedinci fıkrasına göre süresinde iade edilmeyen paralar ile mahsup belgeleri süresinde verilmeyen avans borçları, alındıkları tarihten itibaren işleyecek faizleri dâhil, aylık, ücret veya haczi kabil diğer alacakların yarısı borç tamamen kapanıncaya kadar hüküm almaya gerek olmaksızın resen kesilerek tahsil edilir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "59",
+			"clause": "7",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-050",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6245 sayılı Kanun'a göre bu Kanun uyarınca ödenecek harcırah alacakları borç için haczedilebilir mi?",
+		"options": [
+			"Evet, tamamı haczedilebilir",
+			"Dörtte birine kadar haczedilebilir",
+			"Yalnızca nafaka borcu için haczedilebilir",
+			"Hayır, borç için haczedilemez",
+			"Yalnızca kamu alacakları için haczedilebilir"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 61 inci maddesine göre bu Kanuna göre ödenecek istihkaklar borç için haczedilemez.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "61",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-051",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Harcırah alacağını artıracak şekilde, maddi hata dışında gerçeğe aykırı beyanname veren memur hakkında 6245 sayılı Kanun'a göre hangisi doğrudur?",
+		"options": [
+			"Yalnızca ceza kovuşturması yapılır, fazla ödeme geri alınmaz",
+			"İdari yaptırım uygulanırsa ayrıca ceza kovuşturması yapılamaz",
+			"Yalnızca fazla alınan tutar geri alınır, başka işlem yapılmaz",
+			"Memur yalnızca uyarı cezası alır, tutar aylıkla mahsup edilmez",
+			"Fazla alınan harcırah geri alınır; idari yaptırım ceza kovuşturmasına engel değildir"
+		],
+		"correctIndex": 4,
+		"explanation": "60 ıncı maddeye göre gerçeğe aykırı beyanname verenlerin fazla aldıkları harcırah, Devlet, özel idare ve belediyelerce Amme Alacaklarının Tahsil Usulü Hakkında Kanuna göre, diğer kurumlarca genel hükümlere göre tahsil edilir. Maddenin ikinci fıkrası idarece verilen kararların ceza takibatına engel olmayacağını ve ayrıca kamu davası açılacağını belirtir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "60",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-052",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "6245 sayılı Kanun'a göre harcırah, kural olarak hangi bütçeden ödenir?",
+		"options": [
+			"Cumhurbaşkanlığı bütçesinden",
+			"Hizmetin ilgili olduğu kurumun bütçesinden",
+			"Memurun kadrosunun bulunduğu kurumun bütçesinden, her durumda",
+			"Memurun ikamet ettiği ilin özel idare bütçesinden",
+			"Hazine ve Maliye Bakanlığı bütçesinden"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 57 nci maddesine göre harcırah, hizmetin taalluk ettiği (ilgili olduğu) kurum bütçesinden ödenir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "57",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-053",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6245 sayılı Kanun'a göre başka bir ile sürekli göreve naklen atanan memura yeni görev yerine kadar hangi harcırah unsurları verilir?",
+		"options": [
+			"Yalnızca yol masrafı",
+			"Yalnızca yer değiştirme masrafı",
+			"Yol masrafı, yevmiye, aile masrafı ve yer değiştirme masrafının tamamı",
+			"Yalnızca yol masrafı ve yevmiye",
+			"Yalnızca aile masrafı"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 10 uncu maddesinin (1) numaralı bendine göre sürekli bir göreve naklen atanan memur ve hizmetlilere yeni görev yerlerine kadar 5 inci maddede sayılan dört unsurun tamamı verilir. Geçici görevde ise 14 üncü maddeye göre yol masrafı ve yevmiye verilir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "10",
+			"clause": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-054",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "Yurt içinde geçici görevlendirilen memura 6245 sayılı Kanun'a göre ilk 90 gün için gündelik nasıl ödenir?",
+		"options": [
+			"Üçte biri oranında",
+			"Tam olarak",
+			"Yarısı oranında",
+			"Hiç ödenmez",
+			"Üçte ikisi oranında"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 42 nci maddesinin (a) bendine göre yurt içinde ilk 90 gün için tam, takip eden 90 gün için 2/3 oranında gündelik ödenir; bir yıllık dönemde aynı yer, iş ve kişi için toplam 180 günü aşamaz.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "42",
+			"clause": "a",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-055",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "Memuriyet mahalli dışına geçici görevle gönderilen memur, öğle ve akşam yemeği saatlerinin yanında geceyi de görev yerinde geçirmiştir. 6245 sayılı Kanun'a göre bu gün için ne kadar gündelik ödenir?",
+		"options": [
+			"Gündelik ödenmez",
+			"Tam gündelik",
+			"Gündeliğin üçte ikisi",
+			"Gündeliğin yarısı",
+			"Gündeliğin üçte biri"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 39 uncu maddesine göre öğle (13.00) ve akşam (19.00) yemeği zamanlarından birini geçirenlere 1/3, ikisini geçirenlere 2/3, geceyi de geçirenlere tam gündelik verilir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "39",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-056",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6245 sayılı Kanun'a göre aşağıdakilerden hangisi memurun harcırah hesabında dikkate alınan aile fertlerinden biri DEĞİLDİR?",
+		"options": [
+			"Evlilik bağı daha önce sona ermiş eski eşi",
+			"Bakmakla yükümlü olduğu kardeşi",
+			"Bakmakla yükümlü olduğu annesi",
+			"Harcırahı gerektiren olay sırasında evli olduğu eşi",
+			"Bakmakla yükümlü olduğu çocuğu"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 3 üncü maddesinin (e) bendine göre aile fertleri; harcırahı gerektiren olay sırasında evlilik bağıyla bağlı olunan eş ile bakmakla yükümlü olunan usul, füru ve kardeşlerdir. Evlilik bağı sona ermiş eski eş bu tanıma girmez.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "3",
+			"clause": "e",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-057",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "Sürekli görev harcırahını avans olarak alan memur, kişisel sebeplerle 20 gün boyunca yeni görev yerine hareket etmemiştir. 6245 sayılı Kanun'a göre ne yapması gerekir?",
+		"options": [
+			"Aldığı parayı derhâl iade etmelidir",
+			"Parayı hareket ettiğinde mahsup ettirebilir, iade gerekmez",
+			"Yalnızca yevmiye kısmını iade eder",
+			"Parayı bir yıl içinde taksitle öder",
+			"Hiçbir şey yapması gerekmez"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 59 uncu maddesinin birinci fıkrasına göre harcırahını kesin olarak veya avans suretiyle alanlardan zati sebepler yüzünden görev yerlerine 15 gün içinde hareket etmeyenler aldıkları parayı derhâl iade eder.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "59",
+			"clause": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-058",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "Taşıtın hareketinden varışına kadar 10 saat süren bir seyahat için 6245 sayılı Kanun'a göre kaç günlük gündelik hesaplanır?",
+		"options": [
+			"Üçte bir gün",
+			"İki gün",
+			"Gündelik hesaplanmaz",
+			"Bir gün",
+			"Yarım gün"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 43 üncü maddesine göre seyahat günlerine ait gündelikler taşıtın hareket saatinden varış saatine kadar her 24 saat için hesap olunur ve bu süreden az devam eden seyahatler bir gün itibar olunur.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "43",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-059",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Eşi ve bakmakla yükümlü olduğu iki çocuğuyla birlikte yurt içinde başka bir ile atanan memura, 6245 sayılı Kanun'a göre aile fertleri için yer değiştirme masrafı olarak ne ödenir?",
+		"options": [
+			"Yurt içi gündeliğinin yirmi katı",
+			"Yurt içi gündeliğinin on katı",
+			"Yurt içi gündeliğinin otuz katı",
+			"Yurt içi gündeliğinin kırk katı",
+			"Yurt içi gündeliğinin altmış katı"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 45 inci maddesinin (b) bendine göre harcıraha müstahak aile fertlerinin her biri için yurt içi gündeliğinin on katı ödenir ve bu miktar kırk katı aşamaz. Üç aile ferdi için 3 × 10 = 30 kat ödenir; memurun kendisi için ayrıca (a) bendine göre yirmi kat hesaplanır.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "45",
+			"clause": "b",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-060",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Eşi ve bakmakla yükümlü olduğu dört çocuğuyla yurt içinde başka bir ile atanan memurun aile fertleri için 6245 sayılı Kanun'a göre ödenecek yer değiştirme masrafı ne kadardır?",
+		"options": [
+			"Yurt içi gündeliğinin otuz katı",
+			"Yurt içi gündeliğinin yirmi katı",
+			"Yurt içi gündeliğinin elli katı",
+			"Yurt içi gündeliğinin altmış katı",
+			"Yurt içi gündeliğinin kırk katı"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 45 inci maddesinin (b) bendine göre aile ferdi başına yurt içi gündeliğinin on katı ödenir; ancak bu miktar kırk katı aşamaz. Beş aile ferdi için hesaplanan elli kat, üst sınır nedeniyle kırk kat olarak ödenir.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "45",
+			"clause": "b",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-061",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Memuriyet mahalli dışına geçici görevle gönderilen memur, görev yerinde hastalanmış ve hastaneye yatırılmadan 10 gün görev yapamamıştır. 6245 sayılı Kanun'a göre bu günler için en çok kaç günlük gündelik verilebilir?",
+		"options": [
+			"On gün",
+			"Yedi gün",
+			"Üç gün",
+			"Hiç gündelik verilmez",
+			"Beş gün"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 19 uncu maddesine göre muvakkat görev mahallinde hastalanması sebebiyle görev yapamayan memura, görev göremediği günlerin en çok yedi günü için gündelik verilebilir. Hastaneye yatırılıp tedavi masrafları kurumca ödenen günler için ise gündelik verilmez.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "19",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-062",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "6245 sayılı Kanun'a göre aşağıdaki ifadelerden hangileri doğrudur?\nI. Yurt içi gündeliklerin miktarı her yıl bütçe kanunlarıyla belirlenir.\nII. Yurt dışı gündeliklerin miktarı Cumhurbaşkanınca belirlenir.\nIII. Salgın hastalıkla mücadeleye katılan memurların gündeliği Cumhurbaşkanınca iki misline kadar artırılabilir.",
+		"options": [
+			"Yalnız I",
+			"I ve II",
+			"I ve III",
+			"II ve III",
+			"I, II ve III"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 33 üncü maddesinin (a) bendi I'i, 34 üncü maddesi II'yi doğrular. 38 inci maddesi de salgın hastalıkla mücadele tehlike arz ediyorsa Cumhurbaşkanına gündeliği iki misline kadar artırma yetkisi verir. Üç ifade de doğrudur.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "33",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-063",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Yurt içinde 300 km uzaklıktaki bir ile sürekli göreve atanan memur, eşi ve bakmakla yükümlü olduğu bir çocuğuyla taşınmıştır. 6245 sayılı Kanun'a göre ödenecek yer değiştirme masrafının toplamı memurun yurt içi gündeliğinin kaç katıdır?",
+		"options": [
+			"35 katı",
+			"40 katı",
+			"55 katı",
+			"60 katı",
+			"20 katı"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 45 inci maddesine göre memurun kendisi için gündeliğin 20 katı (a), her aile ferdi için 10 katı (b; iki aile ferdi için 20 kat) ve her kilometre için yalnız memurun kendisi adına gündeliğin %5'i (c; 300 km × %5 = 15 kat) ödenir. Toplam 20 + 20 + 15 = 55 kattır.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "45",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-064",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "Aynı yerde, aynı iş için yurt içinde bir yıllık dönem içinde 200 gün geçici görevde bulunan memura 6245 sayılı Kanun'a göre gündelik nasıl ödenir?",
+		"options": [
+			"İlk 90 gün tam ödenir, sonrası için gündelik verilmez",
+			"İlk 180 gün tam, kalan 20 gün üçte iki oranında ödenir",
+			"İlk 90 gün tam, kalan 110 gün üçte iki oranında ödenir",
+			"İlk 90 gün tam, sonraki 90 gün üçte iki oranında ödenir; kalan 20 gün için gündelik verilmez",
+			"200 günün tamamı için tam gündelik ödenir"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 42 nci maddesinin (a) bendine göre yurt içinde ilk 90 gün tam, takip eden 90 gün 2/3 oranında gündelik ödenir ve bir yıllık dönemde aynı yer, iş ve kişi için 180 günden fazla gündelik verilemez.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "42",
+			"clause": "a",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-065",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "6245 sayılı Kanun'a göre aşağıdaki ifadelerden hangileri doğrudur?\nI. Bu Kanuna göre ödenecek istihkaklar borç için haczedilemez.\nII. Gerçeğe aykırı beyanla fazla alınan harcırah, Devlet tarafından Amme Alacaklarının Tahsil Usulü Hakkında Kanuna göre geri alınır.\nIII. Harcırah, memurun kadrosunun bulunduğu kurumun bütçesinden ödenir.",
+		"options": [
+			"Yalnız I",
+			"I ve II",
+			"I ve III",
+			"II ve III",
+			"I, II ve III"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 61 inci maddesi I'i, 60 ıncı maddesi II'yi doğrular. 57 nci maddeye göre harcırah, hizmetin taalluk ettiği (ilgili olduğu) kurum bütçesinden ödenir; III yanlıştır.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "57",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	},
+	{
+		"id": "om-harcirah-066",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/harcirah",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "6245 sayılı Harcırah Kanunu'nda geçen \"başka yer\" kavramı neyi ifade eder?",
+		"options": [
+			"Memuriyet mahalli dışındaki yerleri",
+			"Memurun asıl görev yerinin bulunduğu bina dışındaki yerleri",
+			"Yurt dışındaki yerleri",
+			"Memurun ikametgâhının bulunduğu il dışındaki yerleri",
+			"Belediye sınırları dışında kalan köyleri"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 3 üncü maddesinin (h) bendine göre başka yer, (g) bendinde tanımlanan memuriyet mahalli dışındaki yerleri ifade eder.",
+		"legalRef": {
+			"law": "6245 sayılı Harcırah Kanunu",
+			"lawId": "6245",
+			"article": "3",
+			"clause": "h",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.6245.pdf"
+		},
+		"source": {
+			"kind": "original",
+			"origin": "Mevzuat.gov.tr'deki güncel metinden özgün yazım; site sahibi gözden geçirip 21.12.2026'da yayına onayladı",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "published",
+		"tags": [
+			"harcirah"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-21"
+	}
+]

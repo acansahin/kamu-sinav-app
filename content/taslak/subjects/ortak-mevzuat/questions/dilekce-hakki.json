@@ -1,0 +1,364 @@
+[
+	{
+		"id": "om-3071-001",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/dilekce-hakki",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "3071 sayılı Kanun'a göre Türk vatandaşları kendileriyle veya kamu ile ilgili dilek ve şikâyetleri hakkında hangi mercilere yazı ile başvurabilir?",
+		"options": [
+			"Yalnızca yargı mercilerine",
+			"Yalnızca valiliklere ve kaymakamlıklara",
+			"Yalnızca Cumhurbaşkanlığı İletişim Merkezine",
+			"Yalnızca Kamu Denetçiliği Kurumuna",
+			"Türkiye Büyük Millet Meclisine ve yetkili makamlara"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 3 üncü maddesine göre Türk vatandaşları kendileriyle veya kamu ile ilgili dilek ve şikâyetleri hakkında Türkiye Büyük Millet Meclisine ve yetkili makamlara yazı ile başvurma hakkına sahiptir.",
+		"legalRef": {
+			"law": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun",
+			"lawId": "3071",
+			"article": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3071.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3071 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan konu için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"dilekce",
+			"3071"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-3071-002",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/dilekce-hakki",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "3071 sayılı Kanun'a göre Türkiye'de ikamet eden bir yabancı dilekçe hakkından hangi şartlarla yararlanabilir?",
+		"options": [
+			"Dilekçesini kendi dilinde yazmak ve noter onayı almak kaydıyla",
+			"Yalnızca bir avukat aracılığıyla başvurmak kaydıyla",
+			"Karşılıklılık esası gözetilmek ve dilekçesini Türkçe yazmak kaydıyla",
+			"Yalnızca çalışma izni bulunmak kaydıyla",
+			"Hiçbir şarta bağlı olmaksızın, Türk vatandaşlarıyla aynı şekilde"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 3 üncü maddesinin ikinci fıkrasına göre Türkiye'de ikamet eden yabancılar, karşılıklılık esası gözetilmek ve dilekçelerinin Türkçe yazılması kaydıyla dilekçe hakkından yararlanabilir.",
+		"legalRef": {
+			"law": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun",
+			"lawId": "3071",
+			"article": "3",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3071.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3071 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan konu için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"dilekce",
+			"3071"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-3071-003",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/dilekce-hakki",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "3071 sayılı Kanun'a göre aşağıdakilerden hangisi dilekçede bulunması zorunlu unsurlardan biri değildir?",
+		"options": [
+			"Dilekçe sahibinin telefon numarası",
+			"Dilekçe sahibinin imzası",
+			"Dilekçe sahibinin adı ve soyadı",
+			"Dilekçe sahibinin iş veya ikametgâh adresi",
+			"Dilekçe sahibinin adı-soyadı ile imzasının birlikte bulunması"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 4 üncü maddesine göre dilekçelerde dilekçe sahibinin adı-soyadı ve imzası ile iş veya ikametgâh adresinin bulunması gerekir. Telefon numarası bu zorunlu unsurlar arasında sayılmamıştır.",
+		"legalRef": {
+			"law": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun",
+			"lawId": "3071",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3071.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3071 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan konu için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"dilekce",
+			"3071"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-3071-004",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/dilekce-hakki",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "3071 sayılı Kanun'a göre konusuyla ilgili olmayan bir idari makama verilen dilekçe hakkında ne yapılır?",
+		"options": [
+			"Dilekçe işleme konulmadan sahibine iade edilir",
+			"Dilekçe sahibinden yeni bir dilekçe vermesi istenir",
+			"Dilekçe incelenmeden dosyasına kaldırılır",
+			"Dilekçe Türkiye Büyük Millet Meclisi Dilekçe Komisyonuna gönderilir",
+			"Bu makam tarafından yetkili idari makama gönderilir ve dilekçe sahibine bilgi verilir"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 5 inci maddesine göre dilekçe konusuyla ilgili olmayan bir idari makama verilirse bu makam tarafından yetkili idari makama gönderilir ve ayrıca dilekçe sahibine de bilgi verilir.",
+		"legalRef": {
+			"law": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun",
+			"lawId": "3071",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3071.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3071 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan konu için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"dilekce",
+			"3071"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-3071-005",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/dilekce-hakki",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "3071 sayılı Kanun'a göre aşağıdaki dilekçelerden hangisi incelenebilir niteliktedir?",
+		"options": [
+			"Belli bir konuyu ihtiva etmeyen dilekçe",
+			"Kamu ile ilgili bir şikâyeti belirli bir konu hâlinde anlatan ve zorunlu unsurları taşıyan dilekçe",
+			"Dilekçe sahibinin imzası bulunmayan dilekçe",
+			"Yargı mercilerinin görevine giren bir konuya ilişkin dilekçe",
+			"İş veya ikametgâh adresi bulunmayan dilekçe"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 6 ncı maddesine göre belli bir konuyu ihtiva etmeyen, yargı mercilerinin görevine giren konularla ilgili olan ve 4 üncü maddedeki şartlardan (ad-soyad, imza, adres) herhangi birini taşımayan dilekçeler incelenemez.",
+		"legalRef": {
+			"law": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun",
+			"lawId": "3071",
+			"article": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3071.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3071 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan konu için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"dilekce",
+			"3071"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-3071-006",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/dilekce-hakki",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "3071 sayılı Kanun'a göre yetkili makamlara yapılan dilekçe başvurularının sonucu dilekçe sahibine en geç ne kadar sürede bildirilir?",
+		"options": [
+			"On beş iş günü içinde",
+			"Altmış gün içinde",
+			"Kırk beş gün içinde gerekçe gösterilmeksizin",
+			"Otuz gün içinde gerekçeli olarak",
+			"On gün içinde"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 7 nci maddesine göre başvuruların sonucu veya yapılmakta olan işlemin safahatı hakkında dilekçe sahiplerine en geç otuz gün içinde gerekçeli olarak cevap verilir.",
+		"legalRef": {
+			"law": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun",
+			"lawId": "3071",
+			"article": "7",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3071.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3071 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan konu için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"dilekce",
+			"3071"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-3071-007",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/dilekce-hakki",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Bir idare, otuz günlük süre içinde başvurunun sonucunu değil yalnızca işlemin safahatını dilekçe sahibine bildirmiştir. 3071 sayılı Kanun'a göre bu durumda idarenin yükümlülüğü nedir?",
+		"options": [
+			"Başka bir işlem yapmaya gerek yoktur; safahat bildirimi yükümlülüğü sona erdirir",
+			"İşlem sonuçlandığında alınan sonucu ayrıca bildirmek",
+			"Sonucu yalnızca dilekçe sahibi talep ederse bildirmek",
+			"Dilekçe sahibinden yeniden başvurmasını istemek",
+			"Dilekçeyi Türkiye Büyük Millet Meclisine göndermek"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 7 nci maddesine göre işlem safahatının duyurulması hâlinde alınan sonuç ayrıca bildirilir. Safahat bildirimi sonucun bildirilmesi yükümlülüğünü ortadan kaldırmaz.",
+		"legalRef": {
+			"law": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun",
+			"lawId": "3071",
+			"article": "7",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3071.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3071 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan konu için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"dilekce",
+			"3071"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-3071-008",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/dilekce-hakki",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "3071 sayılı Kanun'a göre Türkiye Büyük Millet Meclisine gönderilen dilekçelerin Dilekçe Komisyonunda incelenip karara bağlanması ne kadar sürede sonuçlandırılır?",
+		"options": [
+			"Yasama dönemi sonuna kadar",
+			"On beş gün içinde",
+			"Otuz gün içinde",
+			"Altmış gün içinde",
+			"Doksan gün içinde"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 8 inci maddesine göre TBMM'ye gönderilen dilekçelerin Dilekçe Komisyonunda incelenmesi ve karara bağlanması altmış gün içinde sonuçlandırılır.",
+		"legalRef": {
+			"law": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun",
+			"lawId": "3071",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3071.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3071 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan konu için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"dilekce",
+			"3071"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-3071-009",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/dilekce-hakki",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "3071 sayılı Kanun'a göre Türkiye Büyük Millet Meclisi Dilekçe Komisyonunca gönderilen dilekçeleri ilgili kamu kurum ve kuruluşları ne kadar sürede cevaplandırır?",
+		"options": [
+			"Kırk beş gün içinde",
+			"Yedi gün içinde",
+			"Otuz gün içinde",
+			"Altmış gün içinde",
+			"On beş gün içinde"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 8 inci maddesine göre ilgili kamu kurum ve kuruluşları, Dilekçe Komisyonunca gönderilen dilekçeleri otuz gün içinde cevaplandırır; Komisyondaki inceleme süresi ise altmış gündür.",
+		"legalRef": {
+			"law": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun",
+			"lawId": "3071",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3071.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3071 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan konu için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"dilekce",
+			"3071"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	},
+	{
+		"id": "om-3071-010",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/dilekce-hakki",
+		"scope": "ortak",
+		"difficulty": "uzman",
+		"stem": "3071 sayılı Kanun'a göre Türkiye Büyük Millet Meclisi Dilekçe Komisyonunun görevleriyle ilgili yetkileri bakımından aşağıdakilerden hangisi yanlıştır?",
+		"options": [
+			"İnceleme sonucunda ilgili kamu görevlisine doğrudan disiplin cezası verebilir",
+			"Kamu kurumu niteliğindeki meslek kuruluşlarından bilgi ve belge alabilir",
+			"İdari denetimin yapılmasını isteyebilir",
+			"Özel kuruluşlardan da bilgi ve belge isteyebilir",
+			"Bilirkişi görevlendirebilir ve yerinde inceleme yapabilir"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 8 inci maddesinin ikinci fıkrasına göre Dilekçe Komisyonu; kamu kurum ve kuruluşları, kamu kurumu niteliğindeki meslek kuruluşları ve özel kuruluşlardan bilgi ve belge almak, ilgilileri çağırmak, idari denetim istemek, bilirkişi görevlendirmek ve yerinde inceleme yapmak yetkisine sahiptir. Disiplin cezası verme yetkisi sayılmamıştır.",
+		"legalRef": {
+			"law": "3071 sayılı Dilekçe Hakkının Kullanılmasına Dair Kanun",
+			"lawId": "3071",
+			"article": "8",
+			"clause": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3071.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3071 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; çıkmış soru eşleştirmesinde boş kalan konu için yazıldı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"dilekce",
+			"3071"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-19"
+	}
+]

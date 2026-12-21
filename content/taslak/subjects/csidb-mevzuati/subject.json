@@ -1,0 +1,96 @@
+{
+	"id": "csidb-mevzuati",
+	"name": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı Mevzuatı",
+	"shortName": "ÇŞİDB Mevzuatı",
+	"description": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı görevde yükselme sınavına özgü konular: 1 sayılı Cumhurbaşkanlığı Kararnamesinin Bakanlığın teşkilatını ve görevlerini düzenleyen 97-126 ncı maddeleri, 2872 sayılı Çevre Kanunu, 7552 sayılı İklim Kanunu, 3194 sayılı İmar Kanunu ve 5393 sayılı Belediye Kanunu; Şube Müdürü (Teknik) alanından 3621 sayılı Kıyı Kanunu, 4708 sayılı Yapı Denetimi Hakkında Kanun, 2942 sayılı Kamulaştırma Kanunu, 5543 sayılı İskân Kanunu, 775 sayılı Gecekondu Kanunu, Sıfır Atık Yönetmeliği, ÇED Yönetmeliği ve Planlı Alanlar İmar Yönetmeliği.",
+	"scope": "alan",
+	"basis": "mevzuat",
+	"order": 14,
+	"icon": "Building2",
+	"topics": [
+		{
+			"id": "csidb-mevzuati/cevre-kanunu",
+			"slug": "cevre-kanunu",
+			"name": "Çevre Kanunu (2872)",
+			"order": 1,
+			"estimatedMinutes": 14
+		},
+		{
+			"id": "csidb-mevzuati/iklim-kanunu",
+			"slug": "iklim-kanunu",
+			"name": "İklim Kanunu (7552)",
+			"order": 2,
+			"estimatedMinutes": 12
+		},
+		{
+			"id": "csidb-mevzuati/imar-kanunu",
+			"slug": "imar-kanunu",
+			"name": "İmar Kanunu (3194)",
+			"order": 3,
+			"estimatedMinutes": 14
+		},
+		{
+			"id": "csidb-mevzuati/belediye-kanunu",
+			"slug": "belediye-kanunu",
+			"name": "Belediye Kanunu (5393)",
+			"order": 4,
+			"estimatedMinutes": 14
+		},
+		{
+			"id": "csidb-mevzuati/kiyi-kanunu",
+			"slug": "kiyi-kanunu",
+			"name": "Kıyı Kanunu (3621)",
+			"order": 5,
+			"estimatedMinutes": 10
+		},
+		{
+			"id": "csidb-mevzuati/yapi-denetimi",
+			"slug": "yapi-denetimi",
+			"name": "Yapı Denetimi (4708)",
+			"order": 6,
+			"estimatedMinutes": 12
+		},
+		{
+			"id": "csidb-mevzuati/kamulastirma-kanunu",
+			"slug": "kamulastirma-kanunu",
+			"name": "Kamulaştırma Kanunu (2942)",
+			"order": 7,
+			"estimatedMinutes": 14
+		},
+		{
+			"id": "csidb-mevzuati/iskan-kanunu",
+			"slug": "iskan-kanunu",
+			"name": "İskân Kanunu (5543)",
+			"order": 8,
+			"estimatedMinutes": 10
+		},
+		{
+			"id": "csidb-mevzuati/gecekondu-kanunu",
+			"slug": "gecekondu-kanunu",
+			"name": "Gecekondu Kanunu (775)",
+			"order": 9,
+			"estimatedMinutes": 10
+		},
+		{
+			"id": "csidb-mevzuati/sifir-atik-yonetmeligi",
+			"slug": "sifir-atik-yonetmeligi",
+			"name": "Sıfır Atık Yönetmeliği",
+			"order": 10,
+			"estimatedMinutes": 10
+		},
+		{
+			"id": "csidb-mevzuati/ced-yonetmeligi",
+			"slug": "ced-yonetmeligi",
+			"name": "ÇED Yönetmeliği",
+			"order": 11,
+			"estimatedMinutes": 12
+		},
+		{
+			"id": "csidb-mevzuati/planli-alanlar-imar-yonetmeligi",
+			"slug": "planli-alanlar-imar-yonetmeligi",
+			"name": "Planlı Alanlar İmar Yönetmeliği",
+			"order": 12,
+			"estimatedMinutes": 14
+		}
+	]
+}

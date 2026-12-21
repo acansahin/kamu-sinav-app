@@ -73,6 +73,8 @@ export const FREE_TOPIC_BY_SUBJECT: ReadonlyMap<string, string> = new Map([
 	["yakin-tarih", "inonu-donemi-ve-ikinci-dunya-savasi"],
 	["cografya", "konum-ve-yer-sekilleri"],
 	["edebiyat", "eski-turk-edebiyati"],
+	["ortak-mevzuat", "kisisel-verilerin-korunmasi"],
+	["csidb-mevzuati", "bakanlik-teskilati-ve-gorevleri"],
 ]);
 
 export const FREE_TEST_SLUG = "test-1";

@@ -1,0 +1,124 @@
+{
+	"id": "csidb-memur-deneme-1",
+	"name": "ÇŞİDB GYS Memur Denemesi 1 — 50 Soru",
+	"examKind": "gorevde-yukselme",
+	"questionCount": 50,
+	"durationSeconds": 4500,
+	"passingScore": 60,
+	"negativeMarking": false,
+	"status": "review",
+	"createdAt": "2026-12-20",
+	"note": "27 Şubat 2027 ÇŞİDB GYS Memur konu dağılımına (GYS Akademi tablosu; resmî ilan eki doğrulanamadı) göre seçilmiş sabit soru listesi. Uygulamadaki şablon şeması konu düzeyinde dağılım desteklemediği için bu dosya derlemeye girmez; yayın aşamasında şema veya sabit liste desteği eklenmelidir.",
+	"sections": [
+		{
+			"title": "1 sayılı CBK, ÇŞİDB teşkilat ve görevleri (m.97–126)",
+			"count": 8,
+			"questionIds": [
+				"csb-teskilat-051",
+				"csb-teskilat-057",
+				"csb-teskilat-019",
+				"csb-teskilat-101",
+				"csb-teskilat-061",
+				"csb-teskilat-092",
+				"csb-teskilat-015",
+				"csb-teskilat-045"
+			]
+		},
+		{
+			"title": "657 sayılı Devlet Memurları Kanunu",
+			"count": 8,
+			"questionIds": [
+				"657-genel-030",
+				"657-hak-043",
+				"657-yasak-008",
+				"657-hak-047",
+				"657-genel-038",
+				"657-atama-012",
+				"657-sona-001",
+				"657-hak-050"
+			]
+		},
+		{
+			"title": "Hastalık Raporları Yönetmeliği",
+			"count": 5,
+			"questionIds": [
+				"om-rapor-030",
+				"om-rapor-028",
+				"om-rapor-021",
+				"om-rapor-025",
+				"om-rapor-020"
+			]
+		},
+		{
+			"title": "6245 sayılı Harcırah Kanunu",
+			"count": 5,
+			"questionIds": [
+				"om-harcirah-066",
+				"om-harcirah-018",
+				"om-harcirah-025",
+				"om-harcirah-027",
+				"om-harcirah-035"
+			]
+		},
+		{
+			"title": "Atatürk İlkeleri ve İnkılap Tarihi",
+			"count": 4,
+			"questionIds": [
+				"ataturk-hazirlik-011",
+				"ataturk-inkilap-022",
+				"ataturk-inkilap-003",
+				"ataturk-inkilap-004"
+			]
+		},
+		{
+			"title": "6698 sayılı KVKK",
+			"count": 4,
+			"questionIds": [
+				"om-kvkk-016",
+				"om-kvkk-025",
+				"om-kvkk-006",
+				"om-kvkk-056"
+			]
+		},
+		{
+			"title": "Resmî Yazışma Yönetmeliği",
+			"count": 4,
+			"questionIds": [
+				"yazisma-bolum-034",
+				"yazisma-bolum-004",
+				"yazisma-bolum-003",
+				"yazisma-ozellik-002"
+			]
+		},
+		{
+			"title": "4982 sayılı Bilgi Edinme Hakkı Kanunu",
+			"count": 4,
+			"questionIds": [
+				"etik-saydam-029",
+				"etik-saydam-001",
+				"etik-saydam-031",
+				"om-bey-009"
+			]
+		},
+		{
+			"title": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+			"count": 4,
+			"questionIds": [
+				"om-isg-027",
+				"om-isg-014",
+				"om-isg-006",
+				"om-isg-041"
+			]
+		},
+		{
+			"title": "3628 sayılı Kanun ve Mal Bildirimi Yönetmeliği",
+			"count": 4,
+			"questionIds": [
+				"om-malb-005",
+				"om-malb-006",
+				"om-malb-038",
+				"etik-cikar-014"
+			]
+		}
+	]
+}
