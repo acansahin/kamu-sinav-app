@@ -142,5 +142,185 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-rapor-061",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/hastalik-raporlari-ve-refakat-izni",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Yönetmeliğe göre yurt dışında bulunan ve azami hastalık izni süresini kullanan memurun göreve başlayabilmek için ibraz edeceği iyileşme raporu nasıl düzenlenir?",
+		"options": [
+			"Aile hekimince",
+			"İyileşme raporu aranmaz",
+			"Dış temsilcilik tabibince",
+			"Yalnızca Türkiye'deki bir sağlık kurulunca",
+			"Mahalli usule göre"
+		],
+		"correctIndex": 4,
+		"explanation": "Yönetmeliğin 9 uncu maddesine göre azami izni kullanan memur iyileştiğine dair resmi sağlık kurulu raporu ibraz eder; bu rapor yurt dışındaki memurlar için mahalli usule göre düzenlenir.",
+		"legalRef": {
+			"law": "Devlet Memurlarına Verilecek Hastalık Raporları ile Hastalık ve Refakat İznine İlişkin Usul ve Esaslar Hakkında Yönetmelik",
+			"lawId": "2011/2226",
+			"article": "9",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/3.5.20112226.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2011/2226 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Yönetmeliğin mevzuat.gov.tr'deki metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"hastalik-izni",
+			"refakat-izni"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-rapor-062",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/hastalik-raporlari-ve-refakat-izni",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Hastalık Raporları ile Hastalık ve Refakat İzni Yönetmeliği'nin kapsamına aşağıdakilerden hangisi de girer?",
+		"options": [
+			"İş Kanunu'na tabi kamu işçileri",
+			"Belediye meclis üyeleri",
+			"Askerlik yükümlüleri",
+			"657 sayılı Kanun'un ek geçici maddelerine göre aylık almakta olan personel",
+			"Özel sektör çalışanları"
+		],
+		"correctIndex": 3,
+		"explanation": "Yönetmeliğin 2 nci maddesine göre Yönetmelik, 657 sayılı Kanun'un 1 inci maddesinin birinci fıkrası kapsamındaki memurlar ile anılan Kanunun ek geçici maddelerine göre aylık almakta olan personel hakkında uygulanır.",
+		"legalRef": {
+			"law": "Devlet Memurlarına Verilecek Hastalık Raporları ile Hastalık ve Refakat İznine İlişkin Usul ve Esaslar Hakkında Yönetmelik",
+			"lawId": "2011/2226",
+			"article": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/3.5.20112226.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2011/2226 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Yönetmeliğin mevzuat.gov.tr'deki metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"hastalik-izni",
+			"refakat-izni"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-rapor-063",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/hastalik-raporlari-ve-refakat-izni",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Yönetmeliğe göre hastalık raporunun aslı yerine örneğini disiplin amirine gönderen memur, raporun aslını ne zaman teslim etmelidir?",
+		"options": [
+			"Bir sonraki takvim yılı başında",
+			"Rapor süresinin yarısında",
+			"Rapor süresi sonunda",
+			"Hiçbir zaman, örnek yeterlidir",
+			"Raporun alındığı gün"
+		],
+		"correctIndex": 2,
+		"explanation": "Yönetmeliğin 7 nci maddesinin üçüncü fıkrasına göre raporun örneği gönderilmişse rapor süresi sonunda aslının teslim edilmesi zorunludur.",
+		"legalRef": {
+			"law": "Devlet Memurlarına Verilecek Hastalık Raporları ile Hastalık ve Refakat İznine İlişkin Usul ve Esaslar Hakkında Yönetmelik",
+			"lawId": "2011/2226",
+			"article": "7",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/3.5.20112226.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2011/2226 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Yönetmeliğin mevzuat.gov.tr'deki metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"hastalik-izni",
+			"refakat-izni"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-rapor-064",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/hastalik-raporlari-ve-refakat-izni",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "Yönetmeliğe göre 'sağlık hizmeti sunucusu' tanımına aşağıdakilerden hangisi girer?",
+		"options": [
+			"Yalnızca aile sağlığı merkezleri",
+			"Sağlık hizmeti sunan gerçek kişiler ile kamu ve özel hukuk tüzel kişileri ve bunların şubeleri",
+			"Yalnızca üniversite hastaneleri",
+			"Yalnızca eczaneler",
+			"Yalnızca devlet hastaneleri"
+		],
+		"correctIndex": 1,
+		"explanation": "Yönetmeliğin 4 üncü maddesine göre sağlık hizmeti sunucusu; sağlık hizmeti sunan ve/veya üreten gerçek kişiler ile kamu tüzel kişileri veya özel hukuk tüzel kişileri ve bunların tüzel kişiliği bulunmayan şubeleridir.",
+		"legalRef": {
+			"law": "Devlet Memurlarına Verilecek Hastalık Raporları ile Hastalık ve Refakat İznine İlişkin Usul ve Esaslar Hakkında Yönetmelik",
+			"lawId": "2011/2226",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/3.5.20112226.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2011/2226 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Yönetmeliğin mevzuat.gov.tr'deki metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"hastalik-izni",
+			"refakat-izni"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-rapor-065",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/hastalik-raporlari-ve-refakat-izni",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "Hastalık Raporları ile Hastalık ve Refakat İzni Yönetmeliği'nin amacı aşağıdakilerden hangisini düzenlemek değildir?",
+		"options": [
+			"Memurların yıllık izin sürelerini",
+			"Refakat iznine ilişkin usul ve esasları",
+			"Raporların hangi hekim veya kurullarca verileceğini",
+			"Raporların sürelerini",
+			"Hastalık raporlarının hangi hâllerde verileceğini"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 1 inci maddesine göre amaç; hastalık raporlarının hangi hâllerde, hangi hekim veya kurullarca verileceği, raporların süreleri ile hastalık ve refakat iznine ilişkin usul ve esasları düzenlemektir. Yıllık izin süreleri 657 sayılı Kanun'da düzenlenir.",
+		"legalRef": {
+			"law": "Devlet Memurlarına Verilecek Hastalık Raporları ile Hastalık ve Refakat İznine İlişkin Usul ve Esaslar Hakkında Yönetmelik",
+			"lawId": "2011/2226",
+			"article": "1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/3.5.20112226.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2011/2226 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Yönetmeliğin mevzuat.gov.tr'deki metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"hastalik-izni",
+			"refakat-izni"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
 	}
 ]

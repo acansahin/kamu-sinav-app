@@ -180,6 +180,150 @@
 		"updatedAt": "2026-12-22"
 	},
 	{
+		"id": "om-2946-024",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-konutlari",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "2946 sayılı Kanun'a göre kamu konutunda oturma şartlarını taşımadığı sonradan anlaşılan personel konutu ne kadar süre içinde boşaltmalıdır?",
+		"options": [
+			"Tebligattan itibaren iki ay içinde",
+			"Tebligattan itibaren on beş gün içinde",
+			"Beş yıllık süre dolunca",
+			"Derhal, süre verilmeden",
+			"Tebligattan itibaren bir yıl içinde"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 7 nci maddesine göre oturma şartlarını taşımadığı anlaşılanlar tebligattan itibaren iki ay içinde konutu boşaltır.",
+		"legalRef": {
+			"law": "2946 sayılı Kamu Konutları Kanunu",
+			"lawId": "2946",
+			"article": "7",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2946.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2946 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; DHMİ Şef (İdari) çıkmış sorularındaki konu dağılımı dikkate alındı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2946",
+			"kamu-konutlari"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-2946-025",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-konutlari",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "2946 sayılı Kanun'a göre emekliye ayrılan sıra tahsisli konut sakini konutu hangi süre içinde boşaltmalıdır?",
+		"options": [
+			"Emeklilik tarihinden itibaren on beş gün içinde",
+			"Emekliler konutta oturmaya devam edebilir",
+			"Kurumla ilişiğinin kesildiği tarihten itibaren iki ay içinde",
+			"Emeklilik tarihinden itibaren altı ay içinde",
+			"Beş yıllık süre dolana kadar oturabilir"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 7 nci maddesine göre emeklilik, istifa, nakil gibi nedenlerle memuriyet sıfatı kalkanlar ilişiklerinin kesildiği tarihten itibaren iki ay içinde konutu boşaltır.",
+		"legalRef": {
+			"law": "2946 sayılı Kamu Konutları Kanunu",
+			"lawId": "2946",
+			"article": "7",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2946.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2946 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; DHMİ Şef (İdari) çıkmış sorularındaki konu dağılımı dikkate alındı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2946",
+			"kamu-konutlari"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-2946-026",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-konutlari",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "2946 sayılı Kanun'a göre süresinde boşaltılmayan kamu konutunun zorla boşaltılması sürecinde idareye veya yargıya başvurulması ne sonuç doğurur?",
+		"options": [
+			"Kira bedelini yarıya indirir",
+			"Konutun tapusunu sakine geçirir",
+			"Boşaltmayı bir yıl erteler",
+			"Boşaltma işleminin infazını durdurmaz",
+			"Boşaltma işlemini kendiliğinden durdurur"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 8 inci maddesine göre konut kolluk kuvvetiyle bir hafta içinde zorla boşaltılır; idareye ve yargıya başvurulması infazı durdurmaz.",
+		"legalRef": {
+			"law": "2946 sayılı Kamu Konutları Kanunu",
+			"lawId": "2946",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2946.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2946 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; DHMİ Şef (İdari) çıkmış sorularındaki konu dağılımı dikkate alındı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2946",
+			"kamu-konutlari"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-2946-027",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-konutlari",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "2946 sayılı Kanun'a göre inşa edilecek kamu konutlarının brüt alanının sosyal konut alanını aşamayacağı kuralı hangi konutlara uygulanmaz?",
+		"options": [
+			"Hizmet tahsisli konutlara",
+			"Özel tahsisli konutlar ile yönetmelikte belirlenen görev tahsisli konutlara",
+			"Yurt içindeki bütün konutlara",
+			"Sıra tahsisli konutlara",
+			"Belediyelere ait bütün konutlara"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 9 uncu maddesine göre konutların brüt alanı 2487 sayılı Kanun'daki sosyal konut alanını geçemez; özel tahsisli ve yönetmelikte belirlenen görev tahsisli konutlar bu sınırın dışındadır.",
+		"legalRef": {
+			"law": "2946 sayılı Kamu Konutları Kanunu",
+			"lawId": "2946",
+			"article": "9",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2946.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2946 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; DHMİ Şef (İdari) çıkmış sorularındaki konu dağılımı dikkate alındı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2946",
+			"kamu-konutlari"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
 		"id": "om-kky-026",
 		"subjectId": "ortak-mevzuat",
 		"topicId": "ortak-mevzuat/kamu-konutlari",
@@ -569,6 +713,450 @@
 			"law": "Kamu Konutları Yönetmeliği",
 			"lawId": "848345",
 			"article": "9",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.848345.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "Kamu Konutları Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; DHMİ Şef (İdari) çıkmış sorularında sorulan kira ve çıkma süresi konuları güncel metne göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2946",
+			"kamu-konutlari",
+			"yonetmelik"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-kky-037",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-konutlari",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "Kamu Konutları Yönetmeliği'ne göre hizmet binaları içinde bulunan konutlar hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Yalnızca kira bedeli alınmaz, diğer hükümler uygulanmaz",
+			"Yönetmelik kapsamındadır",
+			"Belediyeye devredilir",
+			"Yönetmelik kapsamı dışındadır",
+			"Yalnızca yurt dışında kapsamdadır"
+		],
+		"correctIndex": 1,
+		"explanation": "Kamu Konutları Yönetmeliği'nin 2 nci maddesine göre hizmet binaları içindeki konutlar da Yönetmelik kapsamındadır.",
+		"legalRef": {
+			"law": "Kamu Konutları Yönetmeliği",
+			"lawId": "848345",
+			"article": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.848345.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "Kamu Konutları Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; DHMİ Şef (İdari) çıkmış sorularında sorulan kira ve çıkma süresi konuları güncel metne göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2946",
+			"kamu-konutlari",
+			"yonetmelik"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-kky-038",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-konutlari",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Kamu Konutları Yönetmeliği'ndeki tanıma göre 'yönetici' kimdir?",
+		"options": [
+			"Konut tahsis komisyonu başkanı",
+			"Belediyece atanan site görevlisi",
+			"Konut sakinlerince kendi aralarından seçilen ve yakıt dışındaki müşterek hizmetleri yürüten kişi",
+			"Kurumun en üst amiri",
+			"Milli Emlak Genel Müdürü"
+		],
+		"correctIndex": 2,
+		"explanation": "Yönetmeliğin 3 üncü maddesine göre yönetici, konut sakinlerince kendi aralarından seçilen ve yakıt dışındaki müşterek hizmetleri yürüten kişidir.",
+		"legalRef": {
+			"law": "Kamu Konutları Yönetmeliği",
+			"lawId": "848345",
+			"article": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.848345.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "Kamu Konutları Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; DHMİ Şef (İdari) çıkmış sorularında sorulan kira ve çıkma süresi konuları güncel metne göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2946",
+			"kamu-konutlari",
+			"yonetmelik"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-kky-039",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-konutlari",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Kamu Konutları Yönetmeliği'ne göre genel bütçeli dairelerin Devlet konutu tahsis talebi en geç ne kadar sürede sonuçlandırılır?",
+		"options": [
+			"Süre sınırı yoktur",
+			"Talepten itibaren on gün içinde",
+			"Talepten itibaren bir yıl içinde",
+			"Talepten itibaren üç ay içinde",
+			"Talepten itibaren bir ay içinde"
+		],
+		"correctIndex": 4,
+		"explanation": "Yönetmeliğin 6 ncı maddesine göre tahsis, talepten itibaren en geç bir ay içinde yapılır.",
+		"legalRef": {
+			"law": "Kamu Konutları Yönetmeliği",
+			"lawId": "848345",
+			"article": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.848345.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "Kamu Konutları Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; DHMİ Şef (İdari) çıkmış sorularında sorulan kira ve çıkma süresi konuları güncel metne göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2946",
+			"kamu-konutlari",
+			"yonetmelik"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-kky-040",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-konutlari",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Kamu Konutları Yönetmeliği'ne göre sıra tahsisli konut için beyannamede kasten yanlış beyanda bulunan personel hakkında ne yapılır?",
+		"options": [
+			"Yalnızca puanı yarıya indirilir",
+			"Kovuşturma açılır ve kendisine konut tahsis edilmez",
+			"Kira bedeli iki katına çıkarılır",
+			"Uyarılır ve sıraya alınır",
+			"Hiçbir işlem yapılmaz"
+		],
+		"correctIndex": 1,
+		"explanation": "Yönetmeliğin 14 üncü maddesine göre kasten yanlış beyanda bulunanlar hakkında kovuşturma yapılır ve konut tahsis edilmez.",
+		"legalRef": {
+			"law": "Kamu Konutları Yönetmeliği",
+			"lawId": "848345",
+			"article": "14",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.848345.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "Kamu Konutları Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; DHMİ Şef (İdari) çıkmış sorularında sorulan kira ve çıkma süresi konuları güncel metne göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2946",
+			"kamu-konutlari",
+			"yonetmelik"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-kky-041",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-konutlari",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "Kamu Konutları Yönetmeliği'ne göre konut tahsisi personele bildirilmeden konutun anahtarı teslim edilebilir mi?",
+		"options": [
+			"Hayır, tahsis bildirilmeden anahtar verilmez",
+			"Evet, sözlü talimatla verilebilir",
+			"Evet, yöneticinin onayıyla verilebilir",
+			"Evet, acil durumlarda her zaman verilebilir",
+			"Evet, kira peşin ödenirse verilebilir"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 17 nci maddesine göre tahsis personele bildirilmeden konutun anahtarı verilmez.",
+		"legalRef": {
+			"law": "Kamu Konutları Yönetmeliği",
+			"lawId": "848345",
+			"article": "17",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.848345.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "Kamu Konutları Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; DHMİ Şef (İdari) çıkmış sorularında sorulan kira ve çıkma süresi konuları güncel metne göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2946",
+			"kamu-konutlari",
+			"yonetmelik"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-kky-042",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-konutlari",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Kamu Konutları Yönetmeliği'ne göre konut tahsis komisyonu kaç yedek üyeden oluşur?",
+		"options": [
+			"Dört",
+			"Üç",
+			"Bir",
+			"İki",
+			"Yedek üye yoktur"
+		],
+		"correctIndex": 3,
+		"explanation": "Yönetmeliğin 18 inci maddesine göre konut tahsis komisyonu üç asıl ve iki yedek üyeden oluşur.",
+		"legalRef": {
+			"law": "Kamu Konutları Yönetmeliği",
+			"lawId": "848345",
+			"article": "18",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.848345.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "Kamu Konutları Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; DHMİ Şef (İdari) çıkmış sorularında sorulan kira ve çıkma süresi konuları güncel metne göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2946",
+			"kamu-konutlari",
+			"yonetmelik"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-kky-043",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-konutlari",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Kamu Konutları Yönetmeliği'ndeki konut tiplerinden 'G tipi' konut hangisidir?",
+		"options": [
+			"Kalorifersiz ve giderleri oturanlarca karşılanan konut",
+			"634 sayılı Kat Mülkiyeti Kanunu'na tabi konut",
+			"Kerpiç, ahşap veya baraka nitelikli konut",
+			"Yurt dışındaki konut",
+			"Eşyalı görev tahsisli konut"
+		],
+		"correctIndex": 1,
+		"explanation": "Yönetmeliğin 21 inci maddesine göre G tipi, Kat Mülkiyeti Kanunu'na tabi konuttur. Kerpiç, ahşap, bağdadi ve baraka nitelikli konutlar F tipidir.",
+		"legalRef": {
+			"law": "Kamu Konutları Yönetmeliği",
+			"lawId": "848345",
+			"article": "21",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.848345.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "Kamu Konutları Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; DHMİ Şef (İdari) çıkmış sorularında sorulan kira ve çıkma süresi konuları güncel metne göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2946",
+			"kamu-konutlari",
+			"yonetmelik"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-kky-044",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-konutlari",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Kamu Konutları Yönetmeliği'ne göre sayman, kira kesintilerine ilişkin listeyi en geç ne zaman vermelidir?",
+		"options": [
+			"Üç ayda bir",
+			"Müteakip ayın birine kadar",
+			"Yıl sonunda",
+			"Her yıl Ocak ayı sonuna kadar",
+			"Müteakip ayın onuna kadar"
+		],
+		"correctIndex": 4,
+		"explanation": "Yönetmeliğin 23 üncü maddesine göre sayman kira kesintilerine ilişkin listeyi müteakip ayın onuna kadar verir.",
+		"legalRef": {
+			"law": "Kamu Konutları Yönetmeliği",
+			"lawId": "848345",
+			"article": "23",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.848345.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "Kamu Konutları Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; DHMİ Şef (İdari) çıkmış sorularında sorulan kira ve çıkma süresi konuları güncel metne göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2946",
+			"kamu-konutlari",
+			"yonetmelik"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-kky-045",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-konutlari",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Kamu Konutları Yönetmeliği'ne göre kira bedelini aylıktan kesmeyen görevliler hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Konutta oturan hiçbir şekilde sorumlu tutulamaz",
+			"Kesilmeyen kira terkin edilir",
+			"Yalnızca konut yöneticisi sorumludur",
+			"Tahakkuk memuru ve sayman sorumludur",
+			"Sorumluluk Milli Emlak Genel Müdürüne aittir"
+		],
+		"correctIndex": 3,
+		"explanation": "Yönetmeliğin 23 üncü maddesine göre kira bedelini kesmeyen tahakkuk memuru ve sayman sorumludur.",
+		"legalRef": {
+			"law": "Kamu Konutları Yönetmeliği",
+			"lawId": "848345",
+			"article": "23",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.848345.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "Kamu Konutları Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; DHMİ Şef (İdari) çıkmış sorularında sorulan kira ve çıkma süresi konuları güncel metne göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2946",
+			"kamu-konutlari",
+			"yonetmelik"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-kky-046",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-konutlari",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "Kamu Konutları Yönetmeliği'ne göre kapıcı ve bahçıvan giderlerini kim karşılar?",
+		"options": [
+			"Konutta oturanlar",
+			"Milli Emlak Genel Müdürlüğü",
+			"Belediye",
+			"Hazine",
+			"Kurum bütçesi"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 28 inci maddesine göre kapıcı, bahçıvan, aydınlatma, su ve gaz gibi giderler konutta oturanlarca karşılanır.",
+		"legalRef": {
+			"law": "Kamu Konutları Yönetmeliği",
+			"lawId": "848345",
+			"article": "28",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.848345.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "Kamu Konutları Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; DHMİ Şef (İdari) çıkmış sorularında sorulan kira ve çıkma süresi konuları güncel metne göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2946",
+			"kamu-konutlari",
+			"yonetmelik"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-kky-047",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-konutlari",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Kamu Konutları Yönetmeliği'ne göre konutta oturan personelin görevinden ayrılması gibi değişiklikleri amir ne kadar süre içinde bildirir?",
+		"options": [
+			"En geç on gün içinde",
+			"En geç iki ay içinde",
+			"En geç otuz gün içinde",
+			"En geç bir yıl içinde",
+			"Bildirim zorunluluğu yoktur"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 33 üncü maddesine göre amir, konutu boşaltmayı gerektiren değişiklikleri en geç on gün içinde bildirir.",
+		"legalRef": {
+			"law": "Kamu Konutları Yönetmeliği",
+			"lawId": "848345",
+			"article": "33",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.848345.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "Kamu Konutları Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; DHMİ Şef (İdari) çıkmış sorularında sorulan kira ve çıkma süresi konuları güncel metne göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2946",
+			"kamu-konutlari",
+			"yonetmelik"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-kky-048",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-konutlari",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Kamu Konutları Yönetmeliği'ne göre konut yöneticileri ne kadar süre için seçilir ve konutların iç kısımlarını yılda en az kaç defa kontrol eder?",
+		"options": [
+			"Bir yıl için seçilir, ayda bir kontrol eder",
+			"Süresiz seçilir, yılda dört defa kontrol eder",
+			"Bir yıl için seçilir, yılda en az iki defa kontrol eder",
+			"Beş yıl için seçilir, hiç kontrol etmez",
+			"İki yıl için seçilir, yılda bir defa kontrol eder"
+		],
+		"correctIndex": 2,
+		"explanation": "Yönetmeliğin 36 ncı maddesine göre yöneticiler bir yıl süreyle seçilir ve konutların iç kısımlarını yılda en az iki defa kontrol eder.",
+		"legalRef": {
+			"law": "Kamu Konutları Yönetmeliği",
+			"lawId": "848345",
+			"article": "36",
 			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.848345.pdf"
 		},
 		"source": {
