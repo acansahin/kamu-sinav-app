@@ -286,5 +286,401 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-tmy-049",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tasinir-mal-yonetimi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Taşınır Mal Yönetmeliği'ne göre fabrika ve imalathanelerdeki ilk madde, yarı mamul ve mamuller hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Hurda olarak kabul edilir",
+			"Yönetmelik kapsamı dışındadır, kendi düzenlemelerine tabidir",
+			"Milli Emlak Genel Müdürlüğüne devredilir",
+			"Tüketim malzemesi olarak Varlık İşlem Fişiyle kaydedilir",
+			"Yönetmeliğe göre demirbaş olarak kaydedilir"
+		],
+		"correctIndex": 1,
+		"explanation": "Yönetmeliğin 2 nci maddesine göre fabrika ve imalathanelerin ilk madde, yarı mamul ve mamulleri kapsam dışındadır; bunlar kendi düzenlemelerine tabidir.",
+		"legalRef": {
+			"law": "Taşınır Mal Yönetmeliği",
+			"lawId": "9014",
+			"article": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9014.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "10/10/2024 tarihli Taşınır Mal Yönetmeliği'nin (CB Kararı 9014) mevzuat.gov.tr'deki metninden yazılan AI taslağı; mülga 2006 yönetmeliği kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"tasinir-mal",
+			"5018"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-tmy-050",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tasinir-mal-yonetimi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "Taşınır Mal Yönetmeliği'ndeki tanıma göre il özel idarelerinde üst yönetici kimdir?",
+		"options": [
+			"Vali",
+			"Defterdar",
+			"Genel sekreter",
+			"Mali hizmetler müdürü",
+			"İl genel meclisi başkanı"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 4 üncü maddesine göre üst yönetici il özel idarelerinde vali, belediyelerde belediye başkanıdır.",
+		"legalRef": {
+			"law": "Taşınır Mal Yönetmeliği",
+			"lawId": "9014",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9014.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "10/10/2024 tarihli Taşınır Mal Yönetmeliği'nin (CB Kararı 9014) mevzuat.gov.tr'deki metninden yazılan AI taslağı; mülga 2006 yönetmeliği kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"tasinir-mal",
+			"5018"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-tmy-051",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tasinir-mal-yonetimi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Taşınır Mal Yönetmeliği'ndeki tanıma göre 'demirbaş' aşağıdakilerden hangisidir?",
+		"options": [
+			"Kiralanan taşınmaz",
+			"Tek kullanımda tükenen malzeme",
+			"Ambarda bekleyen hurda",
+			"Bağış yoluyla gelen nakit",
+			"Belirli bir hizmete tahsis edilen, süreye tabi olmadan uzun süre kullanılan ve kullanmakla yok olmayan taşınır"
+		],
+		"correctIndex": 4,
+		"explanation": "Yönetmeliğin 4 üncü maddesine göre demirbaş, belirli bir hizmete tahsis edilen, süreye tabi olmadan uzun süre kullanılan ve kullanmakla yok olmayan taşınırdır.",
+		"legalRef": {
+			"law": "Taşınır Mal Yönetmeliği",
+			"lawId": "9014",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9014.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "10/10/2024 tarihli Taşınır Mal Yönetmeliği'nin (CB Kararı 9014) mevzuat.gov.tr'deki metninden yazılan AI taslağı; mülga 2006 yönetmeliği kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"tasinir-mal",
+			"5018"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-tmy-052",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tasinir-mal-yonetimi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Taşınır Mal Yönetmeliği'ne göre birden fazla harcama biriminin taşınır kayıtlarının tutulması hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Bu durumda kayıt tutulmaz",
+			"Her harcama birimi için mutlaka ayrı kişi görevlendirilir",
+			"Bir kişi birden fazla harcama biriminin kayıtlarını ayrı ayrı tutabilir",
+			"Kayıtları muhasebe yetkilisi tutar",
+			"Kayıtlar tek bir harcama birimi adına birleştirilerek tutulur"
+		],
+		"correctIndex": 2,
+		"explanation": "Yönetmeliğin 6 ncı maddesine göre birden fazla harcama biriminin taşınır kayıtları bir kayıt yetkilisince, her biri için ayrı ayrı tutulabilir.",
+		"legalRef": {
+			"law": "Taşınır Mal Yönetmeliği",
+			"lawId": "9014",
+			"article": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9014.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "10/10/2024 tarihli Taşınır Mal Yönetmeliği'nin (CB Kararı 9014) mevzuat.gov.tr'deki metninden yazılan AI taslağı; mülga 2006 yönetmeliği kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"tasinir-mal",
+			"5018"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-tmy-053",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tasinir-mal-yonetimi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Taşınır Mal Yönetmeliği'ne göre Varlık İşlem Fişinin tarihi hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Dayanak belgeden en az bir ay önceki tarihi taşır",
+			"Dayanağı olan belgeden önceki bir tarihi taşıyamaz",
+			"Muhasebe kaydının yapıldığı yılın son günü yazılır",
+			"Tarih yazılmaz",
+			"Her zaman yılın ilk gününü taşır"
+		],
+		"correctIndex": 1,
+		"explanation": "Yönetmeliğin 10 uncu maddesine göre Varlık İşlem Fişi dayanağı olan belgeden önceki bir tarihi taşıyamaz.",
+		"legalRef": {
+			"law": "Taşınır Mal Yönetmeliği",
+			"lawId": "9014",
+			"article": "10",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9014.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "10/10/2024 tarihli Taşınır Mal Yönetmeliği'nin (CB Kararı 9014) mevzuat.gov.tr'deki metninden yazılan AI taslağı; mülga 2006 yönetmeliği kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"tasinir-mal",
+			"5018"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-tmy-054",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tasinir-mal-yonetimi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Taşınır Mal Yönetmeliği'ne göre kayıt ortamı, format ve dolum gibi yeniden kullanılabilir tüketim malzemeleri görev sona erdiğinde ne yapılır?",
+		"options": [
+			"Ambara iade edilmesi zorunludur",
+			"Personele satılır",
+			"Personelde kalır",
+			"Hurdaya ayrılır",
+			"İmha edilir"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 18 inci maddesine göre yeniden kullanılabilir tüketim malzemelerinin görev bitince ambara iadesi zorunludur.",
+		"legalRef": {
+			"law": "Taşınır Mal Yönetmeliği",
+			"lawId": "9014",
+			"article": "18",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9014.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "10/10/2024 tarihli Taşınır Mal Yönetmeliği'nin (CB Kararı 9014) mevzuat.gov.tr'deki metninden yazılan AI taslağı; mülga 2006 yönetmeliği kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"tasinir-mal",
+			"5018"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-tmy-055",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tasinir-mal-yonetimi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "Taşınır Mal Yönetmeliği'ne göre kurumun hayvanlarından yeni doğan canlılar nasıl kayda alınır?",
+		"options": [
+			"Yalnızca veteriner raporu ile",
+			"Taşınır Teslim Belgesi ile",
+			"Kayıttan Düşme Tutanağı ile",
+			"Varlık İşlem Fişi ile giriş yapılarak",
+			"Kayda alınmaz"
+		],
+		"correctIndex": 3,
+		"explanation": "Yönetmeliğin 21 inci maddesine göre yeni doğan canlılar Varlık İşlem Fişi ile kayda alınır.",
+		"legalRef": {
+			"law": "Taşınır Mal Yönetmeliği",
+			"lawId": "9014",
+			"article": "21",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9014.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "10/10/2024 tarihli Taşınır Mal Yönetmeliği'nin (CB Kararı 9014) mevzuat.gov.tr'deki metninden yazılan AI taslağı; mülga 2006 yönetmeliği kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"tasinir-mal",
+			"5018"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-tmy-056",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tasinir-mal-yonetimi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Taşınır Mal Yönetmeliği'ne göre doğrudan tüketilmek üzere teslim edilen tüketim malzemelerinde hangi hâlde Taşınır İstek Belgesi aranmaz?",
+		"options": [
+			"Malzeme yurt dışından alınmışsa",
+			"Hiçbir hâlde aranmaz",
+			"Harcama yetkilisi sözlü onay verirse",
+			"Teslim tutanağı bulunması hâlinde",
+			"Malzeme bedeli düşükse"
+		],
+		"correctIndex": 3,
+		"explanation": "Yönetmeliğin 22 nci maddesine göre doğrudan tüketimde teslim tutanağı varsa Taşınır İstek Belgesi aranmaz; ancak Varlık İşlem Fişi düzenlenmeden çıkış yapılamaz.",
+		"legalRef": {
+			"law": "Taşınır Mal Yönetmeliği",
+			"lawId": "9014",
+			"article": "22",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9014.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "10/10/2024 tarihli Taşınır Mal Yönetmeliği'nin (CB Kararı 9014) mevzuat.gov.tr'deki metninden yazılan AI taslağı; mülga 2006 yönetmeliği kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"tasinir-mal",
+			"5018"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-tmy-057",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tasinir-mal-yonetimi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Taşınır Mal Yönetmeliği'ne göre yurt dışı teşkilatında hurdaya ayrılan taşınırlar hakkında ne yapılır?",
+		"options": [
+			"Kayıtlarda tutulmaya devam edilir",
+			"Türkiye'ye getirilerek MKE'ye verilir",
+			"Büyükelçilik binasında süresiz saklanır",
+			"Yerel belediyeye bağışlanır",
+			"Mahallinde satılır veya imha edilir"
+		],
+		"correctIndex": 4,
+		"explanation": "Yönetmeliğin 28 inci maddesine göre yurt dışında hurdaya ayrılan taşınırlar mahallinde satılır veya imha edilir.",
+		"legalRef": {
+			"law": "Taşınır Mal Yönetmeliği",
+			"lawId": "9014",
+			"article": "28",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9014.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "10/10/2024 tarihli Taşınır Mal Yönetmeliği'nin (CB Kararı 9014) mevzuat.gov.tr'deki metninden yazılan AI taslağı; mülga 2006 yönetmeliği kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"tasinir-mal",
+			"5018"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-tmy-058",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tasinir-mal-yonetimi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Taşınır Mal Yönetmeliği'ne göre 150 İlk Madde ve Malzemeler Hesabındaki tüketim çıkışlarına ilişkin son dönem listesi en geç ne zaman muhasebe birimine gönderilir?",
+		"options": [
+			"Yılın son iş günü mesai bitimine kadar",
+			"Her ayın on beşine kadar",
+			"Mart ayı sonuna kadar",
+			"Takip eden yılın Ocak ayı sonuna kadar",
+			"Gönderilmez"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 30 uncu maddesine göre bu çıkışlar için aylık onaylı listeler gönderilir; son dönem listesi yılın son iş günü mesai bitimine kadar gönderilir.",
+		"legalRef": {
+			"law": "Taşınır Mal Yönetmeliği",
+			"lawId": "9014",
+			"article": "30",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9014.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "10/10/2024 tarihli Taşınır Mal Yönetmeliği'nin (CB Kararı 9014) mevzuat.gov.tr'deki metninden yazılan AI taslağı; mülga 2006 yönetmeliği kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"tasinir-mal",
+			"5018"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-tmy-059",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tasinir-mal-yonetimi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Taşınır Mal Yönetmeliği'ne göre İdare Taşınır Mal Yönetim Hesabı cetvellerinin imzalı nüshası nereye eklenir?",
+		"options": [
+			"Ambar devir tutanağına",
+			"Personel özlük dosyalarına",
+			"İdarenin kesin hesabına",
+			"Sayıştay Başkanlığı genel raporuna",
+			"Belediye meclisi tutanaklarına"
+		],
+		"correctIndex": 2,
+		"explanation": "Yönetmeliğin 35 inci maddesine göre konsolide görevlisince hazırlanan cetvellerin imzalı nüshası idarenin kesin hesabına eklenir.",
+		"legalRef": {
+			"law": "Taşınır Mal Yönetmeliği",
+			"lawId": "9014",
+			"article": "35",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9014.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "10/10/2024 tarihli Taşınır Mal Yönetmeliği'nin (CB Kararı 9014) mevzuat.gov.tr'deki metninden yazılan AI taslağı; mülga 2006 yönetmeliği kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"tasinir-mal",
+			"5018"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
 	}
 ]

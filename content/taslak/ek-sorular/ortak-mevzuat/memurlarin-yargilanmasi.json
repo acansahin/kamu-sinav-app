@@ -470,5 +470,329 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-4483-049",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/memurlarin-yargilanmasi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "4483 sayılı Kanun'a göre bir memur hakkında soruşturma izni süreci yürütülmesi, aynı fiil nedeniyle disiplin işlemi yapılmasına engel midir?",
+		"options": [
+			"Evet, yalnızca kınama cezası verilebilir",
+			"Hayır, disiplin hükümleri saklıdır",
+			"Evet, disiplin işlemi yapılamaz",
+			"Evet, ceza davası bitene kadar disiplin cezası verilemez ve zamanaşımı işler",
+			"Evet, disiplin kurulu kaldırılır"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 2 nci maddesine göre disiplin hükümleri saklıdır; soruşturma izni süreci disiplin işlemlerine engel değildir.",
+		"legalRef": {
+			"law": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+			"lawId": "4483",
+			"article": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4483.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4483 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7547 sayılı Kanun değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4483",
+			"memurlarin-yargilanmasi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-4483-050",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/memurlarin-yargilanmasi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "4483 sayılı Kanun'a göre ihbar veya şikâyette bulunanın kimlik ve adres şartları hangi durumda aranmaz?",
+		"options": [
+			"Şikâyetin bir sendika tarafından yapılması hâlinde",
+			"Şikâyetin sözlü yapılması hâlinde",
+			"Hiçbir durumda bu şartlardan vazgeçilmez",
+			"İddiaların sıhhati şüpheye mahal vermeyecek belgelerle ortaya konulmuş olması hâlinde",
+			"Şikâyetin internet üzerinden yapılması hâlinde"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 4 üncü maddesine göre iddiaların sıhhati şüpheye mahal vermeyecek belgelerle ortaya konulmuşsa kimlik ve adres şartı aranmaz.",
+		"legalRef": {
+			"law": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+			"lawId": "4483",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4483.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4483 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7547 sayılı Kanun değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4483",
+			"memurlarin-yargilanmasi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-4483-051",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/memurlarin-yargilanmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4483 sayılı Kanun'a göre ön incelemede Kanunda hüküm bulunmayan hâllerde hangi kanun hükümleri uygulanır?",
+		"options": [
+			"Ceza Muhakemesi Kanunu",
+			"Kabahatler Kanunu",
+			"Devlet Memurları Kanunu",
+			"İdari Yargılama Usulü Kanunu",
+			"Hukuk Muhakemeleri Kanunu"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 6 ncı maddesine göre ön incelemede bu Kanunda hüküm bulunmayan hâllerde Ceza Muhakemesi Kanunu hükümleri uygulanır.",
+		"legalRef": {
+			"law": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+			"lawId": "4483",
+			"article": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4483.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4483 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7547 sayılı Kanun değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4483",
+			"memurlarin-yargilanmasi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-4483-052",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/memurlarin-yargilanmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4483 sayılı Kanun'a göre ön inceleme yapanlar hakkında düzenlenen raporda görevlendirilenler arasında farklı görüşler varsa ne yapılır?",
+		"options": [
+			"Rapor düzenlenmez",
+			"Çoğunluk görüşü yazılır, azınlık görüşü yazılmaz",
+			"Farklı görüşler gerekçeleriyle birlikte ayrıca belirtilir",
+			"Görevlendirilenlerden biri görevden alınır",
+			"Ön inceleme baştan yapılır"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 6 ncı maddesine göre görüş içeren bir rapor düzenlenir; farklı görüşler gerekçeleriyle birlikte ayrıca belirtilir.",
+		"legalRef": {
+			"law": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+			"lawId": "4483",
+			"article": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4483.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4483 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7547 sayılı Kanun değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4483",
+			"memurlarin-yargilanmasi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-4483-053",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/memurlarin-yargilanmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4483 sayılı Kanun'a göre özel olarak sayılanlar dışındaki memurlar hakkında hazırlık soruşturması sırasında hâkim kararı gereken hâllerde kim karar verir?",
+		"options": [
+			"Sulh ceza hâkimi",
+			"İdare mahkemesi",
+			"Bölge idare mahkemesi",
+			"Ağır ceza mahkemesi",
+			"Yargıtay ilgili ceza dairesi"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 12 nci maddesine göre valiler gibi sayılanlar için Yargıtay ilgili ceza dairesi, kaymakamlar için il asliye ceza mahkemesi, diğerleri için sulh ceza hâkimi karar verir.",
+		"legalRef": {
+			"law": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+			"lawId": "4483",
+			"article": "12",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4483.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4483 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7547 sayılı Kanun değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4483",
+			"memurlarin-yargilanmasi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-4483-054",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/memurlarin-yargilanmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4483 sayılı Kanun'a göre mağdur etmek amacıyla hakkında uydurma suç isnadında bulunulan memurun hangi hakkı saklıdır?",
+		"options": [
+			"Disiplin affı hakkı",
+			"Tazminat davası açma hakkı",
+			"Kadro derecesinin yükseltilmesi hakkı",
+			"Silah taşıma hakkı",
+			"Erken emeklilik hakkı"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 15 inci maddesine göre bu durumda Cumhuriyet başsavcılığınca re'sen soruşturma yapılır ve memurun tazminat davası açma hakkı saklıdır.",
+		"legalRef": {
+			"law": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+			"lawId": "4483",
+			"article": "15",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4483.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4483 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7547 sayılı Kanun değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4483",
+			"memurlarin-yargilanmasi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-4483-055",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/memurlarin-yargilanmasi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "4483 sayılı Kanun ile hangi kanun yürürlükten kaldırılmıştır?",
+		"options": [
+			"Ceza Muhakemesi Kanunu",
+			"5442 sayılı İl İdaresi Kanunu",
+			"2577 sayılı İdari Yargılama Usulü Kanunu",
+			"657 sayılı Devlet Memurları Kanunu",
+			"Memurin Muhakematı Hakkında Kanunu Muvakkat"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 18 inci maddesine göre Memurin Muhakematı Hakkında Kanunu Muvakkat yürürlükten kaldırılmış; ona yapılan atıflar bu Kanuna yapılmış sayılır.",
+		"legalRef": {
+			"law": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+			"lawId": "4483",
+			"article": "18",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4483.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4483 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7547 sayılı Kanun değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4483",
+			"memurlarin-yargilanmasi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-4483-056",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/memurlarin-yargilanmasi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "4483 sayılı Kanun'un ek 1 inci maddesine göre ön inceleme raporuna kin veya garez ile yer verildiği kesinleşmiş yargı kararıyla tespit edilirse idare ne yapabilir?",
+		"options": [
+			"Hiçbir işlem yapamaz",
+			"Tazminatı mağdurun ödemesini ister",
+			"Raporu yazan kişiyi derhal memuriyetten çıkarır",
+			"Rapor düzenleyene rücu edebilir",
+			"Davayı yeniden açar"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un ek 1 inci maddesine göre tazminat davası idare aleyhine açılır; suç sayılan eylem veya kin, garez, hatır, baskı ya da telkinle hareket edildiği kesinleşmiş yargı veya disiplin kurulu kararıyla tespit edilirse idarenin rücu hakkı saklıdır.",
+		"legalRef": {
+			"law": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+			"lawId": "4483",
+			"article": "Ek-1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4483.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4483 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7547 sayılı Kanun değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4483",
+			"memurlarin-yargilanmasi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-4483-057",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/memurlarin-yargilanmasi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4483 sayılı Kanun'a göre ihbar veya şikâyetin işleme konulmaması kararına karşı kim itiraz edebilir?",
+		"options": [
+			"Cumhuriyet başsavcılığı",
+			"İtiraz yolu kapalıdır",
+			"Şikâyetçi",
+			"Hakkında ihbar yapılan memur",
+			"Kurum amiri"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 9 uncu maddesine göre izin verilmesine karşı memur, izin verilmemesine karşı Cumhuriyet başsavcılığı veya şikâyetçi, işleme koymama kararına karşı ise şikâyetçi itiraz edebilir.",
+		"legalRef": {
+			"law": "4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun",
+			"lawId": "4483",
+			"article": "9",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4483.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4483 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7547 sayılı Kanun değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4483",
+			"memurlarin-yargilanmasi"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
 	}
 ]

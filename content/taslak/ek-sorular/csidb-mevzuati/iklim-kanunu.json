@@ -502,5 +502,401 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-7552-050",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iklim-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "7552 sayılı Kanun'da sayılan ilkelerden biri olan ve ülkelerin iklim değişikliğiyle mücadeledeki yükümlülüklerinin kapasitelerine göre farklılaşmasını ifade eden ilke hangisidir?",
+		"options": [
+			"Ortak fakat farklılaştırılmış sorumluluklar ve göreceli kabiliyetler",
+			"Kirleten öder",
+			"Ulusal öncelik",
+			"Tam serbest piyasa",
+			"Mutlak eşit yük paylaşımı"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 3 üncü maddesine göre iklim değişikliğiyle mücadelede ortak fakat farklılaştırılmış sorumluluklar ve göreceli kabiliyetler ilkesi esas alınır.",
+		"legalRef": {
+			"law": "7552 sayılı İklim Kanunu",
+			"lawId": "7552",
+			"article": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7552.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7552 sayılı İklim Kanunu'nun mevzuat.gov.tr'deki güncel metninden (RG 9/7/2025) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7552",
+			"iklim-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-7552-051",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iklim-kanunu",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "7552 sayılı Kanun'a göre iklim değişikliğiyle mücadeledeki ilerlemeler hangi sıklıkla izlenir?",
+		"options": [
+			"On yılda bir",
+			"Yalnızca Ulusal Katkı Beyanı güncellendiğinde",
+			"Yıllık bazda",
+			"Beş yılda bir",
+			"Ayda bir"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 4 üncü maddesine göre ilerlemeler İklim Değişikliği Başkanlığınca yıllık bazda izlenir.",
+		"legalRef": {
+			"law": "7552 sayılı İklim Kanunu",
+			"lawId": "7552",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7552.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7552 sayılı İklim Kanunu'nun mevzuat.gov.tr'deki güncel metninden (RG 9/7/2025) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7552",
+			"iklim-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-7552-052",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iklim-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "7552 sayılı Kanun'a göre emisyon ticaret sisteminde denkleştirme oranını belirlemek hangi kurulun görevidir?",
+		"options": [
+			"Sermaye Piyasası Kurulu",
+			"Karbon Piyasası Kurulu",
+			"İl İklim Değişikliği Koordinasyon Kurulu",
+			"Yüksek Çevre Kurulu",
+			"Karbon Piyasası Danışma Kurulu"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 10 uncu maddesine göre ulusal tahsisat planını onaylamak, ücretsiz tahsisat dağılımını, birincil piyasa miktarını ve denkleştirme oranını belirlemek Karbon Piyasası Kurulunun görevidir.",
+		"legalRef": {
+			"law": "7552 sayılı İklim Kanunu",
+			"lawId": "7552",
+			"article": "10",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7552.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7552 sayılı İklim Kanunu'nun mevzuat.gov.tr'deki güncel metninden (RG 9/7/2025) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7552",
+			"iklim-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-7552-053",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iklim-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "7552 sayılı Kanun'a göre emisyon ticaret sisteminde teminat ve nakit takas işlemlerini kim yürütür?",
+		"options": [
+			"Türkiye Odalar ve Borsalar Birliği",
+			"Piyasa işletmecisi",
+			"Hazine ve Maliye Bakanlığı",
+			"Karbon Piyasası Danışma Kurulu",
+			"Merkezi uzlaştırma kuruluşu"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 10 uncu maddesine göre teminat ve nakit takas işlemleri merkezi uzlaştırma kuruluşunca yürütülür; mali uzlaştırma ve işlem kayıt sistemi ise piyasa işletmecisinin görevidir.",
+		"legalRef": {
+			"law": "7552 sayılı İklim Kanunu",
+			"lawId": "7552",
+			"article": "10",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7552.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7552 sayılı İklim Kanunu'nun mevzuat.gov.tr'deki güncel metninden (RG 9/7/2025) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7552",
+			"iklim-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-7552-054",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iklim-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "7552 sayılı Kanun'a göre İklim Değişikliği Başkanlığı bütçesine özel ödenek olarak kaydedilen gelirler hangi amaç dışında kullanılamaz?",
+		"options": [
+			"Genel bütçe açıklarının kapatılması",
+			"Belediyelere genel yardım",
+			"Kamu konutu inşaatı",
+			"Yeşil dönüşüm",
+			"Personel maaşları"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 12 nci maddesine göre bu gelirler yeşil dönüşüm amacı dışında kullanılamaz; yüzde onuna kadarı adil geçiş için kullanılabilir.",
+		"legalRef": {
+			"law": "7552 sayılı İklim Kanunu",
+			"lawId": "7552",
+			"article": "12",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7552.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7552 sayılı İklim Kanunu'nun mevzuat.gov.tr'deki güncel metninden (RG 9/7/2025) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7552",
+			"iklim-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-7552-055",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iklim-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "7552 sayılı Kanun'a göre doğrulanmış emisyon raporunu zamanında sunmayan işletmenin işlem kayıt sistemindeki hesapları hakkında ne yapılır?",
+		"options": [
+			"Hesaplara ek tahsisat tanımlanır",
+			"Hesaplardaki tahsisatlar Hazineye devredilir",
+			"Tahsisat teslimi dışında işlem yapılması engellenir",
+			"Hesaplar tamamen silinir",
+			"Hiçbir işlem yapılmaz"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 14 üncü maddesine göre doğrulanmış emisyon raporu zamanında sunulmazsa işlem kayıt sistemindeki hesaplarda tahsisat teslimi dışında işlem yapılması engellenir.",
+		"legalRef": {
+			"law": "7552 sayılı İklim Kanunu",
+			"lawId": "7552",
+			"article": "14",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7552.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7552 sayılı İklim Kanunu'nun mevzuat.gov.tr'deki güncel metninden (RG 9/7/2025) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7552",
+			"iklim-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-7552-056",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iklim-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "7552 sayılı Kanun'a göre kotası olmadan veya kotasını aşarak hidroflorokarbon ithal eden kişiye idari para cezasının yanında ne uygulanır?",
+		"options": [
+			"Takip eden yıl kotasından kesinti yapılır",
+			"Ek bir yaptırım uygulanmaz",
+			"Beş yıl ithalat yasağı getirilir",
+			"Ticaret sicilinden silinir",
+			"İthal ettiği ürünler satılarak Hazineye gelir kaydedilir"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 14 üncü maddesine göre kotasız veya kota aşımıyla HFC ithalatında idari para cezasına ek olarak takip eden yıl kotasından kesinti yapılır.",
+		"legalRef": {
+			"law": "7552 sayılı İklim Kanunu",
+			"lawId": "7552",
+			"article": "14",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7552.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7552 sayılı İklim Kanunu'nun mevzuat.gov.tr'deki güncel metninden (RG 9/7/2025) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7552",
+			"iklim-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-7552-057",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iklim-kanunu",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "7552 sayılı Kanun'da hüküm bulunmayan hâllerde aşağıdaki kanunlardan hangisi uygulanır?",
+		"options": [
+			"4734 sayılı Kamu İhale Kanunu",
+			"3194 sayılı İmar Kanunu",
+			"2577 sayılı İdari Yargılama Usulü Kanunu",
+			"657 sayılı Devlet Memurları Kanunu",
+			"2872 sayılı Çevre Kanunu"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 17 nci maddesine göre bu Kanunda hüküm bulunmayan hâllerde 2872 sayılı Çevre Kanunu, 5326 sayılı Kabahatler Kanunu ve ilgili diğer mevzuat hükümleri uygulanır.",
+		"legalRef": {
+			"law": "7552 sayılı İklim Kanunu",
+			"lawId": "7552",
+			"article": "17",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7552.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7552 sayılı İklim Kanunu'nun mevzuat.gov.tr'deki güncel metninden (RG 9/7/2025) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7552",
+			"iklim-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-7552-058",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iklim-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "7552 sayılı Kanun'daki tanıma göre Sınırda Karbon Düzenleme Mekanizması neyi ifade eder?",
+		"options": [
+			"Kıyı kenar çizgisinin belirlenmesini",
+			"Gümrük bölgesine ithal edilen malların gömülü emisyonlarının yönetimine ilişkin mekanizmayı",
+			"İhracatta uygulanan katma değer vergisi istisnasını",
+			"Belediye sınırları içindeki emisyon vergisini",
+			"Orman alanlarının sınır tespitini"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 2 nci maddesine göre Sınırda Karbon Düzenleme Mekanizması, gümrük bölgesine ithal edilen malların emisyonlarının yönetimine ilişkin mekanizmadır; esaslarını Ticaret Bakanlığı belirler.",
+		"legalRef": {
+			"law": "7552 sayılı İklim Kanunu",
+			"lawId": "7552",
+			"article": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7552.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7552 sayılı İklim Kanunu'nun mevzuat.gov.tr'deki güncel metninden (RG 9/7/2025) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7552",
+			"iklim-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-7552-059",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iklim-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "7552 sayılı Kanun'a göre İklim Değişikliği Başkanlığı hangi tür bir işletme kurabilir?",
+		"options": [
+			"Kooperatif",
+			"Anonim şirket",
+			"Vakıf",
+			"Döner sermaye işletmesi",
+			"Kamu iktisadi teşebbüsü"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 12 nci maddesine göre İklim Değişikliği Başkanlığı döner sermaye işletmesi kurabilir.",
+		"legalRef": {
+			"law": "7552 sayılı İklim Kanunu",
+			"lawId": "7552",
+			"article": "12",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7552.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7552 sayılı İklim Kanunu'nun mevzuat.gov.tr'deki güncel metninden (RG 9/7/2025) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7552",
+			"iklim-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-7552-060",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/iklim-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "7552 sayılı Kanun'a göre aykırılığın giderilmesi için faaliyet sahibine nasıl süre verilebilir?",
+		"options": [
+			"Bir defaya mahsus ve bir yılı aşmamak üzere; giderilmezse faaliyet kısmen veya tamamen durdurulur",
+			"Sınırsız sayıda ve süresiz olarak",
+			"Süre verilemez, faaliyet derhal kapatılır",
+			"Yalnızca otuz gün ve hiçbir yaptırım olmadan",
+			"Beş yıla kadar, her yıl yenilenerek"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 14 üncü maddesine göre Bakanlık bir defaya mahsus ve bir yılı aşmamak üzere süre verebilir; aykırılık giderilmezse faaliyet kısmen veya tamamen durdurulur.",
+		"legalRef": {
+			"law": "7552 sayılı İklim Kanunu",
+			"lawId": "7552",
+			"article": "14",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.7552.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7552 sayılı İklim Kanunu'nun mevzuat.gov.tr'deki güncel metninden (RG 9/7/2025) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7552",
+			"iklim-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
 	}
 ]
