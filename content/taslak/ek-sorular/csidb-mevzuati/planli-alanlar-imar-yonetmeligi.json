@@ -214,5 +214,329 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-paiy-037",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/planli-alanlar-imar-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "Planlı Alanlar İmar Yönetmeliği'ne göre asma katın iç yüksekliği en az kaç metre olmalıdır?",
+		"options": [
+			"2.60",
+			"3.00",
+			"2.20",
+			"2.40",
+			"3.60"
+		],
+		"correctIndex": 3,
+		"explanation": "Yönetmeliğin 4 üncü maddesindeki asma kat tanımına göre asma katın iç yüksekliği 2.40 metreden az olamaz; asma kat yola bakan cephede merdiven dahil 3.00 metreden fazla yaklaşamaz.",
+		"legalRef": {
+			"law": "Planlı Alanlar İmar Yönetmeliği",
+			"lawId": "23722",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.23722.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3/7/2017 tarihli Planlı Alanlar İmar Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (1/7/2026 değişikliği dâhil) yazılan AI taslağı; Danıştay'ca iptal edilen ibareler kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"planli-alanlar",
+			"3194"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-paiy-038",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/planli-alanlar-imar-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "Planlı Alanlar İmar Yönetmeliği'ne göre atriumda karşılıklı uzun kenarlar arasındaki mesafe en az kaç metre olmalıdır?",
+		"options": [
+			"6.00",
+			"1.50",
+			"5.00",
+			"3.00",
+			"2.00"
+		],
+		"correctIndex": 3,
+		"explanation": "Yönetmeliğin 4 üncü maddesine göre atriumda karşılıklı uzun kenarlar arasındaki mesafe en az 3.00 metredir; avluda ise kısa kenar 5.00 metreden az olamaz.",
+		"legalRef": {
+			"law": "Planlı Alanlar İmar Yönetmeliği",
+			"lawId": "23722",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.23722.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3/7/2017 tarihli Planlı Alanlar İmar Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (1/7/2026 değişikliği dâhil) yazılan AI taslağı; Danıştay'ca iptal edilen ibareler kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"planli-alanlar",
+			"3194"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-paiy-039",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/planli-alanlar-imar-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "Planlı Alanlar İmar Yönetmeliği'ne göre bina yüksekliği hangi değeri aşan yapı 'çok yüksek yapı' sayılır?",
+		"options": [
+			"51.50 metre",
+			"30.50 metre",
+			"60.50 metre",
+			"21.50 metre",
+			"40.50 metre"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 4 üncü maddesine göre bina yüksekliği 51.50 metreden veya yapı yüksekliği 60.50 metreden fazla olan yapılar çok yüksek yapıdır; 21.50 ve 30.50 metre eşikleri yüksek yapı içindir.",
+		"legalRef": {
+			"law": "Planlı Alanlar İmar Yönetmeliği",
+			"lawId": "23722",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.23722.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3/7/2017 tarihli Planlı Alanlar İmar Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (1/7/2026 değişikliği dâhil) yazılan AI taslağı; Danıştay'ca iptal edilen ibareler kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"planli-alanlar",
+			"3194"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-paiy-040",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/planli-alanlar-imar-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "Planlı Alanlar İmar Yönetmeliği'ne göre kuranglezin genişliği hangi aralıkta olmalıdır?",
+		"options": [
+			"En az 1.20, en fazla 1.50 metre",
+			"En az 0.50, en fazla 1.00 metre",
+			"En az 0.80, en fazla 1.20 metre",
+			"En az 2.00, en fazla 3.00 metre",
+			"En az 1.00, en fazla 2.00 metre"
+		],
+		"correctIndex": 2,
+		"explanation": "Yönetmeliğin 4 üncü maddesine göre kuranglezin genişliği en az 0.80, en fazla 1.20 metre; derinliği en fazla 2.00 metredir.",
+		"legalRef": {
+			"law": "Planlı Alanlar İmar Yönetmeliği",
+			"lawId": "23722",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.23722.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3/7/2017 tarihli Planlı Alanlar İmar Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (1/7/2026 değişikliği dâhil) yazılan AI taslağı; Danıştay'ca iptal edilen ibareler kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"planli-alanlar",
+			"3194"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-paiy-041",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/planli-alanlar-imar-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "Planlı Alanlar İmar Yönetmeliği'ne göre üst kademe planın kesinleşmesinden sonra alt kademe planlar en geç ne kadar sürede bu plana uygun hâle getirilir?",
+		"options": [
+			"İki yıl",
+			"Bir yıl",
+			"Üç ay",
+			"On sekiz ay",
+			"Altı ay"
+		],
+		"correctIndex": 1,
+		"explanation": "Yönetmeliğin 5 inci maddesine göre alt kademe planlar üst kademe planın kesinleşmesinden itibaren en geç bir yıl içinde uygun hâle getirilir; yapılmazsa üst kademe planı onaylayan kurum en geç altı ay içinde resen yapar.",
+		"legalRef": {
+			"law": "Planlı Alanlar İmar Yönetmeliği",
+			"lawId": "23722",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.23722.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3/7/2017 tarihli Planlı Alanlar İmar Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (1/7/2026 değişikliği dâhil) yazılan AI taslağı; Danıştay'ca iptal edilen ibareler kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"planli-alanlar",
+			"3194"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-paiy-042",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/planli-alanlar-imar-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "Planlı Alanlar İmar Yönetmeliği'ne göre taşkın alanlarında hangi kotun altındaki kısımlar iskân edilemez?",
+		"options": [
+			"Kret kotuna 1.50 metre ilave edilerek bulunan kotun",
+			"Tabii zemin kotunun",
+			"Siyah kotun 3.00 metre altının",
+			"Kırmızı kotun",
+			"Subasman kotunun"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 5 inci maddesine göre taşkın alanlarında kret kotuna 1.50 metre ilave edilerek bulunan kotun altındaki kısımlar iskân edilemez; buralarda trafo ve enerji odası da yapılamaz.",
+		"legalRef": {
+			"law": "Planlı Alanlar İmar Yönetmeliği",
+			"lawId": "23722",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.23722.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3/7/2017 tarihli Planlı Alanlar İmar Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (1/7/2026 değişikliği dâhil) yazılan AI taslağı; Danıştay'ca iptal edilen ibareler kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"planli-alanlar",
+			"3194"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-paiy-043",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/planli-alanlar-imar-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "Planlı Alanlar İmar Yönetmeliği'ne göre konutlarda yatak nişi hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Her bağımsız bölümde zorunludur",
+			"Bağımsız bölüm sayısının yüzde yirmisini geçmemek üzere 9 m² olarak düzenlenebilir",
+			"En az 15 m² olmalıdır",
+			"Yalnızca tek bağımsız bölümlü konutlarda yapılabilir",
+			"Konutlarda yapılamaz"
+		],
+		"correctIndex": 1,
+		"explanation": "Yönetmeliğin 5 inci maddesine göre her müstakil konutta en az bir oturma odası, yatak odası, mutfak, banyo ve tuvalet bulunur; bağımsız bölüm sayısının yüzde yirmisini geçmemek üzere 9 m² yatak nişi düzenlenebilir.",
+		"legalRef": {
+			"law": "Planlı Alanlar İmar Yönetmeliği",
+			"lawId": "23722",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.23722.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3/7/2017 tarihli Planlı Alanlar İmar Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (1/7/2026 değişikliği dâhil) yazılan AI taslağı; Danıştay'ca iptal edilen ibareler kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"planli-alanlar",
+			"3194"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-paiy-044",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/planli-alanlar-imar-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "Planlı Alanlar İmar Yönetmeliği'ne göre imar planında aksine hüküm yoksa akaryakıt servis istasyonu parsellerinin asgari cephe genişliği kaç metredir?",
+		"options": [
+			"12.00",
+			"50.00",
+			"40.00",
+			"20.00",
+			"30.00"
+		],
+		"correctIndex": 2,
+		"explanation": "Yönetmeliğin 6 ncı maddesine göre akaryakıt servis istasyonu ve konut dışı kentsel çalışma alanlarında asgari parsel genişliği 40.00 metredir; sanayi alanlarında bu değer 30.00 metredir.",
+		"legalRef": {
+			"law": "Planlı Alanlar İmar Yönetmeliği",
+			"lawId": "23722",
+			"article": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.23722.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3/7/2017 tarihli Planlı Alanlar İmar Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (1/7/2026 değişikliği dâhil) yazılan AI taslağı; Danıştay'ca iptal edilen ibareler kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"planli-alanlar",
+			"3194"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-paiy-045",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/planli-alanlar-imar-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "Planlı Alanlar İmar Yönetmeliği'ne göre ön bahçede yapılan otopark rampasının yola bağlandığı ilk 3.00 metrelik kısmında eğim en fazla ne olabilir?",
+		"options": [
+			"Yüzde 2",
+			"Yüzde 15",
+			"Yüzde 12",
+			"Yüzde 20",
+			"Yüzde 7"
+		],
+		"correctIndex": 4,
+		"explanation": "Yönetmeliğin 16 ncı maddesine göre otopark rampasının ilk 3.00 metresindeki eğim yüzde 7'yi geçemez ve rampa ön bahçe boyunca yola paralel yapılamaz.",
+		"legalRef": {
+			"law": "Planlı Alanlar İmar Yönetmeliği",
+			"lawId": "23722",
+			"article": "16",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.23722.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3/7/2017 tarihli Planlı Alanlar İmar Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (1/7/2026 değişikliği dâhil) yazılan AI taslağı; Danıştay'ca iptal edilen ibareler kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"planli-alanlar",
+			"3194"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
 	}
 ]

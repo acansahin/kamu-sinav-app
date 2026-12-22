@@ -214,5 +214,329 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-4735-037",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale-sozlesmeleri",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4735 sayılı Kamu İhale Sözleşmeleri Kanunu'na göre mal ve hizmet alımlarında isteklilerce hazırlanması mutat olan sözleşmeler hangi şartla kullanılabilir?",
+		"options": [
+			"Bakanlar Kurulu kararıyla",
+			"Kamu İhale Kurumunun uygun görüşüyle",
+			"Sayıştayın vizesiyle",
+			"İhale yetkilisinin sözlü onayıyla",
+			"Hiçbir şarta bağlı olmaksızın"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 5 inci maddesine göre sözleşmeler Tip Sözleşme esas alınarak düzenlenir; mal ve hizmet alımlarında Kurumun uygun görüşüyle isteklilerce hazırlanması mutat sözleşmeler kullanılabilir.",
+		"legalRef": {
+			"law": "4735 sayılı Kamu İhale Sözleşmeleri Kanunu",
+			"lawId": "4735",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4735.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4735 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4735",
+			"kamu-ihale-sozlesmeleri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-4735-038",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale-sozlesmeleri",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4735 sayılı Kanun'a göre sözleşme imzalandıktan sonra fiyat farkı esasları hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Ek sözleşmeyle serbestçe değiştirilebilir",
+			"İdare tek taraflı değiştirebilir",
+			"Kurum kararıyla geriye yürür şekilde değiştirilir",
+			"Yüklenicinin talebiyle her yıl güncellenir",
+			"Fiyat farkı esaslarında değişiklik yapılamaz"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 8 inci maddesine göre fiyat farkı esas ve usulleri Kamu İhale Kurumunun teklifi üzerine Cumhurbaşkanınca belirlenir; sözleşme imzalandıktan sonra bu esaslarda değişiklik yapılamaz.",
+		"legalRef": {
+			"law": "4735 sayılı Kamu İhale Sözleşmeleri Kanunu",
+			"lawId": "4735",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4735.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4735 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4735",
+			"kamu-ihale-sozlesmeleri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-4735-039",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale-sozlesmeleri",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4735 sayılı Kanun'a göre müstakil kullanıma elverişli bölümler için aşağıdakilerden hangisi yapılabilir?",
+		"options": [
+			"Ön ödeme iadesi",
+			"Teslim edilmeden muayene",
+			"Kısmi kabul",
+			"Kesin teminatın tamamının iadesi",
+			"Sözleşmenin kendiliğinden feshi"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 11 inci maddesine göre teslim edilmedikçe muayene ve kabul yapılamaz; müstakil kullanıma elverişli bölümler için kısmi kabul yapılabilir.",
+		"legalRef": {
+			"law": "4735 sayılı Kamu İhale Sözleşmeleri Kanunu",
+			"lawId": "4735",
+			"article": "11",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4735.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4735 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4735",
+			"kamu-ihale-sozlesmeleri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-4735-040",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale-sozlesmeleri",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "4735 sayılı Kanun'a göre idarenin yazılı uyarısına rağmen iki yıl içinde geri alınmayan teminat mektubu dışındaki kesin teminatlar ne olur?",
+		"options": [
+			"Hazineye gelir kaydedilir",
+			"İdare bütçesine emanet olarak alınır",
+			"Bankasına iade edilir",
+			"Kamu İhale Kurumuna aktarılır",
+			"Yükleniciye kendiliğinden iade edilir"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 14 üncü maddesine göre bu sürede talep edilmeyen kesin teminat mektupları hükümsüz kalır ve bankasına iade edilir; mektup dışındaki teminatlar Hazineye gelir kaydedilir.",
+		"legalRef": {
+			"law": "4735 sayılı Kamu İhale Sözleşmeleri Kanunu",
+			"lawId": "4735",
+			"article": "14",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4735.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4735 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4735",
+			"kamu-ihale-sozlesmeleri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-4735-041",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale-sozlesmeleri",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "4735 sayılı Kanun'a göre yüklenicinin ağır hastalığı veya tutukluluğu hâlinde sözleşmenin devamı için ne yapılması gerekir?",
+		"options": [
+			"Otuz gün içinde idarece kabul edilecek bir vekil tayin edilmesi",
+			"Sözleşmenin derhal varislere devredilmesi",
+			"Mahkemeden izin alınması",
+			"Ek kesin teminat verilmesi",
+			"Yedi gün içinde ihale yetkilisine dilekçe verilmesi"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 17 nci maddesine göre ağır hastalık, tutukluluk veya mahkumiyet hâlinde otuz gün içinde idarece kabul edilecek vekil tayin edilirse sözleşme devam eder; edilmezse sözleşme feshedilir.",
+		"legalRef": {
+			"law": "4735 sayılı Kamu İhale Sözleşmeleri Kanunu",
+			"lawId": "4735",
+			"article": "17",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4735.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4735 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4735",
+			"kamu-ihale-sozlesmeleri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-4735-042",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale-sozlesmeleri",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "4735 sayılı Kanun'a göre ortak girişimde pilot ortağın ölümü hâlinde sözleşme nasıl devam ettirilebilir?",
+		"options": [
+			"Kamu İhale Kurumunun onayıyla doksan gün içinde",
+			"Devam ettirilemez, iş yeniden ihale edilir",
+			"Otuz gün içinde diğer ortakların teklifiyle sözleşme yenilenerek",
+			"Varislerin tamamının imzasıyla kendiliğinden",
+			"İdarenin re'sen yeni pilot ortak atamasıyla"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 18 inci maddesine göre pilot ortağın ölümünde sözleşme feshedilir ve kesin teminat iade edilir; otuz gün içinde diğer ortakların teklifiyle sözleşme yenilenerek işe devam edilebilir.",
+		"legalRef": {
+			"law": "4735 sayılı Kamu İhale Sözleşmeleri Kanunu",
+			"lawId": "4735",
+			"article": "18",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4735.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4735 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4735",
+			"kamu-ihale-sozlesmeleri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-4735-043",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale-sozlesmeleri",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "4735 sayılı Kanun'a göre birim fiyat esaslı yapım işlerinde iş artışı oranını sözleşme bazında yüzde kırka kadar artırmaya kim yetkilidir?",
+		"options": [
+			"Kamu İhale Kurumu",
+			"Hazine ve Maliye Bakanlığı",
+			"İhale yetkilisi",
+			"Cumhurbaşkanı",
+			"İlgili Bakan"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 24 üncü maddesine göre birim fiyat esaslı işlerde iş artışı yüzde yirmiye kadar yapılabilir; birim fiyat yapım işlerinde Cumhurbaşkanı bu oranı sözleşme bazında yüzde kırka kadar artırabilir.",
+		"legalRef": {
+			"law": "4735 sayılı Kamu İhale Sözleşmeleri Kanunu",
+			"lawId": "4735",
+			"article": "24",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4735.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4735 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4735",
+			"kamu-ihale-sozlesmeleri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-4735-044",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale-sozlesmeleri",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4735 sayılı Kanun'a göre yasak fiil veya davranışları tespit edilen yükleniciler hakkındaki yasaklama kararı tespitten itibaren en geç ne kadar sürede verilir?",
+		"options": [
+			"Otuz gün",
+			"On gün",
+			"Altmış gün",
+			"Kırk beş gün",
+			"Doksan gün"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 26 ncı maddesine göre yasaklama kararı tespitten itibaren en geç kırk beş gün içinde verilir ve Resmî Gazetede yayımlanmasıyla yürürlüğe girer.",
+		"legalRef": {
+			"law": "4735 sayılı Kamu İhale Sözleşmeleri Kanunu",
+			"lawId": "4735",
+			"article": "26",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4735.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4735 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4735",
+			"kamu-ihale-sozlesmeleri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-4735-045",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/kamu-ihale-sozlesmeleri",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "4735 sayılı Kanun'a göre yasak fiilleri nedeniyle hakkında mahkeme kararıyla yasaklama verilen kişiler ilk kez hangi süreyle ihalelere katılmaktan yasaklanır?",
+		"options": [
+			"Sürekli olarak",
+			"Bir yıldan az olmamak üzere üç yıla kadar",
+			"Altı aydan bir yıla kadar",
+			"Beş yıl",
+			"Bir yıldan az olmamak üzere iki yıla kadar"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 27 nci maddesine göre mahkeme kararıyla bir yıldan az olmamak üzere üç yıla kadar yasaklama verilir; mükerrer hâlde sürekli yasaklanır. İdari yasaklama ise bir ila iki yıldır.",
+		"legalRef": {
+			"law": "4735 sayılı Kamu İhale Sözleşmeleri Kanunu",
+			"lawId": "4735",
+			"article": "27",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4735.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "4735 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"4735",
+			"kamu-ihale-sozlesmeleri"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
 	}
 ]

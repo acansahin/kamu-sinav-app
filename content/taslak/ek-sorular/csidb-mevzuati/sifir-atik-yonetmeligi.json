@@ -286,5 +286,437 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-sifir-atik-049",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/sifir-atik-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "Sıfır Atık Yönetmeliği'ne göre evsel nitelikli olanlar hariç sanayi proses atıkları hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Yalnızca kahverengi ekipmanda biriktirilir",
+			"Belge kapsamında olup puanlamada iki kat sayılır",
+			"Mahalli idarelerce toplanır",
+			"Mutlaka platin belge kapsamında değerlendirilir",
+			"Bakanlıkça kriterler belirleninceye kadar sıfır atık belgesi kapsamında değerlendirilmez"
+		],
+		"correctIndex": 4,
+		"explanation": "Yönetmeliğin 2 nci maddesine göre evsel benzeri atıklar hariç sanayi proses atıkları, Bakanlıkça kriterler belirleninceye kadar belge kapsamında değerlendirilmez.",
+		"legalRef": {
+			"law": "Sıfır Atık Yönetmeliği",
+			"lawId": "32659",
+			"article": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.32659.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "12/7/2019 tarihli Sıfır Atık Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (9/10/2021 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sifir-atik",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-sifir-atik-050",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/sifir-atik-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "Sıfır Atık Yönetmeliği'ne göre askeri birlikler sıfır atık yönetim sistemine ilişkin bilgileri nasıl bildirebilir?",
+		"options": [
+			"Belediyeler aracılığıyla",
+			"Doğrudan Sıfır Atık Bilgi Sistemine kamuya açık şekilde",
+			"Valilik aracılığıyla sözlü olarak",
+			"Millî Savunma Bakanlığı, İçişleri Bakanlığı veya Genelkurmay Başkanlığı aracılığıyla yazılı olarak",
+			"Bildirim yükümlülükleri yoktur"
+		],
+		"correctIndex": 3,
+		"explanation": "Yönetmeliğin 5 inci maddesine göre askeri birlikler bilgileri Millî Savunma Bakanlığı, İçişleri Bakanlığı veya Genelkurmay Başkanlığı aracılığıyla yazılı olarak bildirebilir.",
+		"legalRef": {
+			"law": "Sıfır Atık Yönetmeliği",
+			"lawId": "32659",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.32659.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "12/7/2019 tarihli Sıfır Atık Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (9/10/2021 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sifir-atik",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-sifir-atik-051",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/sifir-atik-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "Sıfır Atık Yönetmeliği'ne göre evlerden kaynaklanan atık ilaçların toplanması için ilaç satış yerlerindeki biriktirme ekipmanını kim temin eder?",
+		"options": [
+			"İl müdürlükleri",
+			"Türkiye Çevre Ajansı",
+			"Mahalli idareler",
+			"İlaç satış yerleri",
+			"Sağlık Bakanlığı"
+		],
+		"correctIndex": 3,
+		"explanation": "Yönetmeliğin 5 inci maddesine göre atık ilaç biriktirme ekipmanını ilaç satış yerleri temin eder; toplanan atık ilaçların yönetiminden mahalli idareler sorumludur.",
+		"legalRef": {
+			"law": "Sıfır Atık Yönetmeliği",
+			"lawId": "32659",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.32659.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "12/7/2019 tarihli Sıfır Atık Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (9/10/2021 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sifir-atik",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-sifir-atik-052",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/sifir-atik-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "Sıfır Atık Yönetmeliği'ne göre mahalli idareler atık hizmetleri için tarifeleri hangi esasa göre belirler?",
+		"options": [
+			"Tam maliyet esasına göre",
+			"Nüfus yoğunluğuna göre sabit tutar olarak",
+			"Mülki amirin belirlediği tavan fiyata göre",
+			"Sembolik bedel esasına göre",
+			"Ücretsiz hizmet esasına göre"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 9 uncu maddesine göre mahalli idareler tam maliyet esaslı tarifeler uygular; düzenli depolama ise son seçenek olarak değerlendirilir.",
+		"legalRef": {
+			"law": "Sıfır Atık Yönetmeliği",
+			"lawId": "32659",
+			"article": "9",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.32659.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "12/7/2019 tarihli Sıfır Atık Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (9/10/2021 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sifir-atik",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-sifir-atik-053",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/sifir-atik-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "Sıfır Atık Yönetmeliği'ne göre nüfusu 20.000'in altında olan belediyeler personel yükümlülüğünü nasıl yerine getirir?",
+		"options": [
+			"En az iki çevre mühendisi istihdam ederek",
+			"Çevre mühendisi veya çevre görevlisi istihdam ederek ve/veya danışmanlık hizmeti alarak",
+			"Bakanlıktan görevlendirme isteyerek",
+			"Hiçbir personel yükümlülüğü yoktur",
+			"Yalnızca muhtarlıklar aracılığıyla"
+		],
+		"correctIndex": 1,
+		"explanation": "Yönetmeliğin 9 uncu maddesine göre nüfusu 20.000'in altındaki belediyeler çevre mühendisi veya çevre görevlisi istihdam ederek ve/veya danışmanlık hizmeti alarak yükümlülüğü yerine getirir.",
+		"legalRef": {
+			"law": "Sıfır Atık Yönetmeliği",
+			"lawId": "32659",
+			"article": "9",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.32659.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "12/7/2019 tarihli Sıfır Atık Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (9/10/2021 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sifir-atik",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-sifir-atik-054",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/sifir-atik-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "Sıfır Atık Yönetmeliği'ne göre platin belgeye sahip yerlerin sunduğu sürdürülebilirlik raporu hangi sıklıkla güncellenir?",
+		"options": [
+			"Belge yenilenirken bir kez",
+			"İki yılda bir",
+			"Beş yılda bir",
+			"Üç yılda bir",
+			"Her yıl"
+		],
+		"correctIndex": 1,
+		"explanation": "Yönetmeliğin 10 uncu maddesine göre platin belgeli yerler sürdürülebilirlik raporunu belgeyi takip eden ikinci yılın sonuna kadar sunar ve rapor iki yılda bir güncellenir.",
+		"legalRef": {
+			"law": "Sıfır Atık Yönetmeliği",
+			"lawId": "32659",
+			"article": "10",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.32659.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "12/7/2019 tarihli Sıfır Atık Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (9/10/2021 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sifir-atik",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-sifir-atik-055",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/sifir-atik-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "Sıfır Atık Yönetmeliği'ne göre nüfusu 400.000 ve üzeri olan mahalli idarelere hizmet verecek toplama ayırma tesisi hangi tiptir?",
+		"options": [
+			"2. Tip",
+			"Bölgesel tip",
+			"1. Tip",
+			"3. Tip",
+			"Mobil tip"
+		],
+		"correctIndex": 2,
+		"explanation": "Yönetmeliğin 14 üncü maddesine göre 400.000 ve üzeri nüfusa 1. Tip, 100.000-400.000 nüfusa 2. Tip, 100.000'e kadar nüfusa 3. Tip toplama ayırma tesisi esas alınır.",
+		"legalRef": {
+			"law": "Sıfır Atık Yönetmeliği",
+			"lawId": "32659",
+			"article": "14",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.32659.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "12/7/2019 tarihli Sıfır Atık Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (9/10/2021 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sifir-atik",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-sifir-atik-056",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/sifir-atik-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "Sıfır Atık Yönetmeliği'ne göre yeterli alan bulunmadığı için birden fazla atık getirme merkezi kurulacaksa nüfusu 20.000 ile 100.000 arasında olan mahalli idarede merkezlerin toplam alanı en az kaç metrekare olmalıdır?",
+		"options": [
+			"1000",
+			"400",
+			"1200",
+			"300",
+			"600"
+		],
+		"correctIndex": 4,
+		"explanation": "Yönetmeliğin 14 üncü maddesine göre asgari 300 metrekarelik birden fazla merkez kurulduğunda toplam alan nüfusu 20.000-100.000 olanlarda en az 600, 100.000-300.000 olanlarda en az 1000, 300.000 üzerinde en az 1200 metrekaredir.",
+		"legalRef": {
+			"law": "Sıfır Atık Yönetmeliği",
+			"lawId": "32659",
+			"article": "14",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.32659.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "12/7/2019 tarihli Sıfır Atık Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (9/10/2021 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sifir-atik",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-sifir-atik-057",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/sifir-atik-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "Sıfır Atık Yönetmeliği'ne göre alışveriş merkezlerinin atık getirme bakımından yükümlülüğü nedir?",
+		"options": [
+			"Atık getirme merkezi kurmaktan muaftırlar",
+			"Toplama ayırma tesisi kurmak",
+			"Mobil atık getirme merkezi kurmak",
+			"Kendi bünyesinde düzenli depolama tesisi kurmak",
+			"Yalnızca ilaç toplama kutusu koymak"
+		],
+		"correctIndex": 2,
+		"explanation": "Yönetmeliğin 14 üncü maddesine göre alışveriş merkezleri mobil atık getirme merkezi kurar; bu durumda AVM'deki zincir market ve büyük satış noktalarında ayrıca toplama noktası yükümlülüğü aranmaz.",
+		"legalRef": {
+			"law": "Sıfır Atık Yönetmeliği",
+			"lawId": "32659",
+			"article": "14",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.32659.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "12/7/2019 tarihli Sıfır Atık Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (9/10/2021 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sifir-atik",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-sifir-atik-058",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/sifir-atik-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "Sıfır Atık Yönetmeliği'ne göre aşağıdakilerden hangisinin temel belgeye ek olarak gümüş, altın veya platin belge alması zorunludur?",
+		"options": [
+			"250 ve üzeri odaya sahip konaklama tesisi",
+			"100 odalı otel",
+			"Bağımsız küçük kafe",
+			"Muhtarlık",
+			"Nüfusu 20.000 olan ilçe belediyesi"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 16 ncı maddesine göre il belediyeleri, nüfusu 50.000'in üzerindeki ilçe belediyeleri, OSB'ler, AVM'ler, havalimanları, limanlar, 250 ve üzeri odalı konaklama tesisleri, zincir marketler ve üniversiteler gümüş, altın veya platin belge almak zorundadır.",
+		"legalRef": {
+			"law": "Sıfır Atık Yönetmeliği",
+			"lawId": "32659",
+			"article": "16",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.32659.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "12/7/2019 tarihli Sıfır Atık Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (9/10/2021 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sifir-atik",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-sifir-atik-059",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/sifir-atik-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "Sıfır Atık Yönetmeliği'ne göre taşınma dışındaki bir sebeple belgesi iptal edilen yer yeniden ne zaman başvuru yapabilir?",
+		"options": [
+			"Doksan gün sonra",
+			"İptalden itibaren otuz gün sonra",
+			"Hemen",
+			"Yüz seksen gün sonra",
+			"Bir yıl sonra"
+		],
+		"correctIndex": 1,
+		"explanation": "Yönetmeliğin 18 inci maddesine göre taşınma nedeniyle iptalde yüz seksen gün, diğer iptallerde otuz gün geçtikten sonra yeniden başvuru yapılabilir.",
+		"legalRef": {
+			"law": "Sıfır Atık Yönetmeliği",
+			"lawId": "32659",
+			"article": "18",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.32659.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "12/7/2019 tarihli Sıfır Atık Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (9/10/2021 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sifir-atik",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-sifir-atik-060",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/sifir-atik-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "Sıfır Atık Yönetmeliği'ne göre Türk Silahlı Kuvvetleri birliklerinin sıfır atık denetimi hangi düzenlemeye göre yapılır?",
+		"options": [
+			"Türk Silahlı Kuvvetleri Çevre Denetimi Yönetmeliğine",
+			"Askeri Ceza Kanununa",
+			"Kabahatler Kanununa",
+			"Belediye zabıta yönetmeliğine",
+			"Sıfır Atık Yönetmeliğinin il müdürlüğü denetimi hükümlerine"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 19 uncu maddesine göre il müdürlükleri belgeli yerleri geçerlilik süresinde en az bir kez denetler; TSK birlikleri ise TSK Çevre Denetimi Yönetmeliğine göre denetlenir.",
+		"legalRef": {
+			"law": "Sıfır Atık Yönetmeliği",
+			"lawId": "32659",
+			"article": "19",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.32659.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "12/7/2019 tarihli Sıfır Atık Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (9/10/2021 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sifir-atik",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
 	}
 ]

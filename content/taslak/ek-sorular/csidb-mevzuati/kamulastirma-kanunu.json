@@ -250,5 +250,437 @@
 		],
 		"version": 1,
 		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-2942-049",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kamulastirma-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "2942 sayılı Kamulaştırma Kanunu'na göre il özel idaresi yararına yapılacak kamulaştırmalarda kamu yararı kararını hangi merci verir?",
+		"options": [
+			"İl daimi encümeni",
+			"İl idare kurulu",
+			"İl genel meclisi",
+			"İçişleri Bakanlığı",
+			"Vali"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 5 inci maddesine göre il özel idaresi yararına kamulaştırmalarda kamu yararı kararı il daimi encümenince (il encümenince) verilir; Devlet yararına kamulaştırmalarda ise il idare kurulu karar verir.",
+		"legalRef": {
+			"law": "2942 sayılı Kamulaştırma Kanunu",
+			"lawId": "2942",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2942.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2942 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; AYM'ce iptal edilen ve yürürlüğü bekleyen hükümlerden soru yazılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2942",
+			"kamulastirma"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-2942-050",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kamulastirma-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "2942 sayılı Kanun'a göre aynı ilçe sınırları içindeki birden çok köy veya belediye yararına yapılacak kamulaştırmada kamu yararı kararını kim verir?",
+		"options": [
+			"Her köy ihtiyar kurulu ayrı ayrı",
+			"Kaymakam",
+			"Cumhurbaşkanı",
+			"İlçe idare kurulu",
+			"İl idare kurulu"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 5 inci maddesine göre aynı ilçedeki birden çok köy veya belediye yararına kamulaştırmalarda ilçe idare kurulu, bir ilde birden çok ilçeye bağlı olanlarda il idare kurulu karar verir.",
+		"legalRef": {
+			"law": "2942 sayılı Kamulaştırma Kanunu",
+			"lawId": "2942",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2942.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2942 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; AYM'ce iptal edilen ve yürürlüğü bekleyen hükümlerden soru yazılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2942",
+			"kamulastirma"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-2942-051",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kamulastirma-kanunu",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "2942 sayılı Kanun'a göre üniversite yönetim kurulunun aldığı kamu yararı kararını kim onaylar?",
+		"options": [
+			"Rektör",
+			"Millî Eğitim Bakanı",
+			"Vali",
+			"Senato",
+			"Yükseköğretim Kurulu Başkanı"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 6 ncı maddesine göre üniversite yönetim kurulu kararları rektörün onayıyla kesinleşir.",
+		"legalRef": {
+			"law": "2942 sayılı Kamulaştırma Kanunu",
+			"lawId": "2942",
+			"article": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2942.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2942 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; AYM'ce iptal edilen ve yürürlüğü bekleyen hükümlerden soru yazılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2942",
+			"kamulastirma"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-2942-052",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kamulastirma-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "2942 sayılı Kanun'a göre bedel tespiti ve tescil davasında malike ulaşılamaması hâlinde yapılacak ilan nerelerde yayımlanır?",
+		"options": [
+			"İki ulusal gazetede",
+			"Yalnızca idarenin internet sitesinde",
+			"Yalnızca Resmî Gazetede",
+			"Yalnızca muhtarlık ilan tahtasında",
+			"Bir yerel gazete, bir internet haber sitesi ve bir ulusal gazetede"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 10 uncu maddesine göre ilan, bir yerel gazete, bir internet haber sitesi ve bir ulusal gazetede yapılır.",
+		"legalRef": {
+			"law": "2942 sayılı Kamulaştırma Kanunu",
+			"lawId": "2942",
+			"article": "10",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2942.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2942 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; AYM'ce iptal edilen ve yürürlüğü bekleyen hükümlerden soru yazılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2942",
+			"kamulastirma"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-2942-053",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kamulastirma-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "2942 sayılı Kanun'a göre bedel tespiti ve tescil davasında malike gönderilen davetiyede savunmaların hangi süre içinde bildirilmesi gerektiği belirtilir?",
+		"options": [
+			"Tebliğden itibaren altmış gün",
+			"Tebliğden itibaren on gün",
+			"Tebliğden itibaren yedi gün",
+			"Tebliğden itibaren on beş gün",
+			"Tebliğden itibaren otuz gün"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 10 uncu maddesine göre davetiyede, savunmaların tebliğden itibaren on gün içinde bildirilmesi gerektiği belirtilir.",
+		"legalRef": {
+			"law": "2942 sayılı Kamulaştırma Kanunu",
+			"lawId": "2942",
+			"article": "10",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2942.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2942 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; AYM'ce iptal edilen ve yürürlüğü bekleyen hükümlerden soru yazılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2942",
+			"kamulastirma"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-2942-054",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kamulastirma-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "2942 sayılı Kanun'a göre idare, kamulaştırma belgelerinde maddi hata bulunduğu iddiasıyla düzeltim davasını hangi süre içinde açabilir?",
+		"options": [
+			"Tescil kararından itibaren bir yıl içinde",
+			"Belgelerin mahkemeye verilmesinden itibaren otuz gün içinde",
+			"Kamu yararı kararından itibaren altmış gün içinde",
+			"Herhangi bir süreye bağlı değildir",
+			"Satın alma görüşmesinden itibaren on beş gün içinde"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 14 üncü maddesine göre idare de belgelerin mahkemeye verilmesinden itibaren otuz gün içinde maddi hatalara karşı düzeltim davası açabilir.",
+		"legalRef": {
+			"law": "2942 sayılı Kamulaştırma Kanunu",
+			"lawId": "2942",
+			"article": "14",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2942.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2942 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; AYM'ce iptal edilen ve yürürlüğü bekleyen hükümlerden soru yazılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2942",
+			"kamulastirma"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-2942-055",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kamulastirma-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "2942 sayılı Kanun'a göre kamulaştırma bedelinin tespitinde hangi tarihteki değer esas alınır?",
+		"options": [
+			"Kamu yararı kararının alındığı gün",
+			"Taşınmazın satın alındığı ilk tarih",
+			"Kamulaştırma belgelerinin mahkemeye verildiği gün",
+			"Tescil kararının kesinleştiği gün",
+			"Bedelin bankaya yatırıldığı gün"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 15 inci maddesine göre değer tespitinde kamulaştırma belgelerinin mahkemeye verildiği gün esas alınır.",
+		"legalRef": {
+			"law": "2942 sayılı Kamulaştırma Kanunu",
+			"lawId": "2942",
+			"article": "15",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2942.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2942 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; AYM'ce iptal edilen ve yürürlüğü bekleyen hükümlerden soru yazılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2942",
+			"kamulastirma"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-2942-056",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kamulastirma-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "2942 sayılı Kanun'a göre idare dava sırasında kamulaştırmadan vazgeçerse yargılama giderleri kime yüklenir?",
+		"options": [
+			"Yargılama gideri hükmedilmez",
+			"Giderler ve maktu avukatlık ücreti idareye yüklenir",
+			"Giderler taraflar arasında yarı yarıya paylaştırılır",
+			"Giderler malike yüklenir",
+			"Giderler Hazineden karşılanır"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 21 inci maddesine göre idare dava sırasında kamulaştırmadan vazgeçerse yargılama giderleri ve maktu avukatlık ücreti idareye yüklenir.",
+		"legalRef": {
+			"law": "2942 sayılı Kamulaştırma Kanunu",
+			"lawId": "2942",
+			"article": "21",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2942.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2942 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; AYM'ce iptal edilen ve yürürlüğü bekleyen hükümlerden soru yazılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2942",
+			"kamulastirma"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-2942-057",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kamulastirma-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "2942 sayılı Kanun'a göre doğan geri alım hakkı hangi süre içinde kullanılmazsa düşer?",
+		"options": [
+			"Hakkın doğduğu tarihten itibaren bir yıl",
+			"İki yıl",
+			"Beş yıl",
+			"Üç ay",
+			"Altı ay"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 23 üncü maddesine göre geri alım hakkı, doğduğu tarihten itibaren bir yıl içinde kullanılmazsa düşer ve sonra hiçbir talep veya dava hakkı kalmaz.",
+		"legalRef": {
+			"law": "2942 sayılı Kamulaştırma Kanunu",
+			"lawId": "2942",
+			"article": "23",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2942.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2942 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; AYM'ce iptal edilen ve yürürlüğü bekleyen hükümlerden soru yazılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2942",
+			"kamulastirma"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-2942-058",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kamulastirma-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "2942 sayılı Kanun'a göre geri alım hakkı aşağıdaki kamulaştırmalardan hangisinde uygulanmaz?",
+		"options": [
+			"Yol yapımı için il özel idaresi kamulaştırmaları",
+			"Köy yararına yapılan kamulaştırmalar",
+			"Okul yapımı için yapılan kamulaştırmalar",
+			"Cumhurbaşkanınca kabul edilen büyük enerji, sulama ve iskân amaçlı kamulaştırmalar",
+			"Belediyenin park amaçlı kamulaştırmaları"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 23 üncü maddesine göre geri alım hükümleri 1164 sayılı Arsa Ofisi Kanunu ve 3 üncü maddenin ikinci fıkrasındaki büyük enerji, sulama, iskân vb. kamulaştırmalarda uygulanmaz.",
+		"legalRef": {
+			"law": "2942 sayılı Kamulaştırma Kanunu",
+			"lawId": "2942",
+			"article": "23",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2942.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2942 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; AYM'ce iptal edilen ve yürürlüğü bekleyen hükümlerden soru yazılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2942",
+			"kamulastirma"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-2942-059",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kamulastirma-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "2942 sayılı Kanun'a göre trampa yoluyla kamulaştırmada idarenin vereceği taşınmazın değerini kim tespit eder?",
+		"options": [
+			"Vergi dairesi",
+			"Bilirkişilik bölge kurulu",
+			"Asliye hukuk mahkemesi",
+			"Tapu müdürlüğü",
+			"İdarenin ihale komisyonu, yoksa kurulacak komisyon"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 26 ncı maddesine göre trampada verilecek taşınmazın değeri idarenin ihale komisyonunca, bu komisyon yoksa kurulacak komisyonca tespit edilir.",
+		"legalRef": {
+			"law": "2942 sayılı Kamulaştırma Kanunu",
+			"lawId": "2942",
+			"article": "26",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2942.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2942 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; AYM'ce iptal edilen ve yürürlüğü bekleyen hükümlerden soru yazılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2942",
+			"kamulastirma"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-2942-060",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kamulastirma-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "2942 sayılı Kanun'a göre İçişleri Bakanlığının güvenlik ihtiyacı için gerekli kamu idaresine ait taşınmazlar nasıl edinilir?",
+		"options": [
+			"Mahkeme kararıyla İçişleri Bakanlığı adına tescil edilir",
+			"Ancak satın alma usulüyle edinilebilir",
+			"Cumhurbaşkanı kararıyla resen Hazine adına tescil edilir",
+			"Malik idarenin muvafakati şarttır",
+			"Danıştay kararıyla belediye adına tescil edilir"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 30 uncu maddesine göre İçişleri Bakanlığının güvenlik ihtiyacı için gerekli kamu taşınmazları Cumhurbaşkanı kararıyla resen Hazine adına tescil edilir; bedel altmış gün içinde valilikçe belirlenir, itiraz Danıştaya yapılır.",
+		"legalRef": {
+			"law": "2942 sayılı Kamulaştırma Kanunu",
+			"lawId": "2942",
+			"article": "30",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.2942.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "2942 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; AYM'ce iptal edilen ve yürürlüğü bekleyen hükümlerden soru yazılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"2942",
+			"kamulastirma"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
 	}
 ]
