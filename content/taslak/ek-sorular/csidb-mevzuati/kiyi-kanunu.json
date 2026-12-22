@@ -1,0 +1,362 @@
+[
+	{
+		"id": "csb-3621-039",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "3621 sayılı Kanun'a göre deniz, göl ve akarsularda taşkın durumları dışında suyun karaya değdiği noktaların birleşmesinden oluşan çizgiye ne ad verilir?",
+		"options": [
+			"Kıyı çizgisi",
+			"Sahil şeridi sınırı",
+			"Kıyı kenar çizgisi",
+			"Dolgu alanı sınırı",
+			"Yapı yaklaşma sınırı"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 4 üncü maddesine göre kıyı çizgisi, taşkın durumları dışında suyun karaya değdiği noktaların birleşmesinden oluşan çizgidir. Kıyı kenar çizgisi ise su hareketlerinin oluşturduğu kumluk, çakıllık gibi alanların doğal sınırıdır.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-040",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "3621 sayılı Kanun'a göre kıyıdan veya uygulama imar planı bulunan sahil şeridinden kum ve çakıl alan kişiye hangi yaptırım uygulanır?",
+		"options": [
+			"İki bin Türk lirasından on bin Türk lirasına kadar idari para cezası",
+			"Alınan malzemenin değerinin on katı idari para cezası",
+			"Yalnızca uyarı cezası",
+			"Üç bin Türk lirasından on beş bin Türk lirasına kadar idari para cezası",
+			"Bir yıldan üç yıla kadar hapis cezası"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 15 inci maddesinin ikinci fıkrasına göre kum ve çakıl alanlara 3.000 TL'den 15.000 TL'ye kadar idari para cezası verilir. 2.000-10.000 TL aralığı ise engel oluşturanlar için öngörülmüştür.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "15",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-041",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "3621 sayılı Kanun'a göre kıyıda ruhsatsız yapı yapan kişiye Türk Ceza Kanunu veya İmar Kanunu hükümlerine göre verilecek ceza hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Ceza ertelenir",
+			"Ceza üç katına çıkarılır",
+			"Ceza bir kat artırılır",
+			"Ceza yarı oranında indirilir",
+			"Yalnızca İmar Kanunu'ndaki ceza uygulanır, artırım yapılmaz"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 15 inci maddesine göre kıyıda ve uygulama imar planı bulunan sahil şeritlerinde ruhsatsız veya ruhsat ve eklerine aykırı yapı yapanlara TCK veya İmar Kanunu'na göre verilecek ceza bir kat artırılır.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "15",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-042",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "3621 sayılı Kanun'a göre kıyıya moloz, toprak, cüruf veya çöp döken kişi hangi hükümlere göre cezalandırılır?",
+		"options": [
+			"Maddenin niteliğine ve kirletici etkisine göre Türk Ceza Kanunu, Kabahatler Kanunu veya Çevre Kanunu hükümlerine göre",
+			"Yalnızca 3194 sayılı İmar Kanunu hükümlerine göre",
+			"Yalnızca Kıyı Kanunu'ndaki sabit idari para cezasıyla",
+			"Yalnızca Türk Borçlar Kanunu'na göre tazminatla",
+			"Belediye encümeni kararıyla belirlenen ceza ile"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 15 inci maddesinin üçüncü fıkrasına göre atık ve artık dökenler, dökülen maddenin niteliğine, çevreyi kirletici ve bozucu etkisine göre TCK, Kabahatler Kanunu veya Çevre Kanunu hükümlerine göre cezalandırılır.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "15",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-043",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "3621 sayılı Kanun'a göre kıyıda engel oluşturma kabahatinin tekrarı hâlinde idari para cezası nasıl belirlenir?",
+		"options": [
+			"Ceza verilmez, yalnızca engel kaldırılır",
+			"Ceza üst sınırdan verilir",
+			"Ceza alt sınırdan verilir",
+			"Ceza iki katına çıkarılır",
+			"Ceza yerine hapis cezası verilir"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 15 inci maddesinin birinci fıkrasının son cümlesine göre kabahatin tekrarı hâlinde ceza üst sınırdan verilir.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "15",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-044",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "3621 sayılı Kanun'a göre kayalık kıyılarda yapılabilecek rekreatif amaçlı iskelelerin usul ve esasları 2634 sayılı Turizmi Teşvik Kanunu kapsamındaki alanlarda nasıl belirlenir?",
+		"options": [
+			"Valilik ve il özel idaresince müştereken",
+			"Yalnızca Kültür ve Turizm Bakanlığınca",
+			"Ulaştırma ve Altyapı Bakanlığınca",
+			"Yalnızca ilgili belediyece",
+			"Kültür ve Turizm Bakanlığı ile Çevre ve Şehircilik Bakanlığınca müştereken"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 6 ncı maddesine göre rekreatif amaçlı iskelelere ilişkin usul ve esaslar 2634 sayılı Kanun kapsamındaki alanlarda Kültür ve Turizm Bakanlığı ile Çevre ve Şehircilik Bakanlığınca müştereken, diğer alanlarda Çevre ve Şehircilik Bakanlığınca belirlenir.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-045",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "3621 sayılı Kanun'a göre doldurma ve kurutma yoluyla kazanılan arazilerde aşağıdakilerden hangisi düzenlenebilir?",
+		"options": [
+			"Konaklama amaçlı devre mülk tesisleri",
+			"Kapalı alışveriş merkezleri",
+			"Özel mülkiyete devredilecek villa parselleri",
+			"Satışa konu konut adaları",
+			"Yol, açık otopark, park ve çocuk bahçesi"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 7 nci maddesine göre bu alanlarda 6 ncı maddedeki yapılar ile yol, açık otopark, park, yeşil alan ve çocuk bahçeleri gibi teknik ve sosyal altyapı alanları düzenlenebilir. Bu araziler özel mülkiyete konu olamaz.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "7",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-046",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "3621 sayılı Kanun'un ek 1 inci maddesine göre özelleştirme kapsamına alınan kuruluşların kıyıdaki arazi ve yapıları için kıyı kenar çizgisi tespiti, imar planı ve ruhsat gibi işlemler hangi süre içinde sonuçlandırılır?",
+		"options": [
+			"Özelleştirme kapsamına alınmayı takiben beş gün içinde",
+			"Özelleştirme kapsamına alınmayı takiben bir yıl içinde",
+			"Herhangi bir süre sınırı olmaksızın",
+			"Özelleştirme kapsamına alınmayı takiben iki ay içinde",
+			"İhale tarihinden itibaren beş yıl içinde"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un ek 1 inci maddesine göre özelleştirme kapsamındaki kuruluşların kıyıdaki arazi ve yapıları için yapılması gereken tüm işlemler, kuruluşun özelleştirme kapsamına alınmasını takiben ilgili kurumlarca iki ay içinde sonuçlandırılır.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "Ek 1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-047",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "3621 sayılı Kanun'a göre kıyıda ve sahil şeridinde planlama ve uygulama yapılabilmesi için öncelikle ne zorunludur?",
+		"options": [
+			"Çevresel etki değerlendirmesi raporu alınması",
+			"Kıyı kenar çizgisinin tespit edilmesi",
+			"Tapu kütüğüne şerh konulması",
+			"Belediye meclisi kararı alınması",
+			"Sahil şeridinin kamulaştırılması"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 5 inci maddesine göre kıyıda ve sahil şeridinde planlama ve uygulama yapılabilmesi için kıyı kenar çizgisinin tespiti zorunludur.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-048",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "3621 sayılı Kanun'a göre sahil şeridinin derinliği belirlenirken aşağıdakilerden hangisi dikkate alınır?",
+		"options": [
+			"Yalnızca arazinin tapu değeri",
+			"Yalnızca belediye sınırlarına uzaklık",
+			"Sahil şeridindeki ve gerisindeki kullanımlar ile doğal eşikler",
+			"Yalnızca deniz derinliği",
+			"Yalnızca bölgedeki nüfus yoğunluğu"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 5 inci maddesine göre sahil şeridinin derinliği, 4 üncü maddedeki 100 metreden az olmamak üzere, sahil şeridindeki ve gerisindeki kullanımlar ve doğal eşikler dikkate alınarak belirlenir.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	}
+]

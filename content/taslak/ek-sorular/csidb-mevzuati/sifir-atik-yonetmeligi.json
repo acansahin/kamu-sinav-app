@@ -1,0 +1,290 @@
+[
+	{
+		"id": "csb-sifir-atik-041",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/sifir-atik-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "Sıfır Atık Yönetmeliği'ne göre nüfusu 20.000 ile 50.000 arasında olan bir belediye sıfır atık yönetimi için en az kaç çevre mühendisi veya çevre görevlisi istihdam eder?",
+		"options": [
+			"1",
+			"İstihdam zorunluluğu yoktur, yalnızca danışmanlık alınır",
+			"3",
+			"5",
+			"2"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 9 uncu maddesine göre il belediyeleri ve nüfusu 50.000'in üzerindeki belediyeler en az 2, nüfusu 20.000-50.000 arasındaki belediyeler en az 1 çevre mühendisi veya çevre görevlisi istihdam eder.",
+		"legalRef": {
+			"law": "Sıfır Atık Yönetmeliği",
+			"lawId": "32659",
+			"article": "9",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.32659.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "12/7/2019 tarihli Sıfır Atık Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (9/10/2021 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sifir-atik",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-sifir-atik-042",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/sifir-atik-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "Sıfır Atık Yönetmeliği'ne göre mahalli idareler önceki yıla ait verilerin kontrolünü her yıl en geç ne zamana kadar yapar?",
+		"options": [
+			"Haziran ayı sonuna kadar",
+			"Ocak ayının on beşine kadar",
+			"Aralık ayı sonuna kadar",
+			"Eylül ayı sonuna kadar",
+			"Mart ayı sonuna kadar"
+		],
+		"correctIndex": 4,
+		"explanation": "Yönetmeliğin 9 uncu maddesine göre aylık bilgiler takip eden ayın on beşine kadar bildirilir; önceki yıla ait verilerin kontrolü her yıl Mart ayı sonuna kadar yapılır.",
+		"legalRef": {
+			"law": "Sıfır Atık Yönetmeliği",
+			"lawId": "32659",
+			"article": "9",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.32659.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "12/7/2019 tarihli Sıfır Atık Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (9/10/2021 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sifir-atik",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-sifir-atik-043",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/sifir-atik-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "Sıfır Atık Yönetmeliği'ne göre ortak yönetimi bulunan bir yerleşkeye kaç sıfır atık belgesi düzenlenir?",
+		"options": [
+			"Hiç belge düzenlenmez",
+			"Tek belge",
+			"Biri temel biri gümüş olmak üzere iki belge",
+			"Her kat için ayrı belge",
+			"Her işletme için ayrı belge"
+		],
+		"correctIndex": 1,
+		"explanation": "Yönetmeliğin 16 ncı maddesine göre ortak yönetimi olan yerleşkelere tek belge düzenlenir; OSB ve havalimanı içindeki işletmeler isterse münferit başvurabilir.",
+		"legalRef": {
+			"law": "Sıfır Atık Yönetmeliği",
+			"lawId": "32659",
+			"article": "16",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.32659.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "12/7/2019 tarihli Sıfır Atık Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (9/10/2021 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sifir-atik",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-sifir-atik-044",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/sifir-atik-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "Sıfır Atık Yönetmeliği'ne göre başka bir binaya taşınma nedeniyle belgesi iptal edilen yer, yeniden belge başvurusunu en erken ne zaman yapabilir?",
+		"options": [
+			"180 gün sonra",
+			"5 yıl sonra",
+			"Hemen ertesi gün",
+			"1 yıl sonra",
+			"30 gün sonra"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 18 inci maddesine göre belge iptalinden sonra yeniden başvuru süresi taşınma nedeniyle iptalde 180 gün, diğer iptal hâllerinde 30 gündür.",
+		"legalRef": {
+			"law": "Sıfır Atık Yönetmeliği",
+			"lawId": "32659",
+			"article": "18",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.32659.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "12/7/2019 tarihli Sıfır Atık Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (9/10/2021 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sifir-atik",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-sifir-atik-045",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/sifir-atik-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "Sıfır Atık Yönetmeliği'ne göre Bakanlık sıfır atık belgelerini değerlendirme, düzenleme ve iptal yetkisini kime devredebilir?",
+		"options": [
+			"Valiliklere ve kaymakamlıklara",
+			"Türkiye Çevre Ajansına ve/veya değerlendirme kuruluşlarına",
+			"Muhtarlıklara",
+			"Ticaret odalarına",
+			"Belediye meclislerine"
+		],
+		"correctIndex": 1,
+		"explanation": "Yönetmeliğin 6 ncı maddesine göre Bakanlık, belge değerlendirme, düzenleme ve iptal yetkisini Türkiye Çevre Ajansına ve/veya değerlendirme kuruluşlarına devredebilir.",
+		"legalRef": {
+			"law": "Sıfır Atık Yönetmeliği",
+			"lawId": "32659",
+			"article": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.32659.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "12/7/2019 tarihli Sıfır Atık Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (9/10/2021 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sifir-atik",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-sifir-atik-046",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/sifir-atik-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "Sıfır Atık Yönetmeliği'ndeki 'geri dönüşüm' tanımına aşağıdakilerden hangisi GİRMEZ?",
+		"options": [
+			"Atığın başka amaçla kullanılacak malzemeye dönüştürülmesi",
+			"Atığın orijinal amacıyla yeniden işlenmesi",
+			"Enerji geri kazanımı",
+			"Atığın hammadde olarak işlenmesi",
+			"Atığın yeniden ürün hâline getirilmesi"
+		],
+		"correctIndex": 2,
+		"explanation": "Yönetmeliğin 4 üncü maddesine göre geri dönüşüm; enerji geri kazanımı, yakıt olarak kullanım ve dolgu işlemleri hariç olmak üzere atığın ürün veya malzemeye dönüştürülmesidir.",
+		"legalRef": {
+			"law": "Sıfır Atık Yönetmeliği",
+			"lawId": "32659",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.32659.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "12/7/2019 tarihli Sıfır Atık Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (9/10/2021 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sifir-atik",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-sifir-atik-047",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/sifir-atik-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "Sıfır Atık Yönetmeliği'ne göre konutlarda biriktirme için asgari olarak hangi renk ekipmanlar kullanılır?",
+		"options": [
+			"Kırmızı ve siyah",
+			"Sarı ve yeşil",
+			"Kahverengi ve beyaz",
+			"Mavi ve koyu gri",
+			"Açık gri ve turuncu"
+		],
+		"correctIndex": 3,
+		"explanation": "Yönetmeliğin 14 üncü maddesine göre konutlarda geri kazanılabilir atıklar için mavi, diğer atıklar için koyu gri ekipman kullanılır.",
+		"legalRef": {
+			"law": "Sıfır Atık Yönetmeliği",
+			"lawId": "32659",
+			"article": "14",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.32659.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "12/7/2019 tarihli Sıfır Atık Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (9/10/2021 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sifir-atik",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-sifir-atik-048",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/sifir-atik-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "Sıfır Atık Yönetmeliği'nde belirtilen sıfır atık yönetim sistemine geçiş yol haritasının ilk adımı aşağıdakilerden hangisidir?",
+		"options": [
+			"Belgenin iptal edilmesi",
+			"İdari para cezası verilmesi",
+			"Çalışma ekibinin oluşturulması",
+			"Platin belge başvurusu yapılması",
+			"Sürdürülebilirlik raporunun yayımlanması"
+		],
+		"correctIndex": 2,
+		"explanation": "Yönetmeliğin 13 üncü maddesine göre yol haritası; çalışma ekibinin oluşturulması, planlama (mevcut durum tespiti ve ihtiyaç analizi), eğitim ve uygulamaya geçiş ile izleme, kayıt ve iyileştirme adımlarından oluşur.",
+		"legalRef": {
+			"law": "Sıfır Atık Yönetmeliği",
+			"lawId": "32659",
+			"article": "13",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.32659.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "12/7/2019 tarihli Sıfır Atık Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (9/10/2021 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"sifir-atik",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	}
+]

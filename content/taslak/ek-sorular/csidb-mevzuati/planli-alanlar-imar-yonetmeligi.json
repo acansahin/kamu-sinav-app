@@ -1,0 +1,218 @@
+[
+	{
+		"id": "csb-paiy-031",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/planli-alanlar-imar-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "Planlı Alanlar İmar Yönetmeliği'ne göre imar planlarında belirlenen alan kullanım işlevleri hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Planlarda daraltılabilir, ancak genişletilemez",
+			"Yönetmelikle serbestçe değiştirilebilir",
+			"Hiçbir şekilde daraltılamaz",
+			"Belediye encümeni kararıyla genişletilebilir",
+			"Yalnızca yapı denetim kuruluşunca değiştirilebilir"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 5 inci maddesine göre imar yönetmelikleri alan kullanım işlevini değiştiremez; işlevler planlarda daraltılabilir, genişletilemez.",
+		"legalRef": {
+			"law": "Planlı Alanlar İmar Yönetmeliği",
+			"lawId": "23722",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.23722.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3/7/2017 tarihli Planlı Alanlar İmar Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (1/7/2026 değişikliği dâhil) yazılan AI taslağı; Danıştay'ca iptal edilen ibareler kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"planli-alanlar",
+			"3194"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-paiy-032",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/planli-alanlar-imar-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "Planlı Alanlar İmar Yönetmeliği'ne göre kat yükseklikleri azaltılarak plandaki kat adedinin aşılması mümkün müdür?",
+		"options": [
+			"Evet, belediye meclisi kararıyla mümkündür",
+			"Evet, yalnızca konut alanlarında mümkündür",
+			"Evet, bina yüksekliği aşılmadıkça her zaman mümkündür",
+			"Evet, yapı denetim kuruluşunun onayıyla mümkündür",
+			"Hayır, kat yükseklikleri azaltılarak kat adedi artırılamaz"
+		],
+		"correctIndex": 4,
+		"explanation": "Yönetmeliğin 5 inci maddesine göre kat adedi ve bina yüksekliği aşılamaz; kat yükseklikleri azaltılarak kat adedi artırılamaz.",
+		"legalRef": {
+			"law": "Planlı Alanlar İmar Yönetmeliği",
+			"lawId": "23722",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.23722.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3/7/2017 tarihli Planlı Alanlar İmar Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (1/7/2026 değişikliği dâhil) yazılan AI taslağı; Danıştay'ca iptal edilen ibareler kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"planli-alanlar",
+			"3194"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-paiy-033",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/planli-alanlar-imar-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "Planlı Alanlar İmar Yönetmeliği'ne göre bir imar adasındaki parsele yapı ruhsatı verilebilmesi için parselasyon planı bakımından hangi şart aranır?",
+		"options": [
+			"Parselasyon planının encümence kabul edilip tapuya tescil edilmiş olması",
+			"Parselasyon planının yalnızca hazırlanmaya başlanmış olması",
+			"Parselasyon planının valilikçe onaylanması",
+			"Parselasyon planının gazetede ilan edilmiş olması",
+			"Parselasyon planına gerek olmaması"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 5 inci maddesine göre parselasyon planı encümence kabul edilip tapuya tescil edilmeden o adadaki parsellere yapı ruhsatı verilemez.",
+		"legalRef": {
+			"law": "Planlı Alanlar İmar Yönetmeliği",
+			"lawId": "23722",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.23722.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3/7/2017 tarihli Planlı Alanlar İmar Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (1/7/2026 değişikliği dâhil) yazılan AI taslağı; Danıştay'ca iptal edilen ibareler kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"planli-alanlar",
+			"3194"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-paiy-034",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/planli-alanlar-imar-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "Planlı Alanlar İmar Yönetmeliği'ndeki tanıma göre 'avlu' nedir?",
+		"options": [
+			"Bina bahçelerinin %5'inde yapılan gölgelik",
+			"Karşılıklı uzun kenarları arası en az 3.00 metre olan kapalı boşluk",
+			"Ön bahçeye komşu olmayan bahçe",
+			"Kısa kenarı 5.00 metreden az olmayan üstü açık bölüm",
+			"Bodrum katı aydınlatmak için yapılan çukur"
+		],
+		"correctIndex": 3,
+		"explanation": "Yönetmeliğin 4 üncü maddesine göre avlu, kısa kenarı 5.00 metreden az olmayan üstü açık bölümdür. En az 3.00 metre ölçüsü atrium için öngörülmüştür.",
+		"legalRef": {
+			"law": "Planlı Alanlar İmar Yönetmeliği",
+			"lawId": "23722",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.23722.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3/7/2017 tarihli Planlı Alanlar İmar Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (1/7/2026 değişikliği dâhil) yazılan AI taslağı; Danıştay'ca iptal edilen ibareler kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"planli-alanlar",
+			"3194"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-paiy-035",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/planli-alanlar-imar-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "Planlı Alanlar İmar Yönetmeliği'ne göre katı yakıtlı sobayla ısınan binalarda her daire için yapılacak odunluk veya kömürlük alanı ne kadar olmalıdır?",
+		"options": [
+			"En az 10.00, en fazla 20.00 m²",
+			"En az 5.00, en fazla 10.00 m²",
+			"En az 2.00, en fazla 4.00 m²",
+			"En az 15.00 m²",
+			"Sınırsız"
+		],
+		"correctIndex": 1,
+		"explanation": "Yönetmeliğin 27 nci maddesine göre katı yakıtlı sobalı binalarda her daire için en az 5.00, en fazla 10.00 m² odunluk veya kömürlük yapılır.",
+		"legalRef": {
+			"law": "Planlı Alanlar İmar Yönetmeliği",
+			"lawId": "23722",
+			"article": "27",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.23722.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3/7/2017 tarihli Planlı Alanlar İmar Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (1/7/2026 değişikliği dâhil) yazılan AI taslağı; Danıştay'ca iptal edilen ibareler kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"planli-alanlar",
+			"3194"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-paiy-036",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/planli-alanlar-imar-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "Planlı Alanlar İmar Yönetmeliği'ne göre umumi binalarda bina giriş koridorunun genişliği en az kaç metre olmalıdır?",
+		"options": [
+			"0.90 metre",
+			"1.50 metre",
+			"2.20 metre",
+			"1.20 metre",
+			"3.00 metre"
+		],
+		"correctIndex": 2,
+		"explanation": "Yönetmeliğin 30 uncu maddesine göre bina giriş koridoru umumi binalarda en az 2.20 metre, diğer binalarda en az 1.50 metredir.",
+		"legalRef": {
+			"law": "Planlı Alanlar İmar Yönetmeliği",
+			"lawId": "23722",
+			"article": "30",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.23722.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3/7/2017 tarihli Planlı Alanlar İmar Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (1/7/2026 değişikliği dâhil) yazılan AI taslağı; Danıştay'ca iptal edilen ibareler kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"planli-alanlar",
+			"3194"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	}
+]

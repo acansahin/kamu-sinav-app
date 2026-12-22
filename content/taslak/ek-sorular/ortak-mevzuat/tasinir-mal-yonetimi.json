@@ -1,0 +1,290 @@
+[
+	{
+		"id": "om-tmy-041",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tasinir-mal-yonetimi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Taşınır Mal Yönetmeliği'ne göre dış temsilciliklerde taşınır kayıt yetkilisini kim görevlendirir?",
+		"options": [
+			"Misyon şefi",
+			"Hazine ve Maliye Bakanı",
+			"Sayıştay Başkanı",
+			"Dışişleri Bakanlığı Personel Genel Müdürü",
+			"Muhasebe yetkilisi"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 6 ncı maddesine göre taşınır kayıt yetkilisi harcama yetkilisince unvana bağlı olmaksızın görevlendirilir; dış temsilciliklerde bu görevlendirmeyi misyon şefi yapar.",
+		"legalRef": {
+			"law": "Taşınır Mal Yönetmeliği",
+			"lawId": "9014",
+			"article": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9014.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "10/10/2024 tarihli Taşınır Mal Yönetmeliği'nin (CB Kararı 9014) mevzuat.gov.tr'deki metninden yazılan AI taslağı; mülga 2006 yönetmeliği kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"tasinir-mal",
+			"5018"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-tmy-042",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tasinir-mal-yonetimi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Taşınır Mal Yönetmeliği'ne göre merkezdeki taşınır konsolide görevlisi kime bağlı olarak çalışır?",
+		"options": [
+			"Harcama yetkilisine",
+			"Strateji Geliştirme Kuruluna",
+			"Mali hizmetler birimi yöneticisine",
+			"İç denetçiye",
+			"Muhasebe yetkilisine"
+		],
+		"correctIndex": 2,
+		"explanation": "Yönetmeliğin 7 nci maddesine göre taşınır konsolide görevlisi merkezde mali hizmetler birimi yöneticisine bağlı olarak çalışır ve İdare Taşınır Mal Yönetim Hesabı cetvellerini hazırlar.",
+		"legalRef": {
+			"law": "Taşınır Mal Yönetmeliği",
+			"lawId": "9014",
+			"article": "7",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9014.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "10/10/2024 tarihli Taşınır Mal Yönetmeliği'nin (CB Kararı 9014) mevzuat.gov.tr'deki metninden yazılan AI taslağı; mülga 2006 yönetmeliği kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"tasinir-mal",
+			"5018"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-tmy-043",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tasinir-mal-yonetimi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Taşınır Mal Yönetmeliği'ne göre aşağıdaki harcamalardan hangisi taşınırın kayıtlı maliyet değerine EKLENMEZ?",
+		"options": [
+			"Servislerde yapılan değer artırıcı işlemlerin fatura bedeli",
+			"Bakım ve onarım giderleri",
+			"Değer artırıcı harcamalar",
+			"Ek fiyat farkları",
+			"Enflasyon düzeltmesi farkları"
+		],
+		"correctIndex": 1,
+		"explanation": "Yönetmeliğin 14 üncü maddesine göre bakım ve onarım dışındaki değer artırıcı harcamalar kayıtlı maliyet değerine eklenir; bakım-onarım giderleri eklenmez.",
+		"legalRef": {
+			"law": "Taşınır Mal Yönetmeliği",
+			"lawId": "9014",
+			"article": "14",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9014.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "10/10/2024 tarihli Taşınır Mal Yönetmeliği'nin (CB Kararı 9014) mevzuat.gov.tr'deki metninden yazılan AI taslağı; mülga 2006 yönetmeliği kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"tasinir-mal",
+			"5018"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-tmy-044",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tasinir-mal-yonetimi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Taşınır Mal Yönetmeliği'ne göre bedelsiz devir alınan taşınırlar için düzenlenen Varlık İşlem Fişinin bir nüshası devreden idareye hangi süre içinde gönderilir?",
+		"options": [
+			"Yedi gün içinde",
+			"Otuz gün içinde",
+			"Üç ay içinde",
+			"On beş gün içinde",
+			"Mali yıl sonunda"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 19 uncu maddesine göre devir alınan taşınırlar için düzenlenen Varlık İşlem Fişinin bir nüshası yedi gün içinde devreden idareye gönderilir.",
+		"legalRef": {
+			"law": "Taşınır Mal Yönetmeliği",
+			"lawId": "9014",
+			"article": "19",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9014.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "10/10/2024 tarihli Taşınır Mal Yönetmeliği'nin (CB Kararı 9014) mevzuat.gov.tr'deki metninden yazılan AI taslağı; mülga 2006 yönetmeliği kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"tasinir-mal",
+			"5018"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-tmy-045",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tasinir-mal-yonetimi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Taşınır Mal Yönetmeliği'ne göre başka bir idareden bedelsiz devir alınan taşınırın taşıma gideri hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Kayıt değerine eklenir",
+			"Kayıt değerine iki katı olarak eklenir",
+			"Devreden idarenin kaydından düşülür",
+			"Değer tespit komisyonunca ayrıca taşınır olarak kaydedilir",
+			"Taşınırın kayıt değerine eklenmez"
+		],
+		"correctIndex": 4,
+		"explanation": "Yönetmeliğin 19 uncu maddesine göre devir alınan taşınırlar devreden idarenin Varlık İşlem Fişindeki değerle kaydedilir; taşıma giderleri bu değere eklenmez.",
+		"legalRef": {
+			"law": "Taşınır Mal Yönetmeliği",
+			"lawId": "9014",
+			"article": "19",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9014.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "10/10/2024 tarihli Taşınır Mal Yönetmeliği'nin (CB Kararı 9014) mevzuat.gov.tr'deki metninden yazılan AI taslağı; mülga 2006 yönetmeliği kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"tasinir-mal",
+			"5018"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-tmy-046",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tasinir-mal-yonetimi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Taşınır Mal Yönetmeliği'ne göre yıl sonu sayımında personele Taşınır Teslim Belgesiyle verilmiş dayanıklı taşınırlar için nasıl işlem yapılır?",
+		"options": [
+			"Personelden geri alınarak ambarda sayılır",
+			"Kayıttan düşülür",
+			"Değer tespit komisyonunca yeniden değerlenir",
+			"Sayılmaz, kayıtlar dikkate alınır",
+			"Personelin evine gidilerek sayılır"
+		],
+		"correctIndex": 3,
+		"explanation": "Yönetmeliğin 32 nci maddesine göre kişilere Taşınır Teslim Belgesiyle verilen taşınırlar sayılmaz; bunlar için kayıtlar dikkate alınır.",
+		"legalRef": {
+			"law": "Taşınır Mal Yönetmeliği",
+			"lawId": "9014",
+			"article": "32",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9014.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "10/10/2024 tarihli Taşınır Mal Yönetmeliği'nin (CB Kararı 9014) mevzuat.gov.tr'deki metninden yazılan AI taslağı; mülga 2006 yönetmeliği kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"tasinir-mal",
+			"5018"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-tmy-047",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tasinir-mal-yonetimi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Taşınır Mal Yönetmeliği'ne göre sanat eserlerinin kayıt değeri nasıl belirlenir?",
+		"options": [
+			"Yalnızca piyasa satış değeri",
+			"Kayıt değeri belirlenmez",
+			"Sigorta veya takdir değeri, bunlar yoksa iz bedeli",
+			"Emlak vergisi değeri",
+			"Her durumda satın alma bedeli"
+		],
+		"correctIndex": 2,
+		"explanation": "Yönetmeliğin 13 üncü maddesine göre sanat eserleri sigorta veya takdir değeriyle, bunlar bulunmuyorsa iz bedeliyle kaydedilir.",
+		"legalRef": {
+			"law": "Taşınır Mal Yönetmeliği",
+			"lawId": "9014",
+			"article": "13",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9014.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "10/10/2024 tarihli Taşınır Mal Yönetmeliği'nin (CB Kararı 9014) mevzuat.gov.tr'deki metninden yazılan AI taslağı; mülga 2006 yönetmeliği kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"tasinir-mal",
+			"5018"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-tmy-048",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tasinir-mal-yonetimi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "Taşınır Mal Yönetmeliği'ndeki tanıma göre 'sanal ambar' ne amaçla kullanılır?",
+		"options": [
+			"Kiralanan depoların kaydı için",
+			"Tesis kapsamındaki taşınırların yalnızca elektronik ortamda takibi için",
+			"Bağış yoluyla gelen malzemelerin satışı için",
+			"Personelin kişisel eşyalarının saklanması için",
+			"Hurda malzemelerin fiziksel depolanması için"
+		],
+		"correctIndex": 1,
+		"explanation": "Yönetmeliğin 4 üncü maddesine göre sanal ambar, tesis kapsamındaki taşınırların yalnızca elektronik ortamda takibi amacıyla kullanılan ambardır.",
+		"legalRef": {
+			"law": "Taşınır Mal Yönetmeliği",
+			"lawId": "9014",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/21.5.9014.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "10/10/2024 tarihli Taşınır Mal Yönetmeliği'nin (CB Kararı 9014) mevzuat.gov.tr'deki metninden yazılan AI taslağı; mülga 2006 yönetmeliği kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"tasinir-mal",
+			"5018"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	}
+]

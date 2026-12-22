@@ -1,0 +1,254 @@
+[
+	{
+		"id": "csb-3194-042",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/imar-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "3194 sayılı Kanun'a göre özelleştirme kapsamındaki taşınmazlar için yapılan imar planlarında belirlenen imar fonksiyonlarını belediyeler ne kadar süre değiştiremez?",
+		"options": [
+			"1 yıl",
+			"5 yıl",
+			"3 ay",
+			"10 yıl",
+			"Süresiz"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 9 uncu maddesine göre özelleştirme kapsamındaki alanlarda planları Özelleştirme İdaresi hazırlar, Özelleştirme Yüksek Kurulu onaylar; belediyeler bu imar fonksiyonlarını 5 yıl süreyle değiştiremez.",
+		"legalRef": {
+			"law": "3194 sayılı İmar Kanunu",
+			"lawId": "3194",
+			"article": "9",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3194.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3194 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3194",
+			"imar-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3194-043",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/imar-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "3194 sayılı Kanun'a göre yapılaşmaya elverişsiz parsellerde maliklere tebliğden itibaren kaç ay içinde anlaşma sağlanamazsa ilgili idare resen tevhit veya ifraz yapar?",
+		"options": [
+			"3 ay",
+			"15 gün",
+			"6 ay",
+			"1 ay",
+			"1 yıl"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 15 inci maddesine göre yapılaşmaya elverişsiz parsellerde maliklere tebliğden itibaren 3 ay içinde anlaşma sağlanamazsa ilgili idare resen tevhit veya ifraz yapar.",
+		"legalRef": {
+			"law": "3194 sayılı İmar Kanunu",
+			"lawId": "3194",
+			"article": "15",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3194.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3194 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3194",
+			"imar-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3194-044",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/imar-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "3194 sayılı Kanun'a göre tevhit, ifraz ve irtifak işlemleri tapu müdürlüğüne bildirildikten sonra tapu müdürlüğü bu işlemleri en geç ne kadar sürede sonuçlandırır?",
+		"options": [
+			"3 ay",
+			"1 ay",
+			"6 ay",
+			"7 gün",
+			"1 yıl"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 16 ncı maddesine göre ilgili idare işlemleri en geç 30 günde sonuçlandırıp 15 gün içinde tapuya bildirir; tapu müdürlüğü de 1 ay içinde sonuçlandırır.",
+		"legalRef": {
+			"law": "3194 sayılı İmar Kanunu",
+			"lawId": "3194",
+			"article": "16",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3194.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3194 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3194",
+			"imar-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3194-045",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/imar-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "3194 sayılı Kanun'a göre gelişme alanlarında yol, pis su ve içme suyu altyapısı yapılmamış yapılar hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Bu yapılara yapı kullanma izni verilmez",
+			"Yapı tapudan terkin edilir",
+			"Yapı kullanma izni hemen verilir, altyapı sonradan yapılır",
+			"Yapı ruhsatı iptal edilip yapı yıkılır",
+			"Yapı sahibine yalnızca uyarı verilir"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 23 üncü maddesine göre gelişme alanlarında parselasyon planının tasdikli olması ve yol, pis su ve içme suyu altyapısının yapılmış olması gerekir; yapılmazsa yapı kullanma izni verilmez.",
+		"legalRef": {
+			"law": "3194 sayılı İmar Kanunu",
+			"lawId": "3194",
+			"article": "23",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3194.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3194 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3194",
+			"imar-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3194-046",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/imar-kanunu",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "3194 sayılı Kanun'a göre yol sınırına 3 metre veya daha az mesafede yapılacak yapılar için inşaat süresince ne alınır?",
+		"options": [
+			"İnşaat yalnızca gece yapılır",
+			"Komşu parsel sahiplerinden muvafakat alınır",
+			"Yol trafiğe tamamen kapatılır",
+			"Yapı denetim kuruluşu değiştirilir",
+			"Yapının önüne perde çekilir ve gece aydınlatma yapılır"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 34 üncü maddesine göre yol sınırına 3 metre veya daha az mesafede yapılacak yapıların önüne perde çekilmesi ve gece aydınlatılması zorunludur.",
+		"legalRef": {
+			"law": "3194 sayılı İmar Kanunu",
+			"lawId": "3194",
+			"article": "34",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3194.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3194 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3194",
+			"imar-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3194-047",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/imar-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "3194 sayılı Kanun'a göre harita, plan, etüt ve projeler hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Projeler noterce onaylanmalıdır",
+			"Harita ve planlar Sayıştay vizesine tabidir",
+			"Meslek odaları dahil başka bir kurumun vize veya onayına tabi tutulamaz",
+			"Projeler yalnızca valilik vizesiyle geçerlidir",
+			"Her proje meslek odası vizesi almak zorundadır"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 8 inci maddesinin (ı) bendine göre harita, plan, etüt ve projeler meslek odaları dahil başka bir kurumun vize veya onayına tabi tutulamaz.",
+		"legalRef": {
+			"law": "3194 sayılı İmar Kanunu",
+			"lawId": "3194",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3194.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3194 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3194",
+			"imar-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3194-048",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/imar-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "3194 sayılı Kanun'a göre plan değişikliklerinde değişiklik yapılan alanda kamuoyu nasıl bilgilendirilir?",
+		"options": [
+			"Ulusal gazetede bir kez ilanla",
+			"Yalnızca belediye internet sitesinde 7 gün",
+			"Bilgilendirme yapılmaz",
+			"Alanda en az iki tabela ile 30 gün süreyle",
+			"Alanda bir tabela ile 1 yıl"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 8 inci maddesine göre plan değişikliklerinde, değişiklik yapılan alanda en az iki tabela ile 30 gün süreyle bilgilendirme yapılır; ayrıca muhtarlık panosunda duyurulur.",
+		"legalRef": {
+			"law": "3194 sayılı İmar Kanunu",
+			"lawId": "3194",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3194.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3194 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 ve 7579 sayılı Kanun değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3194",
+			"imar-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	}
+]
