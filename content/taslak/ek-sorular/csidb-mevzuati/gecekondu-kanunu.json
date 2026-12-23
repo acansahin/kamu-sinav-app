@@ -1,0 +1,758 @@
+[
+	{
+		"id": "csb-775-040",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/gecekondu-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "775 sayılı Kanun'a göre ıslah bölgelerindeki katılma paylarının taksit süresi hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Belediye meclisi 20 yılı geçmemek üzere uzatabilir",
+			"Vali 30 yıla kadar uzatabilir",
+			"TOKİ süresiz uzatabilir",
+			"Belediye encümeni 15 yıla kadar uzatabilir",
+			"Taksit süresi hiçbir şekilde uzatılamaz"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 24 üncü maddesine göre katılma payları 10 yılda 10 eşit taksitle alınır; belediye meclisi bu süreyi 20 yılı geçmemek üzere uzatabilir.",
+		"legalRef": {
+			"law": "775 sayılı Gecekondu Kanunu",
+			"lawId": "775",
+			"article": "24",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.775.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "775 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 sayılı Kanunla 2024 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"775",
+			"gecekondu-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-775-041",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/gecekondu-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "775 sayılı Kanun'a göre katılma payı ödenen bir gecekondu yıkıldıktan sonra kalan taksitler hakkında ne yapılır?",
+		"options": [
+			"Kalan taksitler yıkım masrafına eklenir",
+			"Kalan taksitler iki katına çıkarılır",
+			"Kalan taksitler mirasçılardan alınır",
+			"Kalan taksitler faiziyle tek seferde tahsil edilir",
+			"Kalan taksitler alınmaz"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 24 üncü maddesine göre gecekondunun yıkılmasından sonraki taksitler alınmaz.",
+		"legalRef": {
+			"law": "775 sayılı Gecekondu Kanunu",
+			"lawId": "775",
+			"article": "24",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.775.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "775 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 sayılı Kanunla 2024 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"775",
+			"gecekondu-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-775-042",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/gecekondu-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "775 sayılı Kanun'a göre kendisine arsa tahsis edilen kişi tahsise ilişkin işlemleri hangi süre içinde tamamlamalıdır?",
+		"options": [
+			"Süre sınırı yoktur",
+			"Tahsisten itibaren 6 ay içinde",
+			"Tahsisten itibaren 10 yıl içinde",
+			"Tahsisten itibaren 2 yıl içinde",
+			"Tahsisten itibaren 15 gün içinde"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 27 nci maddesine göre arsa tahsis edilenler işlemleri tahsisten itibaren 6 ay içinde tamamlar; en geç 1 yıl içinde yapıya başlar ve nüve kısmını en geç 2 yıl içinde bitirir.",
+		"legalRef": {
+			"law": "775 sayılı Gecekondu Kanunu",
+			"lawId": "775",
+			"article": "27",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.775.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "775 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 sayılı Kanunla 2024 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"775",
+			"gecekondu-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-775-043",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/gecekondu-kanunu",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "775 sayılı Kanun'a göre kamu kurumlarının bu Kanun amaçları için yapacağı yardımlar hangi niteliktedir?",
+		"options": [
+			"Kamu kurumları yardım yapamaz",
+			"Karşılıksız yapılabilir",
+			"Yalnızca bedeli peşin alınarak yapılabilir",
+			"Yalnızca belediye meclisi kararıyla borç olarak verilir",
+			"Yalnızca faizli kredi şeklinde yapılabilir"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 29 uncu maddesine göre kamu kurum ve kuruluşlarının bu Kanun amaçlarına yönelik yardımları karşılıksız olarak yapılabilir.",
+		"legalRef": {
+			"law": "775 sayılı Gecekondu Kanunu",
+			"lawId": "775",
+			"article": "29",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.775.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "775 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 sayılı Kanunla 2024 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"775",
+			"gecekondu-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-775-044",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/gecekondu-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "775 sayılı Kanun'a göre gecekondu bölgelerindeki imar ve ıslah planları ile konut tiplerinin esasları nasıl belirlenir?",
+		"options": [
+			"Yalnızca 3194 sayılı Kanun'un genel hükümlerine göre",
+			"Belediye meclisinin her plan için ayrı kararıyla",
+			"Valilik genelgesiyle",
+			"3194 sayılı İmar Kanunu'na bağlı kalınmaksızın yönetmelikle",
+			"Cumhurbaşkanlığı kararnamesiyle"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 32 nci maddesine göre imar ve ıslah planları ile konut tiplerine ilişkin esaslar, 3194 sayılı İmar Kanunu'na bağlı kalınmaksızın yönetmelikle belirlenir.",
+		"legalRef": {
+			"law": "775 sayılı Gecekondu Kanunu",
+			"lawId": "775",
+			"article": "32",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.775.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "775 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 sayılı Kanunla 2024 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"775",
+			"gecekondu-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-775-045",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/gecekondu-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "775 sayılı Kanun'a göre 17 nci maddedeki beyannameyi vermeyen yapı sahibine idari para cezasını kim verir?",
+		"options": [
+			"Sulh ceza hâkimi",
+			"Çevre ve Şehircilik il müdürü",
+			"Mahalli mülki amir",
+			"TOKİ Başkanı",
+			"Belediye encümeni"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 37 nci maddesine göre 17 nci maddedeki beyannameyi vermeyenlere mahalli mülki amir tarafından idari para cezası verilir.",
+		"legalRef": {
+			"law": "775 sayılı Gecekondu Kanunu",
+			"lawId": "775",
+			"article": "37",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.775.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "775 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 sayılı Kanunla 2024 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"775",
+			"gecekondu-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-775-046",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/gecekondu-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "775 sayılı Kanun'a göre belediye sınırları ve mücavir alanlar dışında kalan gecekondu bölgelerine ilişkin ıslah ve tasfiye işlemlerini kim yürütür?",
+		"options": [
+			"Tapu ve Kadastro Genel Müdürlüğü",
+			"İl genel meclisi",
+			"Toplu Konut İdaresi Başkanlığı",
+			"Köy muhtarlığı",
+			"Karayolları Genel Müdürlüğü"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 16 ncı maddesine göre belediye sınırı ve mücavir alan dışındaki işlemleri Toplu Konut İdaresi Başkanlığı (TOKİ) yürütür.",
+		"legalRef": {
+			"law": "775 sayılı Gecekondu Kanunu",
+			"lawId": "775",
+			"article": "16",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.775.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "775 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 sayılı Kanunla 2024 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"775",
+			"gecekondu-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-775-047",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/gecekondu-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "775 sayılı Kanun'a göre belediyeler ıslah ve tasfiye bölgelerini Kanunun yayımından itibaren en geç ne kadar süre içinde tespit eder?",
+		"options": [
+			"1 ay",
+			"15 gün",
+			"2 yıl",
+			"6 ay",
+			"5 yıl"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 16 ncı maddesine göre ıslah ve tasfiye bölgeleri Kanunun yayımından itibaren en geç 6 ay içinde belediyelerce tespit edilir.",
+		"legalRef": {
+			"law": "775 sayılı Gecekondu Kanunu",
+			"lawId": "775",
+			"article": "16",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.775.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "775 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 sayılı Kanunla 2024 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"775",
+			"gecekondu-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-775-048",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/gecekondu-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "775 sayılı Kanun'a göre vakıf taşınmazlarına ilişkin listeler, talep üzerine Vakıflar İdaresi ve tapu idarelerince en geç ne kadar sürede bildirilir?",
+		"options": [
+			"2 ay",
+			"6 ay",
+			"15 gün",
+			"7 gün",
+			"1 yıl"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 4 üncü maddesine göre Vakıflar İdaresi ve tapu idareleri listeleri talep üzerine en geç 2 ay içinde bildirir.",
+		"legalRef": {
+			"law": "775 sayılı Gecekondu Kanunu",
+			"lawId": "775",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.775.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "775 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 sayılı Kanunla 2024 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"775",
+			"gecekondu-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-775-049",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/gecekondu-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "775 sayılı Gecekondu Kanunu'nun 18 inci maddesine göre Hazineye ait bir arazide izinsiz olarak yapılan tel örgü, çit veya duvar hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Bir yıl sonra kendiliğinden yasal hâle gelir",
+			"Ancak mahkeme kararıyla kaldırılabilir",
+			"Yapı sayılmadığı için işlem yapılmaz",
+			"Yalnızca para cezası verilir",
+			"İzinsiz yapı sayılır ve yıkım kararı alınabilir"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 7534 sayılı Kanunla değişik 18 inci maddesine göre tel örgü, çit ve duvar dahil izinsiz yapılar için TOKİ, belediye veya il özel idaresince yıkım kararı alınır.",
+		"legalRef": {
+			"law": "775 sayılı Gecekondu Kanunu",
+			"lawId": "775",
+			"article": "18",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.775.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "775 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 sayılı Kanunla 2024 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"775",
+			"gecekondu-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-775-050",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/gecekondu-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "775 sayılı Kanun'un 18 inci maddesi Devlet ormanlarında yapılan izinsiz yapılar bakımından hangi kanunun hükümlerini saklı tutar?",
+		"options": [
+			"6831 sayılı Orman Kanunu",
+			"3194 sayılı İmar Kanunu",
+			"4342 sayılı Mera Kanunu",
+			"2942 sayılı Kamulaştırma Kanunu",
+			"3621 sayılı Kıyı Kanunu"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 18 inci maddesine göre Devlet ormanlarındaki izinsiz yapılar bakımından 6831 sayılı Orman Kanunu hükümleri saklıdır.",
+		"legalRef": {
+			"law": "775 sayılı Gecekondu Kanunu",
+			"lawId": "775",
+			"article": "18",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.775.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "775 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 sayılı Kanunla 2024 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"775",
+			"gecekondu-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-775-051",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/gecekondu-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "775 sayılı Kanun'a göre gecekondu bölgelerinde kesinleşen imar ve ıslah planları ne kadar süreyle ilan edilir?",
+		"options": [
+			"Muhtarlıkta on beş gün süreyle",
+			"Belediye dairesinde bir ay süreyle asılarak",
+			"Resmî Gazetede bir kez",
+			"Ulusal gazetede üç gün süreyle",
+			"İki ay süreyle valilikte"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 19 uncu maddesine göre kesinleşen planlar belediye dairesinde bir ay süreyle asılır.",
+		"legalRef": {
+			"law": "775 sayılı Gecekondu Kanunu",
+			"lawId": "775",
+			"article": "19",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.775.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "775 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 sayılı Kanunla 2024 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"775",
+			"gecekondu-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-775-052",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/gecekondu-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "775 sayılı Kanun'a göre Kanun'un yürürlüğünden önce yapılmış ve tespit edilmiş bir gecekonduda oturan, ancak sahibi olmayan kişi bakımından gecekondu ne zamana kadar yıktırılamaz?",
+		"options": [
+			"Kira sözleşmesi bitinceye kadar",
+			"Gecekondu sahibine bedel ödeninceye kadar",
+			"Hiçbir koruma uygulanmaz, derhal yıktırılır",
+			"Beş yıl süreyle",
+			"Kendisine ucuz kiralık konut temin edilinceye veya arsa tahsis edilinceye kadar"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 21 inci maddesine göre sahibi olmayıp oturan kişi bakımından gecekondu, kendisine ucuz kiralık konut temin edilinceye veya arsa tahsis edilinceye kadar yıktırılamaz.",
+		"legalRef": {
+			"law": "775 sayılı Gecekondu Kanunu",
+			"lawId": "775",
+			"article": "21",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.775.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "775 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 sayılı Kanunla 2024 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"775",
+			"gecekondu-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-775-053",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/gecekondu-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "775 sayılı Kanun'a göre arsa ve konutların satış veya tahsis bedeli nasıl belirlenir?",
+		"options": [
+			"Valilikçe tespit edilen ve TOKİ'ce onaylanan emsal bedel üzerinden",
+			"Defterdarlıkça rayiç bedelin iki katı olarak",
+			"Belediye meclisince serbestçe",
+			"Hak sahibinin beyanına göre",
+			"İhale komisyonunca açık artırmayla"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 26 ncı maddesine göre satış ve tahsis bedelleri valilikçe tespit edilen ve TOKİ'ce onaylanan emsal bedel üzerinden belirlenir.",
+		"legalRef": {
+			"law": "775 sayılı Gecekondu Kanunu",
+			"lawId": "775",
+			"article": "26",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.775.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "775 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 sayılı Kanunla 2024 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"775",
+			"gecekondu-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-775-054",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/gecekondu-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "775 sayılı Kanun'a göre kendisine arsa tahsis edilen kişi yapının nüve kısmını en geç ne kadar sürede bitirmelidir?",
+		"options": [
+			"Altı ay",
+			"İki yıl",
+			"Beş yıl",
+			"Bir yıl",
+			"Üç yıl"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 27 nci maddesine göre tahsis işlemleri altı ay içinde tamamlanır, yapıya en geç bir yıl içinde başlanır ve nüve kısmı en geç iki yıl içinde bitirilir.",
+		"legalRef": {
+			"law": "775 sayılı Gecekondu Kanunu",
+			"lawId": "775",
+			"article": "27",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.775.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "775 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 sayılı Kanunla 2024 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"775",
+			"gecekondu-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-775-055",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/gecekondu-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "775 sayılı Kanun'a göre bu Kanun kapsamında oluşturulan fondan yapılan harcamalar hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"4734 sayılı Kanun'a göre açık ihaleyle yapılır",
+			"İhale ve muhasebe kanunlarına tabi değildir",
+			"Yalnızca Sayıştay onayıyla yapılabilir",
+			"Belediye meclisinin her yıl ayrıca onayını gerektirir",
+			"Genel bütçeye gelir kaydedildikten sonra yapılır"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 33 üncü maddesine göre Kanun'a dayanılarak yapılan işlemler vergi, resim ve harçtan muaf olup fon harcamaları ihale ve muhasebe kanunlarına tabi değildir.",
+		"legalRef": {
+			"law": "775 sayılı Gecekondu Kanunu",
+			"lawId": "775",
+			"article": "33",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.775.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "775 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 sayılı Kanunla 2024 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"775",
+			"gecekondu-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-775-056",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/gecekondu-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "775 sayılı Kanun belediye sınırları ve mücavir alanlar dışında kalan Hazine arazilerinde hangi hâlde uygulanır?",
+		"options": [
+			"Köy ihtiyar heyeti kararıyla",
+			"Valinin talebiyle her yerde",
+			"İl genel meclisi kararıyla",
+			"Cumhurbaşkanınca kararlaştırılan yerlerde",
+			"Hiçbir hâlde uygulanmaz"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 35 inci maddesine göre Kanun, belediye sınırı ve mücavir alan dışındaki Hazine vb. arazilerde Cumhurbaşkanınca kararlaştırılan yerler için de uygulanır; yetkiler Bakanlık ve TOKİ'nin birlikte tespit edeceği yakın belediyeye verilebilir.",
+		"legalRef": {
+			"law": "775 sayılı Gecekondu Kanunu",
+			"lawId": "775",
+			"article": "35",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.775.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "775 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 sayılı Kanunla 2024 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"775",
+			"gecekondu-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-775-057",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/gecekondu-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "775 sayılı Kanun'a göre gecekondu fonunun kullanılabileceği alanlar arasında aşağıdakilerden hangisi yoktur?",
+		"options": [
+			"Arsa temini",
+			"Halk konutu yapımı",
+			"Belediye personelinin maaş ödemeleri",
+			"Geçici misafir konutu yapımı",
+			"Nüve konut yapımı"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 13 üncü maddesine göre fon TOKİ izniyle arsa, halk konutu, nüve konut, geçici misafir konutu, altyapı ve harita-plan işleri için kullanılır; personel maaşı bu amaçlar arasında değildir.",
+		"legalRef": {
+			"law": "775 sayılı Gecekondu Kanunu",
+			"lawId": "775",
+			"article": "13",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.775.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "775 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 sayılı Kanunla 2024 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"775",
+			"gecekondu-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-775-058",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/gecekondu-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "775 sayılı Kanun'un ek 6 ncı maddesine göre 5609 sayılı Kanun'dan önce Bayındırlık ve İskân Bakanlığınca oluşturulan gecekondu alanlarında uygulama yetkisi kime aittir?",
+		"options": [
+			"Toplu Konut İdaresi Başkanlığına",
+			"İlgili ilçe belediyesine",
+			"Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğüne",
+			"Milli Emlak Genel Müdürlüğüne",
+			"Valiliğe"
+		],
+		"correctIndex": 0,
+		"explanation": "Ek 6 ncı maddeye göre 5609 sayılı Kanun öncesi Bayındırlık ve İskân Bakanlığınca ve sonrasında TOKİ'ce oluşturulan alanlarda TOKİ yetkilidir; belediyelerce oluşturulanlarda ilgili belediye yetkilidir.",
+		"legalRef": {
+			"law": "775 sayılı Gecekondu Kanunu",
+			"lawId": "775",
+			"article": "Ek 6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.775.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "775 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 sayılı Kanunla 2024 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"775",
+			"gecekondu-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-775-059",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/gecekondu-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "775 sayılı Kanun'a göre belediyeler halk konutu, nüve konut ve geçici misafir konutunu hangi şartla yapabilir?",
+		"options": [
+			"Hiçbir izne bağlı olmaksızın",
+			"İl genel meclisi kararıyla",
+			"Toplu Konut İdaresinin izniyle",
+			"Sayıştayın uygun görüşüyle",
+			"Valinin onayıyla"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 31 inci maddesine göre TOKİ ve TOKİ'nin izniyle belediyeler halk konutu, nüve konut ve geçici misafir konutu yapar.",
+		"legalRef": {
+			"law": "775 sayılı Gecekondu Kanunu",
+			"lawId": "775",
+			"article": "31",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.775.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "775 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 sayılı Kanunla 2024 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"775",
+			"gecekondu-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-775-060",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/gecekondu-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "775 sayılı Kanun'a göre önleme bölgelerindeki arsalar öncelikle kimlere tahsis edilir?",
+		"options": [
+			"Belediye personeline",
+			"Yabancı uyruklulara",
+			"İhale yoluyla en yüksek teklifi verenlere",
+			"Islah veya tasfiye nedeniyle açıkta kalanlara",
+			"Gazilere ve şehit yakınlarına"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 25 inci maddesine göre önleme bölgesi arsaları öncelikle ıslah ve tasfiye nedeniyle açıkta kalanlara, sonra diğer konutsuzlara tahsis edilir.",
+		"legalRef": {
+			"law": "775 sayılı Gecekondu Kanunu",
+			"lawId": "775",
+			"article": "25",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.775.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "775 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7534 sayılı Kanunla 2024 değişikliği dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"775",
+			"gecekondu-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	}
+]

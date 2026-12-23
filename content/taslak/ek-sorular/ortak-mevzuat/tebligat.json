@@ -1,0 +1,578 @@
+[
+	{
+		"id": "om-7201-030",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tebligat",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "7201 sayılı Kanun'a göre tebligat ücret ve masrafını süresinde ödemeyen talep sahibi hakkında ne kabul edilir?",
+		"options": [
+			"Talep sahibine idari para cezası verilir",
+			"Tebligat ilanen yapılır",
+			"Tebligat masrafı muhataptan alınır",
+			"Masraf idarece karşılanır ve tebligat yapılır",
+			"Talebinden sarfınazar etmiş sayılır"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 5 inci maddesine göre tebligat ücret ve masrafı tebliği isteyen tarafından peşin ödenir; süresinde ödemeyen talebinden sarfınazar etmiş sayılır.",
+		"legalRef": {
+			"law": "7201 sayılı Tebligat Kanunu",
+			"lawId": "7201",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.7201.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7201 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; elektronik tebligat ve ilanen tebligat güncel değişikliklere göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7201",
+			"tebligat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-7201-031",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tebligat",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "7201 sayılı Kanun'a göre gerçek kişilerin elektronik tebligat adresi hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Adres yalnızca avukatlar için oluşturulur",
+			"Kimlik numarası esas alınarak oluşturulur ve kişinin yalnızca bir elektronik tebligat adresi olabilir",
+			"Kişi istediği kadar elektronik tebligat adresi alabilir",
+			"Elektronik tebligat adresi e-posta adresidir",
+			"Adres her yıl yeniden alınır"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un ek 2 nci maddesine göre elektronik tebligat adresi gerçek kişiler için kimlik numarası, tüzel kişiler için sistem numarası esas alınarak oluşturulur ve kişi başına yalnızca bir adres verilir.",
+		"legalRef": {
+			"law": "7201 sayılı Tebligat Kanunu",
+			"lawId": "7201",
+			"article": "Ek 2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.7201.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7201 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; elektronik tebligat ve ilanen tebligat güncel değişikliklere göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7201",
+			"tebligat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-7201-032",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tebligat",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "7201 sayılı Kanun'a göre erata (astsubaylar hariç) yapılacak tebligat nasıl yapılır?",
+		"options": [
+			"Ailesine teslim edilerek",
+			"İlanen",
+			"Doğrudan kışla kapısına asılarak",
+			"En yakın üst vasıtasıyla",
+			"Muhtar aracılığıyla"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 14 üncü maddesine göre erata (astsubaylar hariç) tebligat, en yakın üstleri vasıtasıyla yapılır.",
+		"legalRef": {
+			"law": "7201 sayılı Tebligat Kanunu",
+			"lawId": "7201",
+			"article": "14",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.7201.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7201 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; elektronik tebligat ve ilanen tebligat güncel değişikliklere göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7201",
+			"tebligat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-7201-033",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tebligat",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "7201 sayılı Kanun'a göre hastanede bulunan bir muhataba tebligat nasıl yapılır?",
+		"options": [
+			"Hastaneyi idare eden kişi tebligatın muhataba yapılmasını temin eder",
+			"Evrak muhtara bırakılır",
+			"Evrak hastane kapısına asılır",
+			"Tebligat yapılamaz, hasta taburcu olana kadar beklenir",
+			"Tebligat doğrudan ilanen yapılır"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 18 inci maddesine göre otel, hastane, fabrika, okul ve yurt gibi yerlerde bulunanlara tebligat, o yeri idare eden kişi tarafından temin edilir; mümkün olmazsa kendisine yapılır.",
+		"legalRef": {
+			"law": "7201 sayılı Tebligat Kanunu",
+			"lawId": "7201",
+			"article": "18",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.7201.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7201 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; elektronik tebligat ve ilanen tebligat güncel değişikliklere göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7201",
+			"tebligat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-7201-034",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tebligat",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "7201 sayılı Kanun'a göre davada taraf vekili olan avukatlar birbirlerine tebligatı nasıl yapabilir?",
+		"options": [
+			"Makbuz karşılığında doğrudan",
+			"Yalnızca mahkeme kalemi aracılığıyla",
+			"Birbirlerine tebligat yapamazlar",
+			"Yalnızca noter aracılığıyla",
+			"Yalnızca ilanen"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 38 inci maddesine göre vekiller birbirlerine makbuz mukabilinde tebligat yapabilir.",
+		"legalRef": {
+			"law": "7201 sayılı Tebligat Kanunu",
+			"lawId": "7201",
+			"article": "38",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.7201.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7201 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; elektronik tebligat ve ilanen tebligat güncel değişikliklere göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7201",
+			"tebligat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-7201-035",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tebligat",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "7201 sayılı Kanun'a göre tapuda kayıtlı hak sahibinin adresini tapu idaresine bildirmemesi hâlinde tebligat hangi adrese yapılır?",
+		"options": [
+			"Taşınmazın bulunduğu adrese",
+			"Herhangi bir adrese yapılmaz",
+			"Adres kayıt sistemindeki adresine",
+			"Mahalle muhtarlığına",
+			"Tapu müdürlüğünün adresine"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 49 uncu maddesine göre tapuda kayıtlı hak sahipleri adreslerini tapu idaresine bildirir; bildirmezlerse tebligat adres kayıt sistemindeki adreslerine yapılır.",
+		"legalRef": {
+			"law": "7201 sayılı Tebligat Kanunu",
+			"lawId": "7201",
+			"article": "49",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.7201.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7201 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; elektronik tebligat ve ilanen tebligat güncel değişikliklere göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7201",
+			"tebligat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-7201-036",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tebligat",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "7201 sayılı Kanun'a göre ilanen tebligatta merci, tebliğin yapılmış sayılacağı süreyi son ilandan itibaren en fazla kaç güne kadar uzatabilir?",
+		"options": [
+			"3 ay",
+			"15 gün",
+			"30 gün",
+			"60 gün",
+			"7 gün"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 31 inci maddesine göre ilanen tebliğ son ilan tarihinden itibaren 7 gün sonra yapılmış sayılır; merci daha uzun süre belirleyebilir ancak bu süre 15 günü geçemez.",
+		"legalRef": {
+			"law": "7201 sayılı Tebligat Kanunu",
+			"lawId": "7201",
+			"article": "31",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.7201.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7201 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; elektronik tebligat ve ilanen tebligat güncel değişikliklere göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7201",
+			"tebligat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-7201-037",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tebligat",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "7201 sayılı Tebligat Kanunu'na göre memur vasıtasıyla yapılan tebligatın zaruri masrafları nasıl belirlenir?",
+		"options": [
+			"Belediye encümenlerince",
+			"Adalet Bakanlığınca beş yılda bir",
+			"Her tebligat için ayrı ayrı mahkemece",
+			"Her mali yılbaşında il idare kurullarınca tespit edilir",
+			"PTT Genel Müdürlüğünce"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 4 üncü maddesine göre memur vasıtasıyla tebligatın zaruri masrafları her mali yılbaşında il idare heyetlerince tespit edilir ve ayrıca harcırah verilmez.",
+		"legalRef": {
+			"law": "7201 sayılı Tebligat Kanunu",
+			"lawId": "7201",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.7201.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7201 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; elektronik tebligat ve ilanen tebligat güncel değişikliklere göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7201",
+			"tebligat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-7201-038",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tebligat",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "7201 sayılı Kanun'a göre muhatabın bilinen adresi dışında bir yerde tebligat yapılabilir mi?",
+		"options": [
+			"Hiçbir hâlde yapılamaz",
+			"Muhatabın başvurusu veya kabulü hâlinde her yerde tebligat yapılabilir",
+			"Yalnızca resmî dairelerde yapılabilir",
+			"Yalnızca muhtarın huzurunda yapılabilir",
+			"Yalnızca mahkeme kararıyla yapılabilir"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 10 uncu maddesine göre tebligat bilinen en son adrese yapılır; ancak muhatabın başvurusu veya tebligatı kabulü hâlinde her yerde tebligat yapılabilir.",
+		"legalRef": {
+			"law": "7201 sayılı Tebligat Kanunu",
+			"lawId": "7201",
+			"article": "10",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.7201.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7201 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; elektronik tebligat ve ilanen tebligat güncel değişikliklere göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7201",
+			"tebligat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-7201-039",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tebligat",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "7201 sayılı Kanun'a göre tüzel kişinin ticari mümessiline yapılan tebligat hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Ancak tüzel kişi onaylarsa geçerlidir",
+			"Yalnızca idari tebligatlarda geçerlidir",
+			"Yalnızca ilanen tebligat sonrasında geçerlidir",
+			"Muteberdir",
+			"Hükümsüzdür"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 12 nci maddesine göre tüzel kişilere tebligat yetkili temsilcilerine yapılır; ticari mümessile yapılan tebliğ de muteberdir.",
+		"legalRef": {
+			"law": "7201 sayılı Tebligat Kanunu",
+			"lawId": "7201",
+			"article": "12",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.7201.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7201 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; elektronik tebligat ve ilanen tebligat güncel değişikliklere göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7201",
+			"tebligat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-7201-040",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tebligat",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "7201 sayılı Kanun'a göre tüzel kişiye tebligat sırasında yetkili temsilcinin işyerinde bulunmaması hâlinde tebligat kime yapılır?",
+		"options": [
+			"Doğrudan ilanen",
+			"Kapıya ihbarname yapıştırılarak muhtara",
+			"Tüzel kişinin herhangi bir ortağının konutuna",
+			"Ticaret sicil müdürlüğüne",
+			"O yerde hazır bulunan memur veya müstahdemlerine"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 13 üncü maddesine göre temsilci herhangi bir sebeple bulunmazsa tebligat o yerde hazır bulunan memur veya müstahdemlerden birine yapılır.",
+		"legalRef": {
+			"law": "7201 sayılı Tebligat Kanunu",
+			"lawId": "7201",
+			"article": "13",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.7201.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7201 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; elektronik tebligat ve ilanen tebligat güncel değişikliklere göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7201",
+			"tebligat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-7201-041",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tebligat",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "7201 sayılı Kanun'a göre yabancı ülkede resmî görevle bulunan Türk memurlarına tebligat hangi makam vasıtasıyla yapılır?",
+		"options": [
+			"Dışişleri Bakanlığı",
+			"İçişleri Bakanlığı",
+			"Bulundukları ülkenin yetkili makamı",
+			"Adalet Bakanlığı",
+			"PTT Genel Müdürlüğü"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 27 nci maddesine göre yabancı ülkede resmî görevli Türk memurlarına Dışişleri Bakanlığı, askeri şahıslara kuvvet komutanlıkları veya Jandarma Genel Komutanlığı vasıtasıyla tebligat yapılır.",
+		"legalRef": {
+			"law": "7201 sayılı Tebligat Kanunu",
+			"lawId": "7201",
+			"article": "27",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.7201.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7201 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; elektronik tebligat ve ilanen tebligat güncel değişikliklere göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7201",
+			"tebligat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-7201-042",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tebligat",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "7201 sayılı Kanun'a göre ilanen tebligatta ikinci ilana karar verilmesi hâlinde iki ilan arasında en az ne kadar süre bulunmalıdır?",
+		"options": [
+			"Bir ay",
+			"Üç gün",
+			"Bir hafta",
+			"İki ay",
+			"On beş gün"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 29 uncu maddesine göre ilan bir gazete, bir internet haber sitesi ve Basın İlan Kurumu İlan Portalında yapılır; merci ikinci ilana karar verebilir ve iki ilan arasında en az bir hafta bulunur.",
+		"legalRef": {
+			"law": "7201 sayılı Tebligat Kanunu",
+			"lawId": "7201",
+			"article": "29",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.7201.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7201 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; elektronik tebligat ve ilanen tebligat güncel değişikliklere göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7201",
+			"tebligat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-7201-043",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tebligat",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "7201 sayılı Kanun'a göre Cumhuriyet Başsavcılığına tebligat nasıl yapılır?",
+		"options": [
+			"Yalnızca elektronik ortamda",
+			"Tebliğ edilecek varakanın aslının gösterilmesiyle",
+			"Kapıya yapıştırılarak",
+			"İlanen",
+			"Posta yoluyla taahhütlü olarak"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 43 üncü maddesine göre Cumhuriyet Başsavcılığına tebligat, tebliğ olunacak varakanın aslının gösterilmesi suretiyle yapılır.",
+		"legalRef": {
+			"law": "7201 sayılı Tebligat Kanunu",
+			"lawId": "7201",
+			"article": "43",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.7201.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7201 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; elektronik tebligat ve ilanen tebligat güncel değişikliklere göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7201",
+			"tebligat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-7201-044",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tebligat",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "7201 sayılı Kanun'a göre merkez dışında Sayıştaya ait tebligat kim aracılığıyla yapılır?",
+		"options": [
+			"Sayıştay denetçisi",
+			"Cumhuriyet başsavcısı",
+			"Mahalli mülkiye amiri",
+			"Belediye başkanı",
+			"Defterdar"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 50 nci maddesine göre Sayıştay tebligatları merkezde bağlı daireler, merkez dışında mahalli mülkiye amirleri vasıtasıyla yapılır.",
+		"legalRef": {
+			"law": "7201 sayılı Tebligat Kanunu",
+			"lawId": "7201",
+			"article": "50",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.7201.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7201 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; elektronik tebligat ve ilanen tebligat güncel değişikliklere göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7201",
+			"tebligat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-7201-045",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/tebligat",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "7201 sayılı Kanun'a göre tebliğ mazbatalı evrak kural olarak nasıl gönderilir?",
+		"options": [
+			"Kapalı zarf içinde; davetiye gibi evrak zarfsız da gönderilebilir",
+			"Yalnızca elektronik ortamda",
+			"Kurye ile sözlü bildirimle",
+			"Faks yoluyla",
+			"Her zaman açık zarfla"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 59 uncu maddesine göre tebliğ mazbatalı evrak kapalı zarf içinde gönderilir; davetiye ve benzeri evrak zarfsız da gönderilebilir.",
+		"legalRef": {
+			"law": "7201 sayılı Tebligat Kanunu",
+			"lawId": "7201",
+			"article": "59",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.3.7201.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "7201 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı; elektronik tebligat ve ilanen tebligat güncel değişikliklere göre işlendi, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"7201",
+			"tebligat"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	}
+]

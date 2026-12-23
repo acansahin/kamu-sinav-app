@@ -1,0 +1,578 @@
+[
+	{
+		"id": "csb-ced-030",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/ced-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "ÇED Yönetmeliği'ndeki tanıma göre aşağıdakilerden hangisi 'mücbir sebep' sayılan hâllerdendir?",
+		"options": [
+			"Proje sahibinin mali sıkıntıya düşmesi",
+			"Yeterlik belgesinin süresinin dolması",
+			"Proje bedelinin artması",
+			"Yatırımcının ortaklık yapısının değişmesi",
+			"İdari yargı kararı"
+		],
+		"correctIndex": 4,
+		"explanation": "Yönetmeliğin 4 üncü maddesine göre mücbir sebep; doğal afetler, olağanüstü hal ve idari yargı kararı gibi proje sahibinin iradesi dışındaki durumlardır. Mali sıkıntı veya ortaklık değişikliği mücbir sebep değildir.",
+		"legalRef": {
+			"law": "Çevresel Etki Değerlendirmesi Yönetmeliği",
+			"lawId": "39647",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39647.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "29/7/2022 tarihli ÇED Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (26/6/2025 ve 5/3/2026 değişiklikleri dâhil) yazılan AI taslağı; eski ÇED Gereklidir/Gerekli Değildir terimleri kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"ced",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-ced-031",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/ced-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "ÇED Yönetmeliği'ne göre Ek-2 listesindeki projeler için karar verme yetkisi hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Yetki belediye başkanına aittir",
+			"Yetki komisyona aittir ve Bakanlık müdahale edemez",
+			"Yetki doğrudan valiliğe aittir ve devredilemez",
+			"Bakanlık, yetkinin sınırlarını belirleyerek bu yetkiyi il müdürlüğüne devredebilir",
+			"Yetki yalnızca Cumhurbaşkanınca devredilebilir"
+		],
+		"correctIndex": 3,
+		"explanation": "Yönetmeliğin 5 inci maddesine göre ÇED kararlarını verme yetkisi Bakanlığa aittir. Ek-2 projeleri için bu yetki, sınırları belirlenerek il müdürlüğüne devredilebilir.",
+		"legalRef": {
+			"law": "Çevresel Etki Değerlendirmesi Yönetmeliği",
+			"lawId": "39647",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39647.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "29/7/2022 tarihli ÇED Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (26/6/2025 ve 5/3/2026 değişiklikleri dâhil) yazılan AI taslağı; eski ÇED Gereklidir/Gerekli Değildir terimleri kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"ced",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-ced-032",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/ced-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "ÇED Yönetmeliği'ne göre ÇED raporunu özel formatın verilişinden itibaren süresinde sunamayan yeterlik verilmiş kuruma en fazla ne kadar ek süre verilebilir?",
+		"options": [
+			"Her talepte 30 takvim günü",
+			"Bir defaya mahsus en fazla 180 takvim günü",
+			"Süresiz ek süre",
+			"İki defaya kadar birer yıl",
+			"Bir defaya mahsus en fazla 60 takvim günü"
+		],
+		"correctIndex": 1,
+		"explanation": "Yönetmeliğin 10 uncu maddesine göre ÇED raporu özel formatın verilişinden itibaren bir yıl içinde sunulur. Bu süre bir defaya mahsus en fazla 180 takvim günü uzatılabilir.",
+		"legalRef": {
+			"law": "Çevresel Etki Değerlendirmesi Yönetmeliği",
+			"lawId": "39647",
+			"article": "10",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39647.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "29/7/2022 tarihli ÇED Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (26/6/2025 ve 5/3/2026 değişiklikleri dâhil) yazılan AI taslağı; eski ÇED Gereklidir/Gerekli Değildir terimleri kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"ced",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-ced-033",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/ced-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "ÇED Yönetmeliği'ne göre proje tanıtım dosyasına ilişkin süreç tamamlandıktan sonra karar hangi süre içinde verilir?",
+		"options": [
+			"60 takvim günü",
+			"5 iş günü",
+			"30 takvim günü",
+			"10 iş günü",
+			"1 yıl"
+		],
+		"correctIndex": 1,
+		"explanation": "Yönetmeliğin 17 nci maddesine göre proje tanıtım dosyası için karar (ÇED Olumlu veya ÇED Raporu Hazırlanmalıdır) 5 iş günü içinde verilir.",
+		"legalRef": {
+			"law": "Çevresel Etki Değerlendirmesi Yönetmeliği",
+			"lawId": "39647",
+			"article": "17",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39647.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "29/7/2022 tarihli ÇED Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (26/6/2025 ve 5/3/2026 değişiklikleri dâhil) yazılan AI taslağı; eski ÇED Gereklidir/Gerekli Değildir terimleri kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"ced",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-ced-034",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/ced-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "ÇED Yönetmeliği'ne göre mevcut bir projede yapılan kapasite artışları değerlendirilirken etkiler nasıl ele alınır?",
+		"options": [
+			"Kümülatif olarak değerlendirilir",
+			"Yalnızca ilk kapasite dikkate alınır",
+			"Yalnızca son artış dikkate alınır",
+			"Artışlar hiçbir zaman ÇED'e tabi değildir",
+			"Her artış ayrı ve bağımsız proje sayılır"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 20 nci maddesine göre kapasite artışı toplamı Ek-1 veya Ek-2 eşiğine giren projelerde başvuru yapılır ve etkiler kümülatif olarak değerlendirilir.",
+		"legalRef": {
+			"law": "Çevresel Etki Değerlendirmesi Yönetmeliği",
+			"lawId": "39647",
+			"article": "20",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39647.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "29/7/2022 tarihli ÇED Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (26/6/2025 ve 5/3/2026 değişiklikleri dâhil) yazılan AI taslağı; eski ÇED Gereklidir/Gerekli Değildir terimleri kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"ced",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-ced-035",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/ced-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "ÇED Yönetmeliği'ne göre aşağıdaki projelerden hangisinde ÇED süreci Bakanlıkça belirlenen özel yönteme göre yürütülebilir?",
+		"options": [
+			"Kamu kurumlarının bütün binaları",
+			"Tüm Ek-1 listesindeki projeler",
+			"Organize sanayi bölgesi içindeki projeler",
+			"Yalnızca askeri projeler",
+			"Kapsam dışı olan bütün projeler"
+		],
+		"correctIndex": 2,
+		"explanation": "Yönetmeliğin 24 üncü maddesine göre organize sanayi bölgeleri, serbest bölgeler ve teknoloji geliştirme bölgelerindeki projeler gibi durumlarda Bakanlıkça özel yöntem belirlenebilir. Askeri projeler ayrıca 23 üncü maddede düzenlenmiştir.",
+		"legalRef": {
+			"law": "Çevresel Etki Değerlendirmesi Yönetmeliği",
+			"lawId": "39647",
+			"article": "24",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39647.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "29/7/2022 tarihli ÇED Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (26/6/2025 ve 5/3/2026 değişiklikleri dâhil) yazılan AI taslağı; eski ÇED Gereklidir/Gerekli Değildir terimleri kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"ced",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-ced-036",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/ced-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "ÇED Yönetmeliği'ne göre birden fazla ünitesi bulunan entegre bir proje için nasıl başvuru yapılır?",
+		"options": [
+			"Tek bir ÇED başvuru dosyası veya proje tanıtım dosyası ile",
+			"Ünite sayısı kadar ayrı ÇED raporu ile",
+			"Başvuru yapılmaz, proje kapsam dışıdır",
+			"Yalnızca belediyeye",
+			"Her ünite için ayrı ayrı ve farklı kurumlara"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 25 inci maddesine göre entegre projeler için tek bir ÇED başvuru dosyası veya proje tanıtım dosyası hazırlanır.",
+		"legalRef": {
+			"law": "Çevresel Etki Değerlendirmesi Yönetmeliği",
+			"lawId": "39647",
+			"article": "25",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39647.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "29/7/2022 tarihli ÇED Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (26/6/2025 ve 5/3/2026 değişiklikleri dâhil) yazılan AI taslağı; eski ÇED Gereklidir/Gerekli Değildir terimleri kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"ced",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-ced-037",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/ced-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "ÇED Yönetmeliği'ndeki tanıma göre 'askıda ilan' nedir?",
+		"options": [
+			"Belediye ve muhtarlıklarca yapılan sesli duyuru",
+			"Yalnızca Bakanlık internet sitesinde yapılan duyuru",
+			"Resmî Gazetede yapılan duyuru",
+			"İl müdürlüğü, kaymakamlık ve muhtarlıkların askı yerlerinde yapılan yazılı duyuru",
+			"Proje sahasına asılan tabela"
+		],
+		"correctIndex": 3,
+		"explanation": "Yönetmeliğin 4 üncü maddesine göre askıda ilan il müdürlüğü, kaymakamlık ve muhtarlık askı yerlerinde yapılan yazılı duyurudur; belediye ve muhtarlıklarca yapılan sesli duyuru ise anonstur.",
+		"legalRef": {
+			"law": "Çevresel Etki Değerlendirmesi Yönetmeliği",
+			"lawId": "39647",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39647.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "29/7/2022 tarihli ÇED Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (26/6/2025 ve 5/3/2026 değişiklikleri dâhil) yazılan AI taslağı; eski ÇED Gereklidir/Gerekli Değildir terimleri kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"ced",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-ced-038",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/ced-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "ÇED Yönetmeliği'ne göre genel formata uygun bulunmayarak iade edilen ÇED başvuru dosyası hangi süre içinde yeniden sunulmazsa süreç sonlandırılır?",
+		"options": [
+			"On takvim günü",
+			"Beş iş günü",
+			"Bir yıl",
+			"Toplam otuz takvim günü",
+			"Doksan takvim günü"
+		],
+		"correctIndex": 3,
+		"explanation": "Yönetmeliğin 8 inci maddesine göre Bakanlık dosyayı beş iş günü içinde inceler; iade edilen dosya toplam otuz takvim günü içinde sunulmazsa süreç sonlandırılır.",
+		"legalRef": {
+			"law": "Çevresel Etki Değerlendirmesi Yönetmeliği",
+			"lawId": "39647",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39647.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "29/7/2022 tarihli ÇED Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (26/6/2025 ve 5/3/2026 değişiklikleri dâhil) yazılan AI taslağı; eski ÇED Gereklidir/Gerekli Değildir terimleri kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"ced",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-ced-039",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/ced-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "ÇED Yönetmeliği'ne göre Bakanlık inceleme değerlendirme komisyonuna aşağıdakilerden hangisini de dahil edebilir?",
+		"options": [
+			"Yalnızca siyasi parti temsilcilerini",
+			"Üniversiteler, meslek odaları ve sivil toplum kuruluşları",
+			"Yalnızca belediye meclis üyelerini",
+			"Hiçbir kurum dışı kişi dahil edilemez",
+			"Yalnızca proje sahibinin avukatını"
+		],
+		"correctIndex": 1,
+		"explanation": "Yönetmeliğin 8 inci maddesine göre Bakanlık ilgili kamu kurumlarının yanında gerekli görürse üniversite, meslek odası, sendika ve sivil toplum kuruluşlarını da komisyona dahil edebilir.",
+		"legalRef": {
+			"law": "Çevresel Etki Değerlendirmesi Yönetmeliği",
+			"lawId": "39647",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39647.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "29/7/2022 tarihli ÇED Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (26/6/2025 ve 5/3/2026 değişiklikleri dâhil) yazılan AI taslağı; eski ÇED Gereklidir/Gerekli Değildir terimleri kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"ced",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-ced-040",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/ced-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "ÇED Yönetmeliği'ne göre paydaş katılım planını kim hazırlar?",
+		"options": [
+			"Yeterlik belgesi verilmiş kurum veya kuruluş",
+			"İl müdürlüğü",
+			"İnceleme değerlendirme komisyonu",
+			"Valilik",
+			"Muhtarlık"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 9 uncu maddesine göre paydaş katılım planı yeterlik belgesi verilmiş kurum veya kuruluşça hazırlanır ve ÇED başvuru dosyası ekinde sunulur.",
+		"legalRef": {
+			"law": "Çevresel Etki Değerlendirmesi Yönetmeliği",
+			"lawId": "39647",
+			"article": "9",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39647.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "29/7/2022 tarihli ÇED Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (26/6/2025 ve 5/3/2026 değişiklikleri dâhil) yazılan AI taslağı; eski ÇED Gereklidir/Gerekli Değildir terimleri kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"ced",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-ced-041",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/ced-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "ÇED Yönetmeliği'ne göre özel format bedelinin yatırıldığına dair dekontun sunulmasından sonra özel format hangi süre içinde verilir?",
+		"options": [
+			"Üç iş günü",
+			"Otuz takvim günü",
+			"Beş iş günü",
+			"On beş takvim günü",
+			"Yedi iş günü"
+		],
+		"correctIndex": 4,
+		"explanation": "Yönetmeliğin 10 uncu maddesine göre dekontun sunulmasından sonra yedi iş günü içinde özel format verilir; bedel otuz gün içinde yatırılmazsa süreç sonlanır.",
+		"legalRef": {
+			"law": "Çevresel Etki Değerlendirmesi Yönetmeliği",
+			"lawId": "39647",
+			"article": "10",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39647.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "29/7/2022 tarihli ÇED Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (26/6/2025 ve 5/3/2026 değişiklikleri dâhil) yazılan AI taslağı; eski ÇED Gereklidir/Gerekli Değildir terimleri kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"ced",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-ced-042",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/ced-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "ÇED Yönetmeliği'ne göre eksiklikleri nedeniyle iade edilen nihai ÇED raporu hangi süre içinde yeniden sunulmalıdır?",
+		"options": [
+			"Doksan takvim günü",
+			"Altmış takvim günü",
+			"Otuz takvim günü",
+			"On takvim günü",
+			"Yüz seksen takvim günü"
+		],
+		"correctIndex": 1,
+		"explanation": "Yönetmeliğin 13 üncü maddesine göre son şekli verilen rapor komisyon toplantıları bitiminden itibaren on takvim günü içinde sunulur; eksiklik nedeniyle iadede bu süre altmış takvim günüdür.",
+		"legalRef": {
+			"law": "Çevresel Etki Değerlendirmesi Yönetmeliği",
+			"lawId": "39647",
+			"article": "13",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39647.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "29/7/2022 tarihli ÇED Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (26/6/2025 ve 5/3/2026 değişiklikleri dâhil) yazılan AI taslağı; eski ÇED Gereklidir/Gerekli Değildir terimleri kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"ced",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-ced-043",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/ced-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "ÇED Yönetmeliği'ne göre inceleme değerlendirme komisyonunun toplanma nisabı hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Yazılı görüş veren üyeler de dahil olmak üzere salt çoğunlukla toplanır",
+			"Yalnızca Bakanlık temsilcileriyle toplanır",
+			"Nisap aranmaz",
+			"Üyelerin tamamı katılmadan toplanamaz",
+			"Üçte iki çoğunlukla toplanır"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 12 nci maddesine göre komisyon, yazılı görüş verenler de dahil olmak üzere salt çoğunlukla toplanır; video konferans yöntemi de kullanılabilir.",
+		"legalRef": {
+			"law": "Çevresel Etki Değerlendirmesi Yönetmeliği",
+			"lawId": "39647",
+			"article": "12",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39647.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "29/7/2022 tarihli ÇED Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (26/6/2025 ve 5/3/2026 değişiklikleri dâhil) yazılan AI taslağı; eski ÇED Gereklidir/Gerekli Değildir terimleri kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"ced",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-ced-044",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/ced-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "ÇED Yönetmeliği'ne göre komisyon toplantısında önemli eksiklik tespit edilerek durdurulan süreçte eksiklikler ilk durdurmada hangi süre içinde tamamlanmalıdır?",
+		"options": [
+			"Otuz takvim günü",
+			"Doksan takvim günü",
+			"Yüz seksen takvim günü",
+			"Bir yıl",
+			"Altmış takvim günü"
+		],
+		"correctIndex": 2,
+		"explanation": "Yönetmeliğin 12 nci maddesine göre ilk durdurmada eksiklikler yüz seksen takvim günü içinde, ikinci durdurmadan sonra ise doksan takvim günü içinde tamamlanır.",
+		"legalRef": {
+			"law": "Çevresel Etki Değerlendirmesi Yönetmeliği",
+			"lawId": "39647",
+			"article": "12",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39647.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "29/7/2022 tarihli ÇED Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (26/6/2025 ve 5/3/2026 değişiklikleri dâhil) yazılan AI taslağı; eski ÇED Gereklidir/Gerekli Değildir terimleri kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"ced",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-ced-045",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/ced-yonetmeligi",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "ÇED Yönetmeliği'ne göre karar aşamasında proje sahibi kamu kurumu ise aşağıdaki belgelerden hangisi ondan istenmez?",
+		"options": [
+			"Proje tanıtımı",
+			"ÇED raporunun son hâli",
+			"Noter onaylı imza sirküleri ve Ticaret Sicili Gazetesi",
+			"Başvuru dilekçesi",
+			"Taahhüt yazısı"
+		],
+		"correctIndex": 2,
+		"explanation": "Yönetmeliğin 14 üncü maddesine göre taahhüt yazısı, noter onaylı imza sirküleri ve Ticaret Sicili Gazetesi beş iş günü içinde sunulur; kamu kurumlarından imza sirküleri ve gazete istenmez.",
+		"legalRef": {
+			"law": "Çevresel Etki Değerlendirmesi Yönetmeliği",
+			"lawId": "39647",
+			"article": "14",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39647.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "29/7/2022 tarihli ÇED Yönetmeliği'nin mevzuat.gov.tr'deki güncel metninden (26/6/2025 ve 5/3/2026 değişiklikleri dâhil) yazılan AI taslağı; eski ÇED Gereklidir/Gerekli Değildir terimleri kullanılmadı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"ced",
+			"2872"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	}
+]

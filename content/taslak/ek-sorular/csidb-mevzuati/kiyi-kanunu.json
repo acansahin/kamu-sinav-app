@@ -1,0 +1,794 @@
+[
+	{
+		"id": "csb-3621-039",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "3621 sayılı Kanun'a göre deniz, göl ve akarsularda taşkın durumları dışında suyun karaya değdiği noktaların birleşmesinden oluşan çizgiye ne ad verilir?",
+		"options": [
+			"Kıyı çizgisi",
+			"Sahil şeridi sınırı",
+			"Kıyı kenar çizgisi",
+			"Dolgu alanı sınırı",
+			"Yapı yaklaşma sınırı"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 4 üncü maddesine göre kıyı çizgisi, taşkın durumları dışında suyun karaya değdiği noktaların birleşmesinden oluşan çizgidir. Kıyı kenar çizgisi ise su hareketlerinin oluşturduğu kumluk, çakıllık gibi alanların doğal sınırıdır.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-040",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "3621 sayılı Kanun'a göre kıyıdan veya uygulama imar planı bulunan sahil şeridinden kum ve çakıl alan kişiye hangi yaptırım uygulanır?",
+		"options": [
+			"İki bin Türk lirasından on bin Türk lirasına kadar idari para cezası",
+			"Alınan malzemenin değerinin on katı idari para cezası",
+			"Yalnızca uyarı cezası",
+			"Üç bin Türk lirasından on beş bin Türk lirasına kadar idari para cezası",
+			"Bir yıldan üç yıla kadar hapis cezası"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 15 inci maddesinin ikinci fıkrasına göre kum ve çakıl alanlara 3.000 TL'den 15.000 TL'ye kadar idari para cezası verilir. 2.000-10.000 TL aralığı ise engel oluşturanlar için öngörülmüştür.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "15",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-041",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "3621 sayılı Kanun'a göre kıyıda ruhsatsız yapı yapan kişiye Türk Ceza Kanunu veya İmar Kanunu hükümlerine göre verilecek ceza hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Ceza ertelenir",
+			"Ceza üç katına çıkarılır",
+			"Ceza bir kat artırılır",
+			"Ceza yarı oranında indirilir",
+			"Yalnızca İmar Kanunu'ndaki ceza uygulanır, artırım yapılmaz"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 15 inci maddesine göre kıyıda ve uygulama imar planı bulunan sahil şeritlerinde ruhsatsız veya ruhsat ve eklerine aykırı yapı yapanlara TCK veya İmar Kanunu'na göre verilecek ceza bir kat artırılır.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "15",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-042",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "3621 sayılı Kanun'a göre kıyıya moloz, toprak, cüruf veya çöp döken kişi hangi hükümlere göre cezalandırılır?",
+		"options": [
+			"Maddenin niteliğine ve kirletici etkisine göre Türk Ceza Kanunu, Kabahatler Kanunu veya Çevre Kanunu hükümlerine göre",
+			"Yalnızca 3194 sayılı İmar Kanunu hükümlerine göre",
+			"Yalnızca Kıyı Kanunu'ndaki sabit idari para cezasıyla",
+			"Yalnızca Türk Borçlar Kanunu'na göre tazminatla",
+			"Belediye encümeni kararıyla belirlenen ceza ile"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 15 inci maddesinin üçüncü fıkrasına göre atık ve artık dökenler, dökülen maddenin niteliğine, çevreyi kirletici ve bozucu etkisine göre TCK, Kabahatler Kanunu veya Çevre Kanunu hükümlerine göre cezalandırılır.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "15",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-043",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "kolay",
+		"stem": "3621 sayılı Kanun'a göre kıyıda engel oluşturma kabahatinin tekrarı hâlinde idari para cezası nasıl belirlenir?",
+		"options": [
+			"Ceza verilmez, yalnızca engel kaldırılır",
+			"Ceza üst sınırdan verilir",
+			"Ceza alt sınırdan verilir",
+			"Ceza iki katına çıkarılır",
+			"Ceza yerine hapis cezası verilir"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 15 inci maddesinin birinci fıkrasının son cümlesine göre kabahatin tekrarı hâlinde ceza üst sınırdan verilir.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "15",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-044",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "3621 sayılı Kanun'a göre kayalık kıyılarda yapılabilecek rekreatif amaçlı iskelelerin usul ve esasları 2634 sayılı Turizmi Teşvik Kanunu kapsamındaki alanlarda nasıl belirlenir?",
+		"options": [
+			"Valilik ve il özel idaresince müştereken",
+			"Yalnızca Kültür ve Turizm Bakanlığınca",
+			"Ulaştırma ve Altyapı Bakanlığınca",
+			"Yalnızca ilgili belediyece",
+			"Kültür ve Turizm Bakanlığı ile Çevre ve Şehircilik Bakanlığınca müştereken"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 6 ncı maddesine göre rekreatif amaçlı iskelelere ilişkin usul ve esaslar 2634 sayılı Kanun kapsamındaki alanlarda Kültür ve Turizm Bakanlığı ile Çevre ve Şehircilik Bakanlığınca müştereken, diğer alanlarda Çevre ve Şehircilik Bakanlığınca belirlenir.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-045",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "3621 sayılı Kanun'a göre doldurma ve kurutma yoluyla kazanılan arazilerde aşağıdakilerden hangisi düzenlenebilir?",
+		"options": [
+			"Konaklama amaçlı devre mülk tesisleri",
+			"Kapalı alışveriş merkezleri",
+			"Özel mülkiyete devredilecek villa parselleri",
+			"Satışa konu konut adaları",
+			"Yol, açık otopark, park ve çocuk bahçesi"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 7 nci maddesine göre bu alanlarda 6 ncı maddedeki yapılar ile yol, açık otopark, park, yeşil alan ve çocuk bahçeleri gibi teknik ve sosyal altyapı alanları düzenlenebilir. Bu araziler özel mülkiyete konu olamaz.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "7",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-046",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "3621 sayılı Kanun'un ek 1 inci maddesine göre özelleştirme kapsamına alınan kuruluşların kıyıdaki arazi ve yapıları için kıyı kenar çizgisi tespiti, imar planı ve ruhsat gibi işlemler hangi süre içinde sonuçlandırılır?",
+		"options": [
+			"Özelleştirme kapsamına alınmayı takiben beş gün içinde",
+			"Özelleştirme kapsamına alınmayı takiben bir yıl içinde",
+			"Herhangi bir süre sınırı olmaksızın",
+			"Özelleştirme kapsamına alınmayı takiben iki ay içinde",
+			"İhale tarihinden itibaren beş yıl içinde"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un ek 1 inci maddesine göre özelleştirme kapsamındaki kuruluşların kıyıdaki arazi ve yapıları için yapılması gereken tüm işlemler, kuruluşun özelleştirme kapsamına alınmasını takiben ilgili kurumlarca iki ay içinde sonuçlandırılır.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "Ek 1",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-047",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "3621 sayılı Kanun'a göre kıyıda ve sahil şeridinde planlama ve uygulama yapılabilmesi için öncelikle ne zorunludur?",
+		"options": [
+			"Çevresel etki değerlendirmesi raporu alınması",
+			"Kıyı kenar çizgisinin tespit edilmesi",
+			"Tapu kütüğüne şerh konulması",
+			"Belediye meclisi kararı alınması",
+			"Sahil şeridinin kamulaştırılması"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 5 inci maddesine göre kıyıda ve sahil şeridinde planlama ve uygulama yapılabilmesi için kıyı kenar çizgisinin tespiti zorunludur.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-048",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "3621 sayılı Kanun'a göre sahil şeridinin derinliği belirlenirken aşağıdakilerden hangisi dikkate alınır?",
+		"options": [
+			"Yalnızca arazinin tapu değeri",
+			"Yalnızca belediye sınırlarına uzaklık",
+			"Sahil şeridindeki ve gerisindeki kullanımlar ile doğal eşikler",
+			"Yalnızca deniz derinliği",
+			"Yalnızca bölgedeki nüfus yoğunluğu"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 5 inci maddesine göre sahil şeridinin derinliği, 4 üncü maddedeki 100 metreden az olmamak üzere, sahil şeridindeki ve gerisindeki kullanımlar ve doğal eşikler dikkate alınarak belirlenir.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-049",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "3621 sayılı Kıyı Kanunu'na göre faaliyetlerinin özelliği gereği kıyıdan başka yerde yapılması mümkün olmayan aşağıdaki tesislerden hangisi kıyıda imar planı kararıyla yapılabilir?",
+		"options": [
+			"Alışveriş merkezi",
+			"Tersane",
+			"Üniversite kampüsü",
+			"Otel",
+			"Yazlık konut sitesi"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 6 ncı maddesinin (b) bendine göre tersane, gemi söküm yeri ve su ürünleri üretim ve yetiştirme tesisleri gibi kıyıdan başka yerde yapılması mümkün olmayan yapılar imar planı kararıyla kıyıda yapılabilir.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-050",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "3621 sayılı Kanun'un 6 ncı maddesine 7153 sayılı Kanunla eklenen bende göre aşağıdakilerden hangisi kıyıda imar planı kararıyla yapılabilir?",
+		"options": [
+			"Katı atık depolama tesisleri",
+			"Enerji iletim hatları",
+			"Toplu konutlar",
+			"Akaryakıt istasyonları",
+			"Lojmanlar"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 6 ncı maddesinin (f) bendine göre enerji iletim hatları kıyıda imar planı kararıyla yapılabilir.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-051",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "3621 sayılı Kanun'a göre kıyıda imar planı kararıyla yapılabilecek spor tesisleri hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Hiçbir koşulda konaklama tesisi içeremez",
+			"Valinin onayı yeterlidir",
+			"Uluslararası spor otoritelerinin kararı gereğince spordan sorumlu Bakanlığın izniyle kamu idarelerince yapılabilir",
+			"Yalnızca özel spor kulüplerince yapılabilir",
+			"Gerçek kişiler tarafından serbestçe yapılabilir"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 6 ncı maddesinin (d) bendine göre uluslararası spor otoritelerinin kararı gereğince spordan sorumlu Bakanlığın izniyle genel bütçeli ve özel bütçeli idareler, belediyeler ve il özel idarelerince spor tesisleri ve zorunlu hâllerde tamamlayıcı konaklama tesisleri yapılabilir.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-052",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "3621 sayılı Kanun'a göre belediye sınırları içindeki baraj göllerinde, belediyelerin yenilenebilir enerji kaynaklarına dayalı lisanssız elektrik üretim tesisi kurabilmesi için hangi kurumun izni gerekir?",
+		"options": [
+			"Valiliğin",
+			"Devlet Su İşleri Genel Müdürlüğünün",
+			"Kültür ve Turizm Bakanlığının",
+			"Enerji Piyasası Düzenleme Kurumunun",
+			"Sanayi ve Teknoloji Bakanlığının"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 7501 sayılı Kanunla eklenen 6 ncı madde fıkrasına göre belediye sınırları içindeki baraj gölleri, suni ve tabii göllerde Devlet Su İşleri Genel Müdürlüğünün izniyle belediyeler ve bağlı kuruluşları lisanssız yenilenebilir enerji tesisi kurabilir; içme suyu rezervuarları ve sulak alanlar hariçtir.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-053",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "3621 sayılı Kanun'a göre 2634 sayılı Turizmi Teşvik Kanunu kapsamındaki bir alanda doldurma yoluyla kazanılacak arazi için hazırlanan uygulama imar planı nasıl tasdik edilir?",
+		"options": [
+			"Belediye meclisi kararıyla",
+			"4737 sayılı Kanun'un 4/A maddesine göre",
+			"Valilik onayıyla",
+			"İl genel meclisi kararıyla",
+			"2634 sayılı Kanun'un 7 nci maddesine göre"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 7 nci maddesine göre dolgu planları kural olarak Bakanlıkça; 2634 sayılı Kanun kapsamındaki alanlarda o Kanun'un 7 nci maddesine, 4737 sayılı Kanun kapsamındakilerde ise 4/A, 4/C ve 4/Ç maddelerine göre tasdik edilir.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "7",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-054",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "3621 sayılı Kanun'un ek 2 nci maddesine göre ekli krokide sınırları gösterilen alanın Kanuna tabi kısımlarında imar planı kararıyla ne yapılabilir?",
+		"options": [
+			"Sanayi alanı",
+			"Konut alanı",
+			"Turizm konaklama alanı",
+			"Resmi kurum alanı",
+			"Ticaret alanı"
+		],
+		"correctIndex": 3,
+		"explanation": "Ek 2 nci maddeye göre ekli (5) numaralı krokide gösterilen alanın Kanuna tabi kısımlarında imar planı kararıyla resmi kurum alanı yapılabilir ve bu alan plandaki amacı dışında kullanılamaz.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "Ek 2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-055",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "3621 sayılı Kanun'un ek 3 üncü maddesi kapsamında mevcut hâliyle korunan köy yerleşme alanlarındaki sahil şeridi yapılarında aşağıdakilerden hangisi yapılabilir?",
+		"options": [
+			"Aynı parselde yeni yapı",
+			"Kat ilavesi",
+			"Yapının yıkılıp daha büyük olarak yeniden yapılması",
+			"Kat mülkiyeti tesisi",
+			"Mevcut kontur ve gabari aşılmadan can ve mal güvenliği için güçlendirme"
+		],
+		"correctIndex": 4,
+		"explanation": "Ek 3 üncü maddeye göre bu yapılarda kat mülkiyeti tesis edilmez, müktesep hak doğmaz; mevcut kontur ve gabari aşılmadan cephe değişikliği, onarım ve güçlendirme yapılabilir, yeni yapı yapılamaz.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "Ek 3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-056",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "3621 sayılı Kanun'un ek 4 üncü maddesine göre ekli krokide gösterilen alanda imar planı kararıyla hangi konulu Tarıma Dayalı İhtisas Organize Sanayi Bölgesi kurulabilir?",
+		"options": [
+			"Su ürünleri yetiştiriciliği",
+			"Hayvancılık",
+			"Zeytincilik",
+			"Tekstil",
+			"Sera"
+		],
+		"correctIndex": 0,
+		"explanation": "Ek 4 üncü maddeye göre ekli (6) numaralı krokide gösterilen alanda su ürünleri yetiştiriciliği konulu Tarıma Dayalı İhtisas Organize Sanayi Bölgesi kurulabilir; ek 5 inci madde ise sera konulu bölge içindir.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "Ek 4",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-057",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "3621 sayılı Kanun'un ek 5 inci maddesine göre ekli krokide gösterilen alanda yer seçim kararına uygun olarak hangi konulu Tarıma Dayalı İhtisas Organize Sanayi Bölgesi kurulabilir?",
+		"options": [
+			"Sera",
+			"Maden işleme",
+			"Gemi inşa",
+			"Kâğıt üretimi",
+			"Su ürünleri yetiştiriciliği"
+		],
+		"correctIndex": 0,
+		"explanation": "Ek 5 inci maddeye göre ekli (7) numaralı krokide gösterilen alanda imar planı kararıyla sera konulu Tarıma Dayalı İhtisas Organize Sanayi Bölgesi kurulabilir.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "Ek 5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-058",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "3621 sayılı Kanun'a 7566 sayılı Kanunla eklenen ek 7 nci maddeye göre hangi alanda 3218 sayılı Serbest Bölgeler Kanunu uyarınca yapı ve tesis inşa edilebilir?",
+		"options": [
+			"Orta Karadeniz Serbest Bölgesi",
+			"Ege Serbest Bölgesi",
+			"Mersin Serbest Bölgesi",
+			"Trabzon Serbest Bölgesi",
+			"Antalya Serbest Bölgesi"
+		],
+		"correctIndex": 0,
+		"explanation": "Ek 7 nci maddeye göre ekli (9) numaralı krokide gösterilen Orta Karadeniz Serbest Bölgesi alanında 3218 sayılı Kanun uyarınca sınai, ticari ve hizmetle ilgili faaliyetler için yapı ve tesis inşa edilebilir.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "Ek 7",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-059",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "orta",
+		"stem": "3621 sayılı Kanun'a göre Sahil Güvenlik Komutanlığının aşağıdaki yapılarından hangisi kıyıda imar planı kararıyla yapılabilir?",
+		"options": [
+			"Sosyal tesis ve misafirhaneler",
+			"Personel lojmanları",
+			"Kıyıdan başka yerde yapılması mümkün olmayan gemi/bot karakolları ve destek birimi binaları",
+			"Komutanlık genel müdürlük binası",
+			"Eğitim merkezi yurtları"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 6 ncı maddesinin (a) bendine göre faaliyetinin özelliği gereği kıyıdan başka yerde yapılması mümkün olmayan Sahil Güvenlik Komutanlığına bağlı gemi/bot karakolları ve destek birimi binaları kıyıda imar planı kararıyla yapılabilir.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "csb-3621-060",
+		"subjectId": "csidb-mevzuati",
+		"topicId": "csidb-mevzuati/kiyi-kanunu",
+		"scope": "alan",
+		"difficulty": "zor",
+		"stem": "3621 sayılı Kanun'a göre özelleştirme kapsamındaki alanlarda kıyı ve dolgu alanlarında yapılacak yat ve kruvaziyer limanlarının yönetim, destek ve konaklama birimlerine ilişkin kullanım kararları nasıl belirlenir?",
+		"options": [
+			"Liman başkanlığı talimatıyla",
+			"Valilik oluruyla",
+			"Özelleştirme İdaresi Başkanlığının kararıyla",
+			"İmar planı ile",
+			"Yapı ruhsatı aşamasında belediye encümenince"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 6 ncı maddesinin 5398 sayılı Kanunla eklenen fıkrasına göre bu limanların ihtiyacı olan yönetim, destek, bakım-onarım, altyapı ve konaklama birimlerine ilişkin kullanım kararları ve yapılanma şartları imar planı ile belirlenir.",
+		"legalRef": {
+			"law": "3621 sayılı Kıyı Kanunu",
+			"lawId": "3621",
+			"article": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3621.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3621 sayılı Kanunun mevzuat.gov.tr'deki güncel metninden (7501 ve 7566 değişiklikleri dâhil) yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"3621",
+			"kiyi-kanunu"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	}
+]

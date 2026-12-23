@@ -1,0 +1,650 @@
+[
+	{
+		"id": "om-malb-040",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/mal-bildirimi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "3628 sayılı Kanun'a göre aşağıdakilerden hangisi mal bildiriminde bulunmakla yükümlüdür?",
+		"options": [
+			"Noterler",
+			"Köy ihtiyar heyeti üyeleri",
+			"Özel sektör işçileri",
+			"Muhtarlar",
+			"Emekli memurlar"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 2 nci maddesine göre noterler mal bildiriminde bulunmakla yükümlüdür; muhtar ve ihtiyar heyeti üyeleri ise kapsam dışındadır.",
+		"legalRef": {
+			"law": "3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu",
+			"lawId": "3628",
+			"article": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3628.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3628 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"mal-bildirimi",
+			"3628"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-malb-041",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/mal-bildirimi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "3628 sayılı Kanun'a göre gazete sahibi şirketlerde aşağıdakilerden hangisi mal bildiriminde bulunmakla yükümlü DEĞİLDİR?",
+		"options": [
+			"Başyazar",
+			"Gazetenin dağıtımını yapan kurye",
+			"Fıkra yazarı",
+			"Yönetim kurulu üyesi",
+			"Sorumlu müdür"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 2 nci maddesine göre gazete sahibi gerçek kişiler, gazete sahibi şirketlerin yönetim ve denetim kurulu üyeleri, sorumlu müdür, başyazar ve fıkra yazarları mal bildiriminde bulunur.",
+		"legalRef": {
+			"law": "3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu",
+			"lawId": "3628",
+			"article": "2",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3628.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3628 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"mal-bildirimi",
+			"3628"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-malb-042",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/mal-bildirimi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "3628 sayılı Kanun'a göre yabancı bir devletten alınan ve değeri belirlenen sınırı aşan hediye hangi süre içinde kuruma teslim edilir?",
+		"options": [
+			"On gün içinde",
+			"Üç ay içinde",
+			"Görev sona erdiğinde",
+			"Bir yıl içinde",
+			"Bir ay içinde"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 3 üncü maddesine göre değeri on aylık net asgari ücret toplamını aşan hediyeler alındığı tarihten itibaren bir ay içinde kişinin kendi kurumuna teslim edilir.",
+		"legalRef": {
+			"law": "3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu",
+			"lawId": "3628",
+			"article": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3628.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3628 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"mal-bildirimi",
+			"3628"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-malb-043",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/mal-bildirimi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "3628 sayılı Kanun'a göre kendisine aylık ödeme yapılmayan bir yükümlünün beyan edeceği para ve taşınır mallar için hangi sınır esas alınır?",
+		"options": [
+			"Kendi gelirinin iki katı",
+			"Sınır uygulanmaz, hepsi beyan edilir",
+			"Birinci derece memur aylık net ödemesinin beş katı",
+			"Birinci derece memur aylığının yarısı",
+			"Asgari ücretin on katı"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 5 inci maddesine göre aylık ödeme yapılanlarda aylık net ödemenin beş katı, aylık ödeme yapılmayanlarda ise birinci derece memur aylık net ödemesinin beş katı esas alınır.",
+		"legalRef": {
+			"law": "3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu",
+			"lawId": "3628",
+			"article": "5",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3628.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3628 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"mal-bildirimi",
+			"3628"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-malb-044",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/mal-bildirimi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "3628 sayılı Kanun'a göre Türkiye Büyük Millet Meclisi üyeleri mal bildirimlerini hangi mercie verir?",
+		"options": [
+			"TBMM Başkanlığına",
+			"İçişleri Bakanlığına",
+			"Seçim kurulu başkanlığına",
+			"Cumhurbaşkanlığına",
+			"Yargıtay Cumhuriyet Başsavcılığına"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 8 inci maddesine göre TBMM üyeleri mal bildirimlerini TBMM Başkanlığına verir.",
+		"legalRef": {
+			"law": "3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu",
+			"lawId": "3628",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3628.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3628 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"mal-bildirimi",
+			"3628"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-malb-045",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/mal-bildirimi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "3628 sayılı Kanun'a göre yüksek mahkemelerin daire başkanları ve üyeleri mal bildirimlerini hangi mercie verir?",
+		"options": [
+			"Hâkimler ve Savcılar Kuruluna",
+			"TBMM Başkanlığına",
+			"Cumhurbaşkanlığına",
+			"Adalet Bakanlığına",
+			"Mensup oldukları mahkemenin başkanlığına"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 8 inci maddesine göre yüksek mahkemelerin daire başkanları ve üyeleri mal bildirimlerini mahkeme başkanlığına verir.",
+		"legalRef": {
+			"law": "3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu",
+			"lawId": "3628",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3628.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3628 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"mal-bildirimi",
+			"3628"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-malb-046",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/mal-bildirimi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "3628 sayılı Kanun'a göre yeminli mali müşavirler mal bildirimlerini hangi mercie verir?",
+		"options": [
+			"Ticaret Bakanlığına",
+			"Adalet Bakanlığına",
+			"Vergi dairesine",
+			"Hazine ve Maliye Bakanlığına",
+			"Bağlı oldukları meslek odasına"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 8 inci maddesine göre yeminli mali müşavirler mal bildirimlerini Maliye (Hazine ve Maliye) Bakanlığına verir.",
+		"legalRef": {
+			"law": "3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu",
+			"lawId": "3628",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3628.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3628 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"mal-bildirimi",
+			"3628"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-malb-047",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/mal-bildirimi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "3628 sayılı Kanun'a göre Türkiye Kızılay Derneğinin şube başkanları mal bildirimlerini hangi mercie verir?",
+		"options": [
+			"İçişleri Bakanlığına",
+			"Belediye başkanlığına",
+			"Bulundukları yerin valiliğine",
+			"Kızılay genel başkanlığına",
+			"Sağlık Bakanlığına"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 8 inci maddesine göre Türk Hava Kurumu, Kızılay ve kamu yararına dernek genel yönetim kurulu üyeleri İçişleri Bakanlığına, şube başkanları ise valiliğe mal bildiriminde bulunur.",
+		"legalRef": {
+			"law": "3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu",
+			"lawId": "3628",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3628.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3628 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"mal-bildirimi",
+			"3628"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-malb-048",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/mal-bildirimi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "3628 sayılı Kanun'a göre il genel meclisi üyeleri mal bildirimlerini hangi mercie verir?",
+		"options": [
+			"İçişleri Bakanlığına",
+			"Valiliğe",
+			"İl genel meclisi başkanlığına",
+			"Belediye başkanlığına",
+			"Yargıtay Cumhuriyet Başsavcılığına"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 8 inci maddesine göre il genel meclisi üyeleri mal bildirimlerini valiliğe verir.",
+		"legalRef": {
+			"law": "3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu",
+			"lawId": "3628",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3628.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3628 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"mal-bildirimi",
+			"3628"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-malb-049",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/mal-bildirimi",
+		"scope": "ortak",
+		"difficulty": "kolay",
+		"stem": "3628 sayılı Kanun'a göre kamu personeli mal bildirimini kural olarak hangi mercie verir?",
+		"options": [
+			"Doğrudan Cumhurbaşkanlığına",
+			"Noterliğe",
+			"Sicil veya özlük dosyasının bulunduğu makama",
+			"Sayıştaya",
+			"Vergi dairesine"
+		],
+		"correctIndex": 2,
+		"explanation": "Kanun'un 8 inci maddesine göre kamu personeli mal bildirimini sicil veya özlük dosyasının bulunduğu makama verir.",
+		"legalRef": {
+			"law": "3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu",
+			"lawId": "3628",
+			"article": "8",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3628.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3628 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"mal-bildirimi",
+			"3628"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-malb-050",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/mal-bildirimi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "3628 sayılı Kanun'a göre mal bildirimlerinin gizliliğini ihlal eden fiil basın yoluyla işlenirse ceza nasıl belirlenir?",
+		"options": [
+			"Aynen uygulanır",
+			"Para cezasına çevrilir",
+			"İki katına çıkarılır",
+			"Yarı oranında artırılır",
+			"Yarı oranında indirilir"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 11 inci maddesine göre gizlilik ihlaline üç aydan bir yıla kadar hapis cezası verilir; fiil basın yoluyla işlenirse ceza yarı oranında artırılır.",
+		"legalRef": {
+			"law": "3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu",
+			"lawId": "3628",
+			"article": "11",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3628.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3628 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"mal-bildirimi",
+			"3628"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-malb-051",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/mal-bildirimi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "3628 sayılı Kanun'a göre haksız edinilen malı bilerek kaçıran veya gizleyen kişiye hangi ceza verilir?",
+		"options": [
+			"Cezanın yarısı",
+			"Yalnızca uyarı",
+			"Yalnızca idari para cezası",
+			"Hiçbir ceza verilmez",
+			"Haksız mal edinen hakkındaki ceza"
+		],
+		"correctIndex": 4,
+		"explanation": "Kanun'un 13 üncü maddesine göre haksız edinilen malı kaçıran veya gizleyenlere de haksız mal edinme suçu için öngörülen ceza verilir.",
+		"legalRef": {
+			"law": "3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu",
+			"lawId": "3628",
+			"article": "13",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3628.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3628 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"mal-bildirimi",
+			"3628"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-malb-052",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/mal-bildirimi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "3628 sayılı Kanun'a göre ilgili kurumlar Kanun kapsamındaki suçlardan açılan davaya nasıl katılabilir?",
+		"options": [
+			"Yalnızca bilirkişi olarak",
+			"Hiçbir şekilde katılamaz",
+			"Yalnızca tanık olarak",
+			"Yazılı başvuruyla müdahil olarak",
+			"Yalnızca Cumhurbaşkanlığı onayıyla"
+		],
+		"correctIndex": 3,
+		"explanation": "Kanun'un 18 inci maddesine göre ilgili kurumlar yazılı başvuru ile davaya müdahil olabilir.",
+		"legalRef": {
+			"law": "3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu",
+			"lawId": "3628",
+			"article": "18",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3628.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3628 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"mal-bildirimi",
+			"3628"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-malb-053",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/mal-bildirimi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "3628 sayılı Kanun'a göre haksız mal edinme soruşturmasında Cumhuriyet savcısı ilgililerden mal bildirimini kaç gün içinde vermelerini ister?",
+		"options": [
+			"Yedi gün",
+			"Altmış gün",
+			"Otuz gün",
+			"On beş gün",
+			"Üç gün"
+		],
+		"correctIndex": 0,
+		"explanation": "Kanun'un 19 uncu maddesine göre Cumhuriyet savcısı ilgililerden yedi gün içinde mal bildiriminde bulunmalarını ister.",
+		"legalRef": {
+			"law": "3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu",
+			"lawId": "3628",
+			"article": "19",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3628.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3628 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"mal-bildirimi",
+			"3628"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-malb-054",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/mal-bildirimi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "3628 sayılı Kanun'a göre kuruma teslim edilecek hediyelerin bedelinin tespitine ilişkin usul nasıl belirlenir?",
+		"options": [
+			"Kanunda tek tek sayılmıştır",
+			"Yönetmelikle",
+			"Noterlik işlemiyle",
+			"Belirlenmez, bütün hediyeler teslim edilir",
+			"Kurum amirinin takdiriyle"
+		],
+		"correctIndex": 1,
+		"explanation": "Kanun'un 3 üncü maddesine göre hediyelerin bedelinin tespitine ilişkin hususlar yönetmelikle belirlenir.",
+		"legalRef": {
+			"law": "3628 sayılı Mal Bildiriminde Bulunulması, Rüşvet ve Yolsuzluklarla Mücadele Kanunu",
+			"lawId": "3628",
+			"article": "3",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.3628.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "3628 sayılı Kanun'un mevzuat.gov.tr'deki güncel metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"mal-bildirimi",
+			"3628"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-malb-055",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/mal-bildirimi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Mal Bildiriminde Bulunulması Hakkında Yönetmelik'e göre mal bildirimleri nerede saklanır?",
+		"options": [
+			"Kurumun internet sitesinde",
+			"Vergi dairesinde",
+			"Varsa sicil dosyasında, yoksa özel dosyasında",
+			"Valilik arşivinde açık olarak",
+			"Noterde"
+		],
+		"correctIndex": 2,
+		"explanation": "Yönetmeliğin 15 inci maddesine göre mal bildirimleri varsa sicil dosyasında, yoksa özel dosyasında saklanır ve soruşturma-kovuşturmaya yetkili merciler dışındakilere açıklanmaz.",
+		"legalRef": {
+			"law": "Mal Bildiriminde Bulunulması Hakkında Yönetmelik",
+			"lawId": "90/748",
+			"article": "15",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/3.5.90748.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "90/748 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Yönetmeliğin mevzuat.gov.tr'deki metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"mal-bildirimi",
+			"3628"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-malb-056",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/mal-bildirimi",
+		"scope": "ortak",
+		"difficulty": "zor",
+		"stem": "Mal Bildiriminde Bulunulması Hakkında Yönetmelik'e göre ilgili kurumların mal bildirimiyle ilgili bilgi verme zorunluluğu hakkında aşağıdakilerden hangisi doğrudur?",
+		"options": [
+			"Özel kanunlarda aksine hüküm bulunsa dahi bilgi vermek zorundadırlar",
+			"Bilgi verme zorunluluğu yoktur",
+			"Yalnızca bankalar bilgi verir",
+			"Yalnızca özel kanunları izin veriyorsa bilgi verirler",
+			"Yalnızca mahkeme kararıyla bilgi verilir"
+		],
+		"correctIndex": 0,
+		"explanation": "Yönetmeliğin 16 ncı maddesine göre özel kanunlarda aksine hüküm bulunsa dahi ilgililer istenen bilgileri vermek zorundadır.",
+		"legalRef": {
+			"law": "Mal Bildiriminde Bulunulması Hakkında Yönetmelik",
+			"lawId": "90/748",
+			"article": "16",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/3.5.90748.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "90/748 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Yönetmeliğin mevzuat.gov.tr'deki metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"mal-bildirimi",
+			"3628"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	},
+	{
+		"id": "om-malb-057",
+		"subjectId": "ortak-mevzuat",
+		"topicId": "ortak-mevzuat/mal-bildirimi",
+		"scope": "ortak",
+		"difficulty": "orta",
+		"stem": "Mal Bildiriminde Bulunulması Hakkında Yönetmelik'e göre görevinden ayrılan kişi mal bildirimini hangi mercie verir?",
+		"options": [
+			"Vergi dairesine",
+			"Görevde iken vermesi gereken mercie",
+			"Yeni çalıştığı işverene",
+			"İkamet ettiği yerin valiliğine",
+			"Herhangi bir noterliğe"
+		],
+		"correctIndex": 1,
+		"explanation": "Yönetmeliğin 6 ncı maddesine göre görevden ayrılanlar mal bildirimlerini görevde iken vermeleri gereken mercie verir.",
+		"legalRef": {
+			"law": "Mal Bildiriminde Bulunulması Hakkında Yönetmelik",
+			"lawId": "90/748",
+			"article": "6",
+			"url": "https://www.mevzuat.gov.tr/MevzuatMetin/3.5.90748.pdf"
+		},
+		"source": {
+			"kind": "ai-draft",
+			"origin": "90/748 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Yönetmeliğin mevzuat.gov.tr'deki metninden yazılan AI taslağı, insan onayı bekliyor",
+			"year": 2026,
+			"license": "own-work"
+		},
+		"status": "review",
+		"tags": [
+			"mal-bildirimi",
+			"3628"
+		],
+		"version": 1,
+		"updatedAt": "2026-12-22"
+	}
+]
