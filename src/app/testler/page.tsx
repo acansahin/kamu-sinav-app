@@ -1,14 +1,18 @@
 import { ListChecks } from "lucide-react";
 import type { Metadata } from "next";
-import { Card, CardLink } from "@/components/ui/card";
+import { Card } from "@/components/ui/card";
+import { TopicTestList } from "@/features/exam-target/topic-test-list";
+import { getPackageRefs } from "@/lib/content/package-refs";
 import { contentRepository } from "@/lib/repositories/content.repository";
-import { routes } from "@/lib/routes";
 import { TEST_SIZE, planSizes } from "@/lib/selector/test-sets";
 
 export const metadata: Metadata = { title: "Testler" };
 
 export default async function TestsPage() {
-	const subjects = await contentRepository.getSubjects();
+	const [subjects, packages] = await Promise.all([
+		contentRepository.getSubjects(),
+		getPackageRefs(),
+	]);
 	const withQuestions = subjects.filter((s) => s.questionCount > 0);
 
 	return (
@@ -29,28 +33,22 @@ export default async function TestsPage() {
 					</p>
 				</Card>
 			) : (
-				<div className="space-y-8">
-					{withQuestions.map((subject) => (
-						<section key={subject.id}>
-							<h2 className="mb-3 text-xl font-bold">{subject.name}</h2>
-							<ul className="space-y-3">
-								{subject.topics
-									.filter((topic) => topic.questionCount > 0)
-									.map((topic) => (
-										<li key={topic.id}>
-											<CardLink href={routes.topicTest(subject.id, topic.slug)}>
-												<h3 className="font-semibold">{topic.name}</h3>
-												<p className="mt-1 text-sm text-fg-muted">
-													{planSizes(topic.questionCount).length} test ·{" "}
-													{topic.questionCount} soru
-												</p>
-											</CardLink>
-										</li>
-									))}
-							</ul>
-						</section>
-					))}
-				</div>
+				<TopicTestList
+					packages={packages}
+					subjects={withQuestions.map((subject) => ({
+						id: subject.id,
+						name: subject.name,
+						topics: subject.topics
+							.filter((topic) => topic.questionCount > 0)
+							.map((topic) => ({
+								id: topic.id,
+								slug: topic.slug,
+								name: topic.name,
+								testCount: planSizes(topic.questionCount).length,
+								questionCount: topic.questionCount,
+							})),
+					}))}
+				/>
 			)}
 		</div>
 	);

@@ -1,16 +1,17 @@
 import type { Metadata } from "next";
-import { CardLink } from "@/components/ui/card";
+import { SubjectCards } from "@/features/exam-target/subject-cards";
 import { BookmarkedTopics } from "@/features/study/bookmarked-topics";
+import { getPackageRefs } from "@/lib/content/package-refs";
 import { getAllTopicRefs } from "@/lib/content/topic-refs";
 import { contentRepository } from "@/lib/repositories/content.repository";
-import { routes } from "@/lib/routes";
 
 export const metadata: Metadata = { title: "Konu Özetleri" };
 
 export default async function SubjectsPage() {
-	const [subjects, topics] = await Promise.all([
+	const [subjects, topics, packages] = await Promise.all([
 		contentRepository.getSubjects(),
 		getAllTopicRefs(),
+		getPackageRefs(),
 	]);
 
 	return (
@@ -25,25 +26,21 @@ export default async function SubjectsPage() {
 			{/* Yer imi yoksa hiç render edilmez */}
 			<BookmarkedTopics topics={topics} />
 
-			<ul className="grid gap-3 sm:grid-cols-2">
-				{subjects.map((subject) => {
-					const ready = subject.topics.filter((t) => t.hasSummary).length;
-					return (
-						<li key={subject.id}>
-							<CardLink href={routes.subject(subject.id)} className="h-full">
-								<h2 className="text-lg font-bold">{subject.name}</h2>
-								<p className="mt-1 text-sm text-fg-muted">
-									{subject.description}
-								</p>
-								<p className="mt-3 text-sm font-medium text-fg-subtle">
-									{subject.topics.length} konu · {ready} özet hazır ·{" "}
-									{subject.questionCount} soru
-								</p>
-							</CardLink>
-						</li>
-					);
-				})}
-			</ul>
+			<SubjectCards
+				packages={packages}
+				subjects={subjects.map((subject) => ({
+					id: subject.id,
+					name: subject.name,
+					description: subject.description,
+					topicCount: subject.topics.length,
+					readySummaries: subject.topics.filter((t) => t.hasSummary).length,
+					questionCount: subject.questionCount,
+					topics: subject.topics.map(({ slug, questionCount }) => ({
+						slug,
+						questionCount,
+					})),
+				}))}
+			/>
 		</div>
 	);
 }

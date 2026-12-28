@@ -150,28 +150,102 @@ export const summaryFrontmatterSchema = z.object({
 	references: z.array(referenceSchema).default([]),
 });
 
+/** Sınav dağılımının tek satırı: hangi dersten kaç soru. */
+export const distributionSliceSchema = z.object({
+	subjectId: z.string().min(1),
+	count: z.number().int().min(1),
+	/**
+	 * Verilirse yalnızca bu konulardan soru çekilir. Bazı ilanlar bir dersin
+	 * tamamını değil belli kısımlarını soruyor ("Anayasa, ilk üç kısım").
+	 */
+	topicIds: z.array(z.string().min(1)).min(1).optional(),
+	/** Dilimin ekrandaki adı; yoksa dersin adı yazılır. */
+	label: z.string().min(3).optional(),
+});
+
 export const mockExamTemplateSchema = z.object({
 	id: z.string().min(1),
 	name: z.string().min(2),
 	examKind: examKindSchema,
-	questionCount: z.union([
-		z.literal(20),
-		z.literal(50),
-		z.literal(80),
-		z.literal(100),
-	]),
+	/** Kurumlar 50, 60, 80, 100 gibi farklı sayılar kullanıyor; sabit küme değildir. */
+	questionCount: z.number().int().min(1),
 	durationSeconds: z.number().int().min(60),
 	passingScore: z.number().min(0).max(100).default(60),
 	/** Yanlış doğruyu götürmez — mevzuat gereği sabit */
 	negativeMarking: z.literal(false).default(false),
+	distribution: z.array(distributionSliceSchema).min(1),
+});
+
+// --- Unvan paketleri ---------------------------------------------------------
+
+/** Rota parçası ve dosya adı olarak kullanılır: küçük harf, rakam, tire. */
+const slugSchema = z
+	.string()
+	.regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, "küçük harf, rakam ve tire bekleniyor");
+
+/**
+ * Bir kurum sınavındaki tek unvan — satılan birim budur.
+ *
+ * Paket soru taşımaz; ortak havuzdaki derslere başvurur. Bütünlük kuralları
+ * (havuz yeterliliği, resmî dağılım, kimlik çakışması) şemada değil
+ * `lib/content/exam-packages.ts` içindedir, çünkü havuzu görmeleri gerekir.
+ */
+export const titlePackageSchema = z.object({
+	id: slugSchema,
+	/** "Memur", "Şube Müdürü (İdari)" */
+	name: z.string().min(2),
+	/**
+	 * Google Play ürün kimliği. ⚠️ Console'da açıldıktan sonra DEĞİŞTİRİLEMEZ ve
+	 * silinse bile yeniden kullanılamaz.
+	 */
+	productId: z
+		.string()
+		.regex(
+			/^paket_[a-z0-9]+(_[a-z0-9]+)*$/,
+			"paket_<kurum>_<unvan>_<yıl> biçimi bekleniyor",
+		),
+	/** `preparing` paket listede görünür ama satın alınamaz. */
+	status: z.enum(["preparing", "published"]),
+	examKind: examKindSchema,
+	questionCount: z.number().int().min(1),
+	durationSeconds: z.number().int().min(60),
+	passingScore: z.number().min(0).max(100).default(60),
 	distribution: z
 		.array(
-			z.object({
-				subjectId: z.string().min(1),
-				count: z.number().int().min(1),
+			distributionSliceSchema.extend({
+				/**
+				 * Konunun ilandaki adı. Dersi henüz yazılmamış satır da paket
+				 * sayfasında adıyla görünebilsin diye derse bırakılmaz.
+				 */
+				label: z.string().min(3),
 			}),
 		)
 		.min(1),
+});
+
+/** Bir kurumun tek bir yazılı sınavı ve o sınavdaki unvanlar. */
+export const institutionExamSchema = z.object({
+	id: slugSchema,
+	institution: z.object({
+		id: slugSchema,
+		name: z.string().min(3),
+		shortName: z.string().min(2),
+	}),
+	writtenExamDate: z
+		.string()
+		.regex(/^\d{4}-\d{2}-\d{2}$/, "tarih bekleniyor (YYYY-AA-GG)"),
+	source: z.object({
+		/** Resmî sınav duyurusu. */
+		url: z.string().url(),
+		/**
+		 * Konu dağılımının dayanağı. `secondary` (resmî ilan dışı bir derleme)
+		 * dağılımla paket yayımlanamaz: yanlış dağılım, adayı yanlış konuya
+		 * çalıştırır.
+		 */
+		distributionStatus: z.enum(["official", "secondary"]),
+		verifiedAt: isoDate,
+	}),
+	titles: z.array(titlePackageSchema).min(1),
 });
 
 // --- Derlenmiş (runtime) biçimler -------------------------------------------
@@ -202,6 +276,7 @@ export const contentManifestSchema = z.object({
 	generatedAt: z.string(),
 	subjects: z.array(compiledSubjectSchema),
 	examTemplates: z.array(mockExamTemplateSchema),
+	institutionExams: z.array(institutionExamSchema),
 	totals: z.object({
 		subjects: z.number().int(),
 		topics: z.number().int(),
@@ -223,7 +298,10 @@ export type Question = z.infer<typeof questionSchema>;
 export type Topic = z.infer<typeof topicSchema>;
 export type Subject = z.infer<typeof subjectSchema>;
 export type SummaryFrontmatter = z.infer<typeof summaryFrontmatterSchema>;
+export type DistributionSlice = z.infer<typeof distributionSliceSchema>;
 export type MockExamTemplate = z.infer<typeof mockExamTemplateSchema>;
+export type TitlePackage = z.infer<typeof titlePackageSchema>;
+export type InstitutionExam = z.infer<typeof institutionExamSchema>;
 export type CompiledTopic = z.infer<typeof compiledTopicSchema>;
 export type CompiledSubject = z.infer<typeof compiledSubjectSchema>;
 export type SummaryDoc = z.infer<typeof summaryDocSchema>;

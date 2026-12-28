@@ -1,0 +1,99 @@
+{
+	"id": "csidb-2027",
+	"institution": {
+		"id": "csidb",
+		"name": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı",
+		"shortName": "ÇŞİDB"
+	},
+	"writtenExamDate": "2027-02-27",
+	"source": {
+		"url": "https://personel.csb.gov.tr/gorevde-yukselme-sinav-ilani-duyuru-477990",
+		"distributionStatus": "secondary",
+		"verifiedAt": "2026-12-10"
+	},
+	"titles": [
+		{
+			"id": "memur",
+			"name": "Memur",
+			"productId": "paket_csidb_memur_2027",
+			"status": "preparing",
+			"examKind": "gorevde-yukselme",
+			"questionCount": 50,
+			"durationSeconds": 4500,
+			"passingScore": 60,
+			"distribution": [
+				{
+					"subjectId": "csidb-mevzuati",
+					"topicIds": [
+						"csidb-mevzuati/bakanlik-teskilati-ve-gorevleri"
+					],
+					"label": "1 sayılı Cumhurbaşkanlığı Kararnamesi (Bakanlığın teşkilat ve görevleri)",
+					"count": 8
+				},
+				{
+					"subjectId": "657-dmk",
+					"label": "657 sayılı Devlet Memurları Kanunu",
+					"count": 8
+				},
+				{
+					"subjectId": "ortak-mevzuat",
+					"topicIds": [
+						"ortak-mevzuat/hastalik-raporlari-ve-refakat-izni"
+					],
+					"label": "Hastalık Raporları ile Hastalık ve Refakat İzni Yönetmeliği",
+					"count": 5
+				},
+				{
+					"subjectId": "ortak-mevzuat",
+					"topicIds": [
+						"ortak-mevzuat/harcirah"
+					],
+					"label": "6245 sayılı Harcırah Kanunu",
+					"count": 5
+				},
+				{
+					"subjectId": "ataturk-ilkeleri",
+					"label": "Atatürk İlkeleri ve İnkılap Tarihi",
+					"count": 4
+				},
+				{
+					"subjectId": "ortak-mevzuat",
+					"topicIds": [
+						"ortak-mevzuat/kisisel-verilerin-korunmasi"
+					],
+					"label": "6698 sayılı Kişisel Verilerin Korunması Kanunu",
+					"count": 4
+				},
+				{
+					"subjectId": "resmi-yazisma",
+					"label": "Resmî Yazışmalarda Uygulanacak Usul ve Esaslar Hakkında Yönetmelik",
+					"count": 4
+				},
+				{
+					"subjectId": "ortak-mevzuat",
+					"topicIds": [
+						"ortak-mevzuat/bilgi-edinme-yonetmeligi"
+					],
+					"label": "4982 sayılı Bilgi Edinme Hakkı Kanunu",
+					"count": 4
+				},
+				{
+					"subjectId": "ortak-mevzuat",
+					"topicIds": [
+						"ortak-mevzuat/is-sagligi-ve-guvenligi"
+					],
+					"label": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu",
+					"count": 4
+				},
+				{
+					"subjectId": "ortak-mevzuat",
+					"topicIds": [
+						"ortak-mevzuat/mal-bildirimi"
+					],
+					"label": "3628 sayılı Kanun ve Mal Bildirimi Yönetmeliği",
+					"count": 4
+				}
+			]
+		}
+	]
+}

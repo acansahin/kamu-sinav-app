@@ -17,6 +17,9 @@ export const routes = {
 		`/testler/${subjectId}/${topicSlug}` as Route,
 	topicTestSet: (subjectId: string, topicSlug: string, testSlug: string) =>
 		`/testler/${subjectId}/${topicSlug}/${testSlug}` as Route,
+	institutionExam: (examId: string) => `/sinavlar/${examId}` as Route,
+	titlePackage: (examId: string, titleId: string) =>
+		`/sinavlar/${examId}/${titleId}` as Route,
 } as const;
 
 /**
@@ -48,6 +51,13 @@ export function parentRoute(pathname: string): Route {
 		// Ara bir /testler/<ders> rotası YOKTUR; konu listesinin üstü doğrudan
 		// /testler'dir. Bu yüzden burada iki segment birden düşer.
 		return "/testler" as Route;
+	}
+
+	if (section === "sinavlar" && subjectId) {
+		// /sinavlar/<sınav>/<unvan> → /sinavlar/<sınav> → /sinavlar
+		return segments.length >= 3
+			? routes.institutionExam(subjectId)
+			: ("/sinavlar" as Route);
 	}
 
 	// İstatistik, İlerleme sayfasının detayıdır.

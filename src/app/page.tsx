@@ -1,10 +1,12 @@
 import { BookOpen, ListChecks, ShieldCheck, Timer } from "lucide-react";
 import type { ReactNode } from "react";
 import { Card, CardLink, SectionHeading } from "@/components/ui/card";
+import { TargetExamCard } from "@/features/exam-target/target-exam-card";
 import { ContinueCard } from "@/features/progress/continue-card";
 import { StreakStrip } from "@/features/progress/streak-strip";
 import { TodaySummary } from "@/features/progress/today-summary";
 import { ReviewReminder } from "@/features/review/review-reminder";
+import { getPackageRefs } from "@/lib/content/package-refs";
 import { getAllTopicRefs } from "@/lib/content/topic-refs";
 import { contentRepository } from "@/lib/repositories/content.repository";
 
@@ -22,9 +24,10 @@ function IconBadge({ children }: { children: ReactNode }) {
 }
 
 export default async function HomePage() {
-	const [manifest, topics] = await Promise.all([
+	const [manifest, topics, packages] = await Promise.all([
 		contentRepository.getManifest(),
 		getAllTopicRefs(),
+		getPackageRefs(),
 	]);
 
 	return (
@@ -36,9 +39,10 @@ export default async function HomePage() {
 						Görevde yükselme ve unvan değişikliği sınavlarına hazırlık.
 					</p>
 				</div>
+				<TargetExamCard packages={packages} />
 				{/* Seri yoksa hiç render edilmez */}
 				<StreakStrip />
-				<ContinueCard topics={topics} />
+				<ContinueCard topics={topics} packages={packages} />
 			</section>
 
 			{/* Vadesi gelen tekrar yoksa hiç render edilmez */}

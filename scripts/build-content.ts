@@ -21,13 +21,16 @@ import {
 	type CompiledTopic,
 	DIFFICULTY_ORDER,
 	type Difficulty,
+	type InstitutionExam,
 	type MockExamTemplate,
 	type Question,
+	institutionExamSchema,
 	mockExamTemplateSchema,
 	questionSchema,
 	subjectSchema,
 	summaryFrontmatterSchema,
 } from "../src/types/content";
+import { checkExamPackages } from "../src/lib/content/exam-packages";
 import type { SearchEntry } from "../src/types/search";
 import { type ComparableQuestion, findNearDuplicates, formatPair } from "./near-duplicates";
 
@@ -372,6 +375,31 @@ async function main(): Promise<void> {
 		}
 	}
 
+	// --- Unvan paketleri -----------------------------------------------------
+	const packagesDir = path.join(CONTENT_DIR, "exam-packages");
+	const institutionExams: InstitutionExam[] = [];
+	for (const fileName of (await listFiles(packagesDir, ".json")).sort()) {
+		const file = path.join(packagesDir, fileName);
+		const rel = path.relative(ROOT, file);
+		const result = institutionExamSchema.safeParse(await readJson(file));
+		if (!result.success) {
+			fail(rel, formatIssues(result.error.issues));
+			continue;
+		}
+		if (fileName !== `${result.data.id}.json`) {
+			fail(rel, `dosya adı "${result.data.id}.json" olmalı (id ile eşleşmeli)`);
+			continue;
+		}
+		institutionExams.push(result.data);
+	}
+	for (const issue of checkExamPackages(
+		institutionExams,
+		bundles.map((b) => b.subject),
+	)) {
+		if (issue.severity === "error") fail(issue.where, issue.message);
+		else warn(issue.where, issue.message);
+	}
+
 	// --- Hata varsa hiçbir şey yazma ----------------------------------------
 	if (errors.length > 0) {
 		console.error(`\n✖ İçerik doğrulaması başarısız — ${errors.length} hata:\n`);
@@ -479,6 +507,7 @@ async function main(): Promise<void> {
 		generatedAt: new Date().toISOString(),
 		subjects,
 		examTemplates: templates,
+		institutionExams,
 		totals: {
 			subjects: subjects.length,
 			topics: subjects.reduce((s, subject) => s + subject.topics.length, 0),

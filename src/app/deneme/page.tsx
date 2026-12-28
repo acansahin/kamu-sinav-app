@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { AccessGate } from "@/features/billing/access-gate";
 import { ExamRunner } from "@/features/exam/exam-runner";
+import { getPackageRefs } from "@/lib/content/package-refs";
 import { getAllTopicRefs } from "@/lib/content/topic-refs";
 import { contentRepository } from "@/lib/repositories/content.repository";
 
@@ -9,15 +10,15 @@ export const metadata: Metadata = { title: "Deneme Sınavları" };
 /**
  * Deneme sınavı sayfası.
  *
- * Havuzun tamamı derleme zamanında sayfaya gömülür. Statik export nedeniyle
- * çalışma anında veri çekilemez; karşılığında sınav tamamen çevrimdışı
- * çalışır ve soru geçişleri ağ beklemez.
+ * Sorular sayfaya GÖMÜLMEZ; sınav başlatılınca paketteki statik dosyalardan
+ * okunur (`lib/content/question-loader.ts`). Başladıktan sonra hepsi bellektedir,
+ * soru geçişleri ağ beklemez.
  */
 export default async function ExamPage() {
-	const [manifest, pool, topics] = await Promise.all([
+	const [manifest, topics, packages] = await Promise.all([
 		contentRepository.getManifest(),
-		contentRepository.getAllQuestions(),
 		getAllTopicRefs(),
+		getPackageRefs(),
 	]);
 
 	const subjectNames = Object.fromEntries(
@@ -33,7 +34,7 @@ export default async function ExamPage() {
 		<AccessGate rule={{ kind: "exam" }}>
 			<ExamRunner
 				templates={manifest.examTemplates}
-				pool={pool}
+				packages={packages}
 				subjectNames={subjectNames}
 				topics={topics}
 			/>
