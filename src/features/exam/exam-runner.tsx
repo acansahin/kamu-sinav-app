@@ -13,31 +13,34 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Badge } from "@/components/ui/badge";
 import { Button, ButtonLink } from "@/components/ui/button";
 import { Card, SectionHeading } from "@/components/ui/card";
+import { useTargetPackage } from "@/components/hooks/use-target-package";
 import { useScrollToTop } from "@/components/hooks/use-scroll-to-top";
 import { ProgressBar } from "@/components/ui/progress-bar";
 import { ExamNavigator } from "@/features/exam/exam-navigator";
 import { QuestionCard } from "@/features/quiz/question-card";
+import { countReadyLessons } from "@/lib/content/exam-target";
+import { loadQuestions, topicsForSlices } from "@/lib/content/question-loader";
 import {
 	type NewExamSession,
 	progressRepository,
 } from "@/lib/repositories/progress.repository";
 import { routes } from "@/lib/routes";
 import { computeExamResult, formatDuration } from "@/lib/scoring/exam-result";
-import { buildExam } from "@/lib/selector/exam-selector";
+import { buildExam, findShortfalls } from "@/lib/selector/exam-selector";
 import type { MockExamTemplate, Question } from "@/types/content";
 import type {
 	AnswerIndex,
 	ExamResult,
 	ExamSession,
 } from "@/types/progress";
-import type { TopicRef } from "@/types/ui";
+import type { PackageRef, TopicRef } from "@/types/ui";
 import { cn } from "@/lib/utils/cn";
 
 type Phase = "setup" | "running" | "result";
 
 interface Props {
 	templates: MockExamTemplate[];
-	pool: Question[];
+	packages: PackageRef[];
 	subjectNames: Record<string, string>;
 	topics: TopicRef[];
 }
@@ -48,7 +51,7 @@ const AUTOSAVE_INTERVAL_MS = 5000;
 /** Bu eşiklerin altına inildiğinde sakin bir uyarı gösterilir (saniye). */
 const WARN_AT = [600, 60];
 
-export function ExamRunner({ templates, pool, subjectNames, topics }: Props) {
+export function ExamRunner({ templates, packages, subjectNames, topics }: Props) {
 	const [phase, setPhase] = useState<Phase>("setup");
 	const [session, setSession] = useState<NewExamSession | null>(null);
 	const [questions, setQuestions] = useState<Question[]>([]);
@@ -61,6 +64,10 @@ export function ExamRunner({ templates, pool, subjectNames, topics }: Props) {
 	/** Sonuç hesaplandı ama kalıcı olarak yazılamadı mı? */
 	const [saveFailed, setSaveFailed] = useState(false);
 	const [resumable, setResumable] = useState<ExamSession | null>(null);
+	/** Sorular okunurken ikinci bir sınav başlatılamaz. */
+	const [loading, setLoading] = useState(false);
+	const [loadFailed, setLoadFailed] = useState(false);
+	const target = useTargetPackage(packages);
 
 	/*
 	 * Soru yerinde değişiyor; kaydırma konumu kalırsa yeni soru ekranın
@@ -69,24 +76,21 @@ export function ExamRunner({ templates, pool, subjectNames, topics }: Props) {
 	 */
 	useScrollToTop(current);
 
-	const questionsById = useMemo(
-		() => new Map(pool.map((q) => [q.id, q])),
-		[pool],
-	);
 	const topicNames = useMemo(
 		() => new Map(topics.map((t) => [t.topicId, t])),
 		[topics],
 	);
 
 	// Şablonların çözülebilirliği havuza bağlıdır; içerik doldukça değişir.
-	const buildable = useMemo(
-		() =>
-			templates.map((template) => ({
-				template,
-				shortfalls: buildExam(template, pool, "probe").shortfalls,
-			})),
-		[templates, pool],
-	);
+	const buildable = useMemo(() => {
+		// Yayındaki unvan paketinin denemesi en başta durur. Hazırlanan paketinki
+		// başlatılamaz: dağılımı doğrulanmamış veya dersleri eksiktir.
+		const targeted = target?.status === "published" ? [target.template] : [];
+		return [...targeted, ...templates].map((template) => ({
+			template,
+			shortfalls: findShortfalls(template, topics),
+		}));
+	}, [templates, topics, target]);
 
 	// Yarıda kalmış sınav var mı?
 	useEffect(() => {
@@ -106,8 +110,25 @@ export function ExamRunner({ templates, pool, subjectNames, topics }: Props) {
 		[],
 	);
 
+	/** Soruları okur; okunamazsa hatayı ekrana yazar ve `null` döner. */
+	const load = useCallback(async (scope: TopicRef[]) => {
+		setLoading(true);
+		setLoadFailed(false);
+		try {
+			return await loadQuestions(scope);
+		} catch {
+			setLoadFailed(true);
+			return null;
+		} finally {
+			setLoading(false);
+		}
+	}, []);
+
 	const start = useCallback(
 		async (template: MockExamTemplate) => {
+			const pool = await load(topicsForSlices(topics, template.distribution));
+			if (!pool) return;
+
 			const id = globalThis.crypto.randomUUID();
 			const { questions: picked } = buildExam(template, pool, id);
 			if (picked.length === 0) return;
@@ -129,11 +150,18 @@ export function ExamRunner({ templates, pool, subjectNames, topics }: Props) {
 			await progressRepository.createExamSession(newSession);
 			startSession(newSession, picked);
 		},
-		[pool, startSession],
+		[load, topics, startSession],
 	);
 
 	const resume = useCallback(
-		(saved: ExamSession) => {
+		async (saved: ExamSession) => {
+			// Şablon o günden beri değişmiş olabilir; hangi konuların gerektiği
+			// oturumdan bilinemediği için hepsi okunur. Okuma hatası oturumu
+			// SİLMEZ: aşağıdaki kurtarılamaz dalı yalnızca içerik değişince işler.
+			const pool = await load(topics.filter((t) => t.questionCount > 0));
+			if (!pool) return;
+			const questionsById = new Map(pool.map((q) => [q.id, q]));
+
 			// Soru sırası oturumda saklı; havuzdan aynı sırayla geri kurulur.
 			const restored = saved.questionIds
 				.map((id) => questionsById.get(id))
@@ -147,7 +175,7 @@ export function ExamRunner({ templates, pool, subjectNames, topics }: Props) {
 			}
 			startSession(saved, restored);
 		},
-		[questionsById, startSession],
+		[load, topics, startSession],
 	);
 
 	const finish = useCallback(
@@ -323,6 +351,34 @@ export function ExamRunner({ templates, pool, subjectNames, topics }: Props) {
 					bırakmak ile yanlış yapmak aynı puanı verir.
 				</p>
 
+				{/* Bölge hep vardır: ekran okuyucu ancak var olan bölgedeki değişikliği okur. */}
+				<div role="status">
+					{loading && (
+						<p className="mb-5 font-medium text-fg-muted">
+							Sorular hazırlanıyor…
+						</p>
+					)}
+				</div>
+				{loadFailed && (
+					<p role="alert" className="mb-5 font-medium text-wrong">
+						Sorular yüklenemedi. Bağlantını kontrol edip yeniden dene.
+					</p>
+				)}
+
+				{target?.status === "preparing" && (
+					<Card className="mb-5">
+						<h2 className="text-lg font-bold">
+							{target.template.name} denemesi hazırlanıyor
+						</h2>
+						<p className="mt-1 text-fg-muted">
+							{countReadyLessons(target) === target.lessons.length
+								? "Dersleri hazır; deneme, soru dağılımı resmî ilanla doğrulanınca açılacak."
+								: `${target.lessons.length} dersin ${countReadyLessons(target)} tanesi hazır.`}{" "}
+							Bu arada aşağıdaki genel denemeleri çözebilirsin.
+						</p>
+					</Card>
+				)}
+
 				{resumable && (
 					<Card className="mb-5 border-flag/40 bg-flag-soft">
 						<p className="flex items-center gap-2 font-bold text-flag">
@@ -334,9 +390,12 @@ export function ExamRunner({ templates, pool, subjectNames, topics }: Props) {
 							{formatDuration(resumable.remainingSeconds)}
 						</p>
 						<div className="mt-4 flex flex-wrap gap-3">
-							<Button onClick={() => resume(resumable)}>Devam et</Button>
+							<Button disabled={loading} onClick={() => void resume(resumable)}>
+								Devam et
+							</Button>
 							<Button
 								variant="secondary"
+								disabled={loading}
 								onClick={async () => {
 									await progressRepository.abandonExamSession(resumable.id);
 									setResumable(null);
@@ -372,10 +431,10 @@ export function ExamRunner({ templates, pool, subjectNames, topics }: Props) {
 									</div>
 
 									<ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm text-fg-subtle">
-										{template.distribution.map((slice) => (
-											<li key={slice.subjectId}>
-												{subjectNames[slice.subjectId] ?? slice.subjectId}:{" "}
-												{slice.count}
+										{template.distribution.map((slice, index) => (
+											<li key={`${slice.subjectId}-${index}`}>
+												{slice.label ?? subjectNames[slice.subjectId] ?? slice.subjectId}
+												: {slice.count}
 											</li>
 										))}
 									</ul>
@@ -384,6 +443,7 @@ export function ExamRunner({ templates, pool, subjectNames, topics }: Props) {
 										<Button
 											className="mt-4"
 											block
+											disabled={loading}
 											onClick={() => void start(template)}
 										>
 											Sınavı başlat

@@ -25,11 +25,17 @@ const OUT_DIR = path.join(ROOT, "out");
 const SKIP = new Set(["sw.js", "precache-manifest.json"]);
 
 /**
- * İçerik JSON'ları tarayıcı tarafından hiç istenmez — sunucu bileşenleri
- * onları derleme zamanında okur ve veri sayfalara gömülür. Çevrimdışı için
- * indirmek boşuna trafik olur.
+ * İçerik JSON'larının çoğunu tarayıcı hiç istemez — sunucu bileşenleri onları
+ * derleme zamanında okur ve veri sayfalara gömülür. Çevrimdışı için indirmek
+ * boşuna trafik olur.
+ *
+ * Tek istisna `content/questions/`: deneme sınavı soruları çalışma anında okur
+ * (`src/lib/content/question-loader.ts`). Listeden düşerse "tümünü indir" diyen
+ * kullanıcı çevrimdışıyken deneme BAŞLATAMAZ.
  */
-const SKIP_DIRS = new Set(["content"]);
+function isSkipped(url: string): boolean {
+	return url.startsWith("content/") && !url.startsWith("content/questions/");
+}
 
 async function walk(dir: string, base = ""): Promise<string[]> {
 	const entries = await readdir(dir, { withFileTypes: true });
@@ -37,11 +43,10 @@ async function walk(dir: string, base = ""): Promise<string[]> {
 
 	for (const entry of entries) {
 		if (entry.isDirectory()) {
-			if (SKIP_DIRS.has(entry.name) && base === "") continue;
 			files.push(...(await walk(path.join(dir, entry.name), `${base}${entry.name}/`)));
 			continue;
 		}
-		if (SKIP.has(entry.name)) continue;
+		if (SKIP.has(entry.name) || isSkipped(`${base}${entry.name}`)) continue;
 
 		// index.html dosyaları klasör URL'si olarak istenir; ikisini de yazmak
 		// aynı içeriği iki kez indirir.

@@ -2,13 +2,15 @@
 
 import { useLiveQuery } from "dexie-react-hooks";
 import { ArrowRight, BookOpen, Target } from "lucide-react";
+import { useTargetPackage } from "@/components/hooks/use-target-package";
 import { ButtonLink } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { ProgressRing } from "@/components/ui/progress-ring";
+import { topicsForTarget } from "@/lib/content/exam-target";
 import { progressRepository } from "@/lib/repositories/progress.repository";
 import { routes } from "@/lib/routes";
 import { MASTERY_THRESHOLD } from "@/lib/scoring/mastery";
-import type { TopicRef } from "@/types/ui";
+import type { PackageRef, TopicRef } from "@/types/ui";
 
 /**
  * Ana sayfanın tek baskın çağrısı: "bugün ne çalışmalıyım?"
@@ -17,8 +19,17 @@ import type { TopicRef } from "@/types/ui";
  *   1. Zayıf konu varsa onu kapat.
  *   2. Yoksa okunmamış ilk konuya başla.
  *   3. Her şey bittiyse tekrar öner.
+ *
+ * Sınav seçiliyse öneri yalnızca o sınavın konularından gelir.
  */
-export function ContinueCard({ topics }: { topics: TopicRef[] }) {
+export function ContinueCard({
+	topics: allTopics,
+	packages,
+}: {
+	topics: TopicRef[];
+	packages: PackageRef[];
+}) {
+	const targetPackage = useTargetPackage(packages);
 	const progress = useLiveQuery(
 		() => progressRepository.getAllTopicProgress(),
 		[],
@@ -26,12 +37,13 @@ export function ContinueCard({ topics }: { topics: TopicRef[] }) {
 	);
 
 	// Veri henüz yüklenmediyse iskelet göster — düzen sıçraması olmasın.
-	if (progress === undefined) {
+	if (progress === undefined || targetPackage === undefined) {
 		return (
 			<Card elevation="duz" className="h-40 animate-pulse bg-surface-sunken" />
 		);
 	}
 
+	const topics = topicsForTarget(allTopics, targetPackage);
 	const byTopic = new Map(progress.map((p) => [p.topicId, p]));
 
 	const weak = topics

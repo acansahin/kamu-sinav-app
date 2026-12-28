@@ -32,6 +32,10 @@ const nextConfig: NextConfig = {
 	images: { unoptimized: true },
 	typedRoutes: true,
 	basePath,
+	// `<Link>` basePath'i kendisi ekler, elle yazılan `fetch` eklemez. Deneme
+	// soruları çalışma anında okunduğu için istemci de bu değeri bilmeli
+	// (bkz. src/lib/content/question-loader.ts).
+	env: { NEXT_PUBLIC_BASE_PATH: basePath },
 };
 
 export default nextConfig;

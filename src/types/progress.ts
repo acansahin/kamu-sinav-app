@@ -188,8 +188,13 @@ export type SpeechRate = "yavas" | "normal" | "hizli";
 export interface StudySettings {
 	userId: string;
 	dailyGoalQuestions: number;
-	/** ISO tarih; geri sayım için */
-	examDate?: string;
+	/**
+	 * Hazırlanılan unvan paketi: "csidb-2027/memur" (`PackageRef.key`). Yoksa
+	 * kullanıcı seçim yapmamıştır. Sınav tarihi burada TUTULMAZ, paketten okunur:
+	 * tarih değişirse eski kopya geri sayımı yanlış gösterirdi. İndekssizdir,
+	 * Dexie göçü gerektirmez.
+	 */
+	targetExam?: string;
 	/** true: her soruda anında geri bildirim, false: test sonunda */
 	instantFeedback: boolean;
 	updatedAt: string;

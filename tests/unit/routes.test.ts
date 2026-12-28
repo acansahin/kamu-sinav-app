@@ -31,6 +31,11 @@ describe("parentRoute", () => {
 		expect(parentRoute("/testler/anayasa/yasama")).toBe("/testler");
 	});
 
+	it("paketin üstü kurumun unvan listesi, onun üstü sınav listesidir", () => {
+		expect(parentRoute("/sinavlar/csidb-2027/memur")).toBe("/sinavlar/csidb-2027");
+		expect(parentRoute("/sinavlar/csidb-2027")).toBe("/sinavlar");
+	});
+
 	it("istatistik ilerlemenin detayıdır", () => {
 		expect(parentRoute("/istatistik")).toBe("/ilerleme");
 	});
@@ -42,6 +47,7 @@ describe("parentRoute", () => {
 		"/hakkinda",
 		"/gizlilik",
 		"/deneme",
+		"/sinavlar",
 		"/yanlislarim",
 		"/konular",
 		"/testler",

@@ -7,6 +7,7 @@ import { useRef, useState } from "react";
 import { Button, ButtonLink } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { ChoiceGroup } from "@/components/ui/choice-group";
+import { TargetExamSetting } from "@/features/exam-target/target-exam-setting";
 import { OfflineDownload } from "@/features/offline/offline-download";
 import { useEntitlement } from "@/lib/stores/entitlement";
 import { getContactEmail } from "@/lib/legal/data-controller";
@@ -23,6 +24,7 @@ import type {
 	ReportReason,
 	ThemeChoice,
 } from "@/types/progress";
+import type { PackageRef } from "@/types/ui";
 
 const REPORT_REASON_LABELS: Record<ReportReason, string> = {
 	"yanlis-cevap": "Doğru cevap yanlış görünüyor",
@@ -74,7 +76,7 @@ function FullAccessSection() {
 	);
 }
 
-export function SettingsPanel() {
+export function SettingsPanel({ packages }: { packages: PackageRef[] }) {
 	const {
 		theme,
 		fontScale,
@@ -140,6 +142,8 @@ export function SettingsPanel() {
 	return (
 		<div className="space-y-4">
 			<FullAccessSection />
+
+			<TargetExamSetting packages={packages} />
 
 			<Card className="space-y-6">
 				<h2 className="text-lg font-bold">Görünüm</h2>
